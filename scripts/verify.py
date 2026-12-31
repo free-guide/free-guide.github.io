@@ -7,7 +7,9 @@ Checks:
   3. Official docs/pricing pages via normalized text SHA-256 hash diffs
 
 Updates data/items.json and data/status.json safely without blindly flipping
-active statuses on transient HTTP failures or bot-protection walls.
+active statuses on transient HTTP failures or bot-protection walls. Only short
+SHA-256 text hashes are stored (no third-party page content is redistributed).
+See NOTICE.md and LICENSE.
 """
 
 from __future__ import annotations
@@ -319,6 +321,11 @@ def main() -> int:
         lines.append("### Items Needing Review")
         for f in flagged:
             lines.append(f"- **{f['name']}** (`{f['id']}`): {f['reason']} — {f['url']}")
+    lines.extend([
+        "",
+        "---",
+        "> **Note:** Automated availability/hash check only — no third-party content is redistributed. Always verify current limits and Terms of Service directly with each provider. See [NOTICE.md](https://github.com/free-guide/free-guide.github.io/blob/main/NOTICE.md).",
+    ])
     summary = "\n".join(lines) + "\n"
 
     if args.report:

@@ -25,24 +25,39 @@ free-guide.github.io/
 │   └── issue-triage.json             # Daily open-issue readiness report
 ├── scripts/
 │   ├── triage_issues.py              # Step 1: check open issues & auto-promote approved [Add] items
-│   ├── discover.py                   # Step 2: scan curated lists for brand-new candidates
+│   ├── discover.py                   # Step 2: scan curated lists for brand-new candidates (URLs only)
 │   └── verify.py                     # Step 3: verify all entries & auto-retire persistent 404/410s
-└── .github/
-    ├── workflows/
-    │   └── free-ai-guide.yml         # Single daily 01:30 UTC pipeline (triage -> discover -> verify -> deploy)
-    └── ISSUE_TEMPLATE/
-        ├── submit-resource.yml
-        └── report-change.yml
+├── .github/
+│   ├── workflows/
+│   │   └── free-ai-guide.yml         # Single daily 01:30 UTC pipeline (triage -> discover -> verify -> deploy)
+│   └── ISSUE_TEMPLATE/
+│       ├── submit-resource.yml
+│       └── report-change.yml
+├── LICENSE                           # MIT License (original code, layout & original text)
+├── NOTICE.md                         # Third-party attribution, upstream license statuses & takedown policy
+└── CONTRIBUTING.md                   # Contribution rules & MIT licensing agreement
 ```
 
 ## How Automation Works (1 Single Workflow)
 
 Every morning at **7:00 AM IST (`01:30 UTC`)**, [`.github/workflows/free-ai-guide.yml`](.github/workflows/free-ai-guide.yml) runs four sequential stages (pushes to `main` skip straight to Stage 4 for fast deploys):
 
-1. **Triage open issues (`scripts/triage_issues.py`):** Evaluates open candidate/`[Add]` issues and automatically promotes any structured `[Add]` submission labeled **`approved`** into `data/items.json` + `data/changelog.json`.
-2. **Discover new resources (`scripts/discover.py`):** Scans curated free-AI lists (`awesome-free-llm-apis`, `free-ai-apis`, `awesome-cli-coding-agents`) and opens/updates a single `new-candidate` review issue only when new domains appear.
-3. **Verify & handle expired entries (`scripts/verify.py`):** Queries OpenRouter's live `:free` catalog, npm/GitHub Releases, and official docs hashes. Entries returning hard `HTTP 404`/`410` for **5 consecutive days** are safely auto-moved to **Changed & Retired** (never on transient `403`/`429`/`503`).
+1. **Triage open issues (`scripts/triage_issues.py`):** Evaluates open candidate/`[Add]` issues and automatically promotes any structured `[Add]` submission labeled **`approved`** into `data/items.json` + `data/changelog.json`. Reviewers should confirm official provider terms & write original descriptions before approving.
+2. **Discover new resources (`scripts/discover.py`):** Reads public URLs only from upstream community watchlists (see **Upstream Sources & Licensing Notices** below) and opens/updates a single `new-candidate` review issue only when new domains appear. Nothing is auto-published from these lists.
+3. **Verify & handle expired entries (`scripts/verify.py`):** Queries OpenRouter's live `:free` catalog, npm/GitHub Releases, and official docs hashes (no third-party page content is redistributed). Entries returning hard `HTTP 404`/`410` for **5 consecutive days** are safely auto-moved to **Changed & Retired** (never on transient `403`/`429`/`503`).
 4. **Deploy to GitHub Pages:** Publishes the refreshed site live to https://free-guide.github.io/.
+
+## Upstream Sources & Licensing Notices
+
+`scripts/discover.py` uses the community repositories below **only to discover candidate public URLs for human review** — it never copies README prose, tables, or code into the live directory.
+
+> **Important licensing note:** Upstream repositories have different licenses (and one has **no license file**, meaning all rights reserved by default). Do **not** copy text, descriptions, or code from those repositories into PRs or issues. See [NOTICE.md](NOTICE.md) for full details.
+
+| Upstream Repository | License Status | How Used |
+|---|---|---|
+| [`mnfst/awesome-free-llm-apis`](https://github.com/mnfst/awesome-free-llm-apis) | `CC0-1.0` | Public URL discovery only |
+| [`OuterSpacee/free-ai-apis`](https://github.com/OuterSpacee/free-ai-apis) | `CC0-1.0` *(text-only `LICENSE`, GitHub shows `NOASSERTION`)* | Public URL discovery only |
+| [`bradAGI/awesome-cli-coding-agents`](https://github.com/bradAGI/awesome-cli-coding-agents) | **No license** *(all rights reserved by default)* | Public URL discovery only — **do not copy README text** |
 
 ## Local Preview
 
@@ -55,5 +70,19 @@ python3 -m http.server 8000
 
 ## Contributing
 
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting (all original contributions are licensed under MIT; no copied text or leaked keys).
+
 - Found a new free AI API or terminal tool? Open a [Submit Resource issue](https://github.com/free-guide/free-guide.github.io/issues/new?template=submit-resource.yml).
 - Noticed a quota cut or shutdown? Open a [Report Change issue](https://github.com/free-guide/free-guide.github.io/issues/new?template=report-change.yml).
+
+## License
+
+This repository's original code, site layout, automation scripts, and original descriptions are licensed under the **[MIT License](LICENSE)**. Third-party APIs, tools, documentation, and upstream watchlists remain under their respective licenses — see **[NOTICE.md](NOTICE.md)**.
+
+## Disclaimer & Takedown Policy
+
+- **No warranty ("AS IS"):** Free-tier limits, pricing, rate limits, and availability change frequently without notice. Always verify current terms directly in each provider's official console before relying on any service.
+- **No affiliation / Trademarks:** Free AI Guide is an independent community directory and is **not** affiliated with, endorsed by, or sponsored by any listed provider. All product names and trademarks belong to their respective owners.
+- **Terms of Service & Privacy:** You are solely responsible for complying with each provider's Terms of Service, Acceptable Use Policy, and data-training/privacy policies when using any listed API or CLI tool.
+- **No legal advice:** Nothing in this repository constitutes legal advice.
+- **Takedown / Removal / Attribution:** If you own a listed website, repository, or mark and want an entry corrected, re-attributed, or removed (including removal from `scripts/discover.py`), please [open an issue](https://github.com/free-guide/free-guide.github.io/issues/new) and it will be addressed promptly.

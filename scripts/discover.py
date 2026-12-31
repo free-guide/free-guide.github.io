@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""Weekly candidate discovery script for Free AI Guide (Python stdlib only).
+"""Daily candidate discovery script for Free AI Guide (Python stdlib only).
 
-Scans maintained community awesome-lists for links not yet tracked in
+Scans maintained community awesome-lists for public URLs not yet tracked in
 data/items.json and saves candidates to data/candidates.json so the owner can
 quickly review and promote legitimate free AI APIs/CLI tools via Issue/PR.
-Never auto-publishes unverified third-party websites to the live directory.
+
+Licensing note: Upstream watchlists carry different licenses (including repos
+with no license file / all rights reserved by default). This script extracts
+only factual public URLs and short anchor labels — never README prose, tables,
+or code — and never auto-publishes unverified third-party links. See NOTICE.md.
 """
 
 from __future__ import annotations
@@ -112,7 +116,7 @@ def main() -> int:
     CANDIDATES_PATH.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     lines = [
-        f"## Weekly Discovery Scan — {now[:10]}",
+        f"## Daily Discovery Scan — {now[:10]}",
         "",
         f"Found **{len(candidates)}** candidate domains not yet listed in `data/items.json` (showing up to 25):",
         "",
@@ -121,6 +125,11 @@ def main() -> int:
         lines.append(f"- **{c['name']}** (`{c['domain']}`) — {c['url']} _(via `{c['source']}`)_")
     if not candidates:
         lines.append("- No new candidates found (or watchlists were temporarily unreachable).")
+    lines.extend([
+        "",
+        "---",
+        "> **Attribution & Licensing Notice:** Public URLs only are extracted from upstream watchlists (`mnfst/awesome-free-llm-apis` [CC0-1.0], `OuterSpacee/free-ai-apis` [CC0-1.0], `bradAGI/awesome-cli-coding-agents` [no license file — all rights reserved by default]). Do not copy README prose or tables. Always verify official pricing, Terms of Service, and licenses before adding an entry. See [NOTICE.md](https://github.com/free-guide/free-guide.github.io/blob/main/NOTICE.md).",
+    ])
     report = "\n".join(lines) + "\n"
     if args.report:
         args.report.write_text(report, encoding="utf-8")

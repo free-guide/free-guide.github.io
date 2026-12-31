@@ -11,6 +11,10 @@ Runs every morning BEFORE scripts/verify.py and GitHub Pages deploy:
      comments with confirmation, and closes the issue so the deploy step
      publishes it live the same morning.
   5. Writes data/issue-triage.json and a markdown report for review.
+
+Licensing note: Reviewers must verify official provider Terms of Service and
+use original descriptions (do not copy README/pricing prose from third-party
+or unlicensed repositories). See NOTICE.md and CONTRIBUTING.md.
 """
 
 from __future__ import annotations
@@ -351,6 +355,11 @@ def format_issue_comment(issue_num: int, results: list[dict], today_iso: str) ->
         lines.append("#### Skip (Broken / Not Free / Ambiguous Link)")
         for r in skip:
             lines.append(f"- **{r['name']}** (`{r['domain']}`) — {r['reason']}")
+    lines.extend([
+        "",
+        "---",
+        "> **Reminder:** Verify official pricing, license, and Terms of Service before adding any entry, and write descriptions in your own words (see [NOTICE.md](https://github.com/free-guide/free-guide.github.io/blob/main/NOTICE.md) & [CONTRIBUTING.md](https://github.com/free-guide/free-guide.github.io/blob/main/CONTRIBUTING.md)).",
+    ])
     return "\n".join(lines).strip() + "\n"
 
 
