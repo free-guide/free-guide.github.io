@@ -946,7 +946,7 @@
       <div class="hero-top">
         <div class="hero-copy">
           <h1>Free Guide</h1>
-          <p>Daily-verified directory of free developer resources. Currently featuring <strong>AI</strong> — <strong>API Keys</strong> you call from code and <strong>Terminal &amp; CLI Tools</strong> you run locally — with more category tabs coming soon.</p>
+          <p>Daily-verified directory of free developer resources. Currently featuring <strong>AI</strong> — <strong>Free APIs</strong> you call from code and <strong>Terminal &amp; CLI Tools</strong> you run locally — with more category tabs coming soon.</p>
           <div class="meta-strip">
             <span class="meta-pill">Last verified: <strong id="meta-last-run">Loading…</strong></span>
             <span class="meta-pill">Daily check: <code>01:30 UTC</code> (7:00 AM IST)</span>
@@ -963,14 +963,14 @@
             <span class="space-title">All Active</span>
             <span class="space-count" id="cnt-space-all">0</span>
           </div>
-          <span class="space-sub">Browse API keys &amp; terminal tools together</span>
+          <span class="space-sub">Browse free APIs &amp; terminal tools together</span>
         </button>
         <button type="button" class="space-card" data-space="api" role="tab" aria-selected="false">
           <div class="space-card-top">
-            <span class="space-title">API Keys</span>
+            <span class="space-title">Free APIs</span>
             <span class="space-count" id="cnt-space-api">0</span>
           </div>
-          <span class="space-sub">Hosted REST/SDK keys for apps &amp; scripts</span>
+          <span class="space-sub">Hosted REST/SDK endpoints &amp; free tiers</span>
         </button>
         <button type="button" class="space-card" data-space="terminal" role="tab" aria-selected="false">
           <div class="space-card-top">
@@ -1511,7 +1511,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
           const offs = list.filter(x => x.status === 'off');
           let html = '';
           if (apis.length) {
-            html += `<div class="group-heading"><h2>API Keys (Hosted REST / SDK)</h2><span>${apis.length} shown</span></div>`;
+            html += `<div class="group-heading"><h2>Free APIs (Hosted REST / SDK)</h2><span>${apis.length} shown</span></div>`;
             html += `<div class="cards-grid">${apis.map(renderCardHtml).join('')}</div>`;
           }
           if (clis.length) {

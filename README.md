@@ -1,16 +1,18 @@
 # Free Guide
 
-A daily-verified directory of free developer resources — currently featuring **AI** (**API Keys** and **Terminal & CLI Tools**), with more categories planned.
+A daily-verified directory of free developer resources — currently featuring **AI** (**Free APIs** and **Terminal & CLI Tools**), with more categories planned.
 
 - **Live Site:** https://free-guide.github.io/
 - **Daily Check:** **7:00 AM IST (`01:30 UTC`)** via GitHub Actions
 - **Policy:** Official signup links, docs, and install commands only — no leaked or shared keys.
 
-## What's Inside (59 Entries)
+## What's Inside
 
-- **API Keys (`37`)** — Text, Coding, Image, Audio (STT/TTS), Indic & Translation, Search & Web, OCR & Docs, Embeddings/RAG, and Video/Multimodal
-- **Terminal & CLI Tools (`16`)** — Coding agents, shell CLIs, and offline/local AI tools (incl. Vosk & SpeechBrain)
-- **Changed & Retired (`6`)** — Former free tiers flagged to save time
+Live counts are displayed dynamically on https://free-guide.github.io/ directly from `data/items.json`.
+
+- **Free APIs** — Hosted REST/SDK endpoints & free tiers across Text, Coding, Image, Audio (STT/TTS), Indic & Translation, Search & Web, OCR & Docs, Embeddings/RAG, and Video/Multimodal
+- **Terminal & CLI Tools** — Coding agents, shell CLIs, and offline/local AI tools (incl. Vosk & SpeechBrain)
+- **Changed & Retired** — Former free tiers flagged to save time
 
 ## How Automation Works
 
