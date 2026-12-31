@@ -1,6 +1,6 @@
 {
-  "lastRunUtc": "2026-12-31T17:49:16Z",
-  "lastRunIst": "Dec 31, 2026 · 11:19 PM IST",
+  "lastRunUtc": "2026-12-31T17:56:01Z",
+  "lastRunIst": "Dec 31, 2026 · 11:26 PM IST",
   "totalEntries": 23,
   "activeApis": 13,
   "activeCli": 6,
@@ -14,11 +14,18 @@
     "recursive/flint-v1.1:free",
     "scaledown/toolcall:free"
   ],
-  "flaggedChanges": [],
+  "flaggedChanges": [
+    {
+      "id": "qwen-code-oauth",
+      "name": "Qwen Code CLI (OAuth Free Tier)",
+      "reason": "Official docs/pricing page text changed (needs quick review)",
+      "url": "https://openrouter.ai/collections/free-models"
+    }
+  ],
   "checks": {
     "gemini": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "b9508130380bb1cd",
       "version": null,
@@ -27,7 +34,7 @@
     },
     "sarvam-ai": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "96a00e37256dd6ce",
       "version": null,
@@ -36,7 +43,7 @@
     },
     "openrouter": {
       "type": "openrouter_api",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": null,
       "version": null,
@@ -45,7 +52,7 @@
     },
     "groq": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "8b8cb9de0f67de47",
       "version": null,
@@ -54,7 +61,7 @@
     },
     "cloudflare": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "0fb708a65b61dc40",
       "version": null,
@@ -63,7 +70,7 @@
     },
     "z-ai": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "3b7727ac83e8ce84",
       "version": null,
@@ -72,7 +79,7 @@
     },
     "nvidia-nim": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "69847827658aa7ee",
       "version": null,
@@ -81,7 +88,7 @@
     },
     "cohere": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "cdb4aa7c166946cf",
       "version": null,
@@ -90,7 +97,7 @@
     },
     "assemblyai": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "994ebf0f26b1e477",
       "version": null,
@@ -99,7 +106,7 @@
     },
     "elevenlabs": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "7b7179284470a421",
       "version": null,
@@ -108,7 +115,7 @@
     },
     "deepgram": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 429,
       "docsHash": null,
       "version": null,
@@ -117,7 +124,7 @@
     },
     "pollinations": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "1f486a4dea8b5ccc",
       "version": null,
@@ -126,7 +133,7 @@
     },
     "sambanova": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "f82933c57b44f534",
       "version": null,
@@ -135,7 +142,7 @@
     },
     "opencode": {
       "type": "npm_and_docs",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "58895d9b3aff8d5e",
       "version": "2.7.0",
@@ -144,7 +151,7 @@
     },
     "gemini-cli": {
       "type": "npm_and_docs",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "191dd0b8290bab52",
       "version": "0.74.1",
@@ -153,7 +160,7 @@
     },
     "kilo-cli": {
       "type": "npm_and_docs",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "d278e422add14533",
       "version": "7.11.3",
@@ -162,7 +169,7 @@
     },
     "aider": {
       "type": "github_and_docs",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "e2afacf258dbb642",
       "version": "v0.86.0",
@@ -171,7 +178,7 @@
     },
     "goose": {
       "type": "github_and_docs",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "24362ed328bfab8e",
       "version": "v1.64.0",
@@ -180,7 +187,7 @@
     },
     "ollama": {
       "type": "github_and_docs",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "3348cacdba0fce43",
       "version": "v0.40.26",
@@ -189,7 +196,7 @@
     },
     "mistral": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "1346b76efdeee029",
       "version": null,
@@ -198,7 +205,7 @@
     },
     "huggingface": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "e9bf9f3f837aa69b",
       "version": null,
@@ -207,7 +214,7 @@
     },
     "cerebras": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
       "docsHash": "32931218130ad3b0",
       "version": null,
@@ -216,12 +223,12 @@
     },
     "qwen-code-oauth": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T17:49:16Z",
+      "checkedAt": "2026-12-31T17:56:01Z",
       "httpStatus": 200,
-      "docsHash": "c0dfdd120d63ef12",
+      "docsHash": "425028db128dc18a",
       "version": null,
       "ok": true,
-      "note": "Docs unchanged"
+      "note": "Docs text changed"
     }
   }
 }
