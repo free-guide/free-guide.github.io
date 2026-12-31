@@ -29,11 +29,18 @@ WATCHLISTS = [
 ]
 
 IGNORED_DOMAINS = {
-    "github.com", "githubusercontent.com", "img.shields.io", "shields.io",
-    "badge.fury.io", "awesome.re", "arxiv.org", "twitter.com", "x.com",
-    "discord.gg", "discord.com", "youtube.com", "youtu.be", "reddit.com",
-    "linkedin.com", "medium.com", "wikipedia.org", "opensource.org",
-    "creativecommons.org", "star-history.com",
+    "github.com", "githubusercontent.com", "codeberg.org", "img.shields.io",
+    "shields.io", "badge.fury.io", "awesome.re", "arxiv.org", "twitter.com",
+    "x.com", "discord.gg", "discord.com", "youtube.com", "youtu.be",
+    "reddit.com", "linkedin.com", "medium.com", "wikipedia.org",
+    "opensource.org", "creativecommons.org", "star-history.com",
+    "bigmodel.cn", "google.dev",
+}
+
+NOISE_LABELS = {
+    "pricing", "registration faq", "billing docs", "models page",
+    "free models page", "docs", "available regions", "codeberg",
+    "free use", "free plan page",
 }
 
 LINK_RE = re.compile(r"(?<!\!)\[([^\]]{2,60})\]\((https://[^)\s]+)\)")
@@ -82,14 +89,18 @@ def main() -> int:
         if not md:
             continue
         for label, link in LINK_RE.findall(md):
-            if link.lower().endswith((".svg", ".png", ".jpg", ".jpeg", ".gif", ".webp")):
+            clean_label = label.strip()
+            low_link = link.lower()
+            if low_link.endswith((".svg", ".png", ".jpg", ".jpeg", ".gif", ".webp", ".md")):
+                continue
+            if "/faq/" in low_link or "/available-regions" in low_link or clean_label.lower() in NOISE_LABELS:
                 continue
             dom = root_domain(link)
             if not dom or dom in IGNORED_DOMAINS or dom in known_domains:
                 continue
             if dom not in seen_new:
                 seen_new[dom] = {
-                    "name": label.strip(),
+                    "name": clean_label,
                     "url": link.strip(),
                     "domain": dom,
                     "source": source_name,
