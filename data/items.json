@@ -1174,5 +1174,1682 @@
     },
     "consecutiveFailures": 0,
     "latestVersion": null
+  },
+  {
+    "id": "bhashini",
+    "kind": "api",
+    "name": "BHASHINI (Govt. of India)",
+    "modalities": [
+      "indic",
+      "audio",
+      "ocr",
+      "text"
+    ],
+    "badges": [
+      "India / Indic",
+      "22 Languages"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": true,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "India's national language AI mission (MeitY) partnering with AI4Bharat, IIT Bombay & C-DAC for translation, STT, TTS, and OCR in 22 Indian languages.",
+    "quota": "Free API access after portal approval (no card)",
+    "trainingPolicy": "Public digital infra terms",
+    "models": [
+      "IndicTrans",
+      "IndicASR",
+      "IndicTTS",
+      "OCR"
+    ],
+    "primaryUrl": "https://bhashini-developer-portal.bhashini.co.in/",
+    "docsUrl": "https://bhashini-developer-portal.bhashini.co.in/docs/get-started/quick-start",
+    "extraUrl": "https://bhashini-developer-portal.bhashini.co.in/docs/get-started/models",
+    "extraLabel": "Models",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Register at <a href='https://bhashini-developer-portal.bhashini.co.in/' target='_blank' rel='noopener noreferrer'>BHASHINI Developer Portal</a>.",
+      "After approval, open <strong>My Profile → API Keys</strong> and generate an Inference API Key.",
+      "Copy both your Inference API Key and User ID to call translation, STT, TTS, or OCR endpoints."
+    ],
+    "gotcha": "Requires portal signup/approval rather than instant anonymous access — ideal for Indian-language apps.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Follow quickstart pipeline call using User ID + Inference API Key:\n# https://bhashini-developer-portal.bhashini.co.in/docs/get-started/authentication",
+    "secondaryCode": "# Docs & pipeline examples:\n# https://bhashini-developer-portal.bhashini.co.in/docs/get-started/quick-start",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://bhashini-developer-portal.bhashini.co.in/docs/get-started/quick-start"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "ovhcloud-ai",
+    "kind": "api",
+    "name": "OVHcloud AI Endpoints",
+    "modalities": [
+      "text",
+      "coding",
+      "audio",
+      "image"
+    ],
+    "badges": [
+      "No Key Needed",
+      "EU Infra"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": true,
+      "openSource": false
+    },
+    "desc": "OpenAI-compatible serverless catalog of 20+ open-weight models (text, code, vision, STT/TTS) usable anonymously or with a free API key.",
+    "quota": "2 RPM/IP anonymous · 400 RPM with API key (verify trial)",
+    "trainingPolicy": "EU-hosted, no training",
+    "models": [
+      "gpt-oss-20b",
+      "Llama / Mistral open",
+      "Whisper / Vision"
+    ],
+    "primaryUrl": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+    "docsUrl": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Test immediately without signing up at 2 RPM per IP via the OpenAI-compatible base URL.",
+      "For higher rate limits (400 RPM), create an OVHcloud Public Cloud project and generate an AI Endpoints key."
+    ],
+    "gotcha": "Anonymous 2 RPM tier works with zero key; OVHcloud notes usage caps may be introduced later.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl \"https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"model\":\"gpt-oss-20b\",\"messages\":[{\"role\":\"user\",\"content\":\"Hello!\"}]}'",
+    "secondaryCode": "from openai import OpenAI\n\nclient = OpenAI(api_key=\"\", base_url=\"https://oai.endpoints.kepler.ai.cloud.ovh.net/v1\")\nprint(client.models.list())",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "openai-moderation",
+    "kind": "api",
+    "name": "OpenAI Moderation API",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "badges": [
+      "Unlimited Free"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": true,
+      "openSource": false
+    },
+    "desc": "Free safety classification endpoint for flagging harmful, toxic, or unsafe text and images inside any AI app.",
+    "quota": "Free (unlimited moderation calls)",
+    "trainingPolicy": "Zero training on API data",
+    "models": [
+      "omni-moderation-latest"
+    ],
+    "primaryUrl": "https://platform.openai.com/api-keys",
+    "docsUrl": "https://developers.openai.com/api/docs/guides/moderation",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Create an account at <a href='https://platform.openai.com/api-keys' target='_blank' rel='noopener noreferrer'>platform.openai.com</a> and generate an API key.",
+      "Call <code>/v1/moderations</code> — moderation requests are billed at $0."
+    ],
+    "gotcha": "Only the Moderation endpoint is free; chat/image generation on OpenAI requires paid credits.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl https://api.openai.com/v1/moderations \\\n  -H \"Authorization: Bearer $OPENAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"model\":\"omni-moderation-latest\",\"input\":\"Test text\"}'",
+    "secondaryCode": "import os\nfrom openai import OpenAI\nprint(OpenAI(api_key=os.environ['OPENAI_API_KEY']).moderations.create(input='Test text'))",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://developers.openai.com/api/docs/guides/moderation"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "tavily",
+    "kind": "api",
+    "name": "Tavily",
+    "modalities": [
+      "search",
+      "text"
+    ],
+    "badges": [
+      "AI Search",
+      "MCP"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Real-time web search & content extraction built specifically for AI agents and RAG pipelines, plus hosted MCP support.",
+    "quota": "1,000 API credits / month (no card)",
+    "trainingPolicy": "Check privacy terms",
+    "models": [
+      "Basic Search (1 cr)",
+      "Advanced Search (2 cr)",
+      "MCP"
+    ],
+    "primaryUrl": "https://tavily.com/",
+    "docsUrl": "https://www.tavily.com/pricing",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up free at <a href='https://tavily.com/' target='_blank' rel='noopener noreferrer'>tavily.com</a> (no card required).",
+      "Copy your API key from the dashboard (resets to 1,000 credits on the 1st of every month)."
+    ],
+    "gotcha": "Great for agent web research (returns clean JSON + extracted text), not raw Google SERP ranking.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl -X POST https://api.tavily.com/search -H \"Content-Type: application/json\" \\\n  -d '{\"api_key\":\"'$TAVILY_API_KEY'\",\"query\":\"free AI APIs 2026\"}'",
+    "secondaryCode": "import os, requests\nprint(requests.post('https://api.tavily.com/search', json={'api_key': os.environ['TAVILY_API_KEY'], 'query': 'free AI APIs 2026'}).json())",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://www.tavily.com/pricing"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "exa",
+    "kind": "api",
+    "name": "Exa",
+    "modalities": [
+      "search",
+      "text"
+    ],
+    "badges": [
+      "Semantic Search"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "AI-native semantic web search engine that retrieves full clean page content for research agents and RAG apps.",
+    "quota": "$10 free credits / month (~2,500 Lite searches)",
+    "trainingPolicy": "Check Exa terms",
+    "models": [
+      "Exa Search",
+      "Contents API",
+      "Research"
+    ],
+    "primaryUrl": "https://exa.ai/",
+    "docsUrl": "https://exa.ai/blog/best-free-web-search-apis",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href='https://exa.ai/' target='_blank' rel='noopener noreferrer'>exa.ai</a> (no card required).",
+      "Generate an API key from your dashboard and start calling <code>api.exa.ai/search</code>."
+    ],
+    "gotcha": "One of the most generous recurring monthly free web search allowances for AI developers.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl -X POST https://api.exa.ai/search -H \"x-api-key: $EXA_API_KEY\" \\\n  -H \"Content-Type: application/json\" -d '{\"query\":\"open source coding agents\"}'",
+    "secondaryCode": "import os, requests\nprint(requests.post('https://api.exa.ai/search', headers={'x-api-key': os.environ['EXA_API_KEY']}, json={'query':'open source coding agents'}).json())",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://exa.ai/blog/best-free-web-search-apis"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "firecrawl",
+    "kind": "api",
+    "name": "Firecrawl",
+    "modalities": [
+      "search",
+      "ocr",
+      "text"
+    ],
+    "badges": [
+      "Scrape + Crawl"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": true
+    },
+    "desc": "Turn websites into clean LLM-ready Markdown, JSON, and search context — supports scrape, crawl, map, and search.",
+    "quota": "1,000 free credits / month (no card)",
+    "trainingPolicy": "Check Firecrawl terms",
+    "models": [
+      "Scrape",
+      "Crawl",
+      "Search"
+    ],
+    "primaryUrl": "https://firecrawl.dev/",
+    "docsUrl": "https://docs.firecrawl.dev",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href='https://firecrawl.dev/' target='_blank' rel='noopener noreferrer'>firecrawl.dev</a> (no card).",
+      "Copy your API key and call <code>/v1/scrape</code> or install the Firecrawl CLI/SDK."
+    ],
+    "gotcha": "Open-source core can also be self-hosted if you outgrow the 1,000 monthly credits.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl -X POST https://api.firecrawl.dev/v1/scrape -H \"Authorization: Bearer $FIRECRAWL_API_KEY\" \\\n  -H \"Content-Type: application/json\" -d '{\"url\":\"https://example.com\",\"formats\":[\"markdown\"]}'",
+    "secondaryCode": "import os, requests\nprint(requests.post('https://api.firecrawl.dev/v1/scrape', headers={'Authorization': f\"Bearer {os.environ['FIRECRAWL_API_KEY']}\"}, json={'url':'https://example.com','formats':['markdown']}).json())",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://docs.firecrawl.dev"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "jina-ai",
+    "kind": "api",
+    "name": "Jina AI (Reader, Embed, Rerank, OCR)",
+    "modalities": [
+      "search",
+      "embeddings",
+      "ocr"
+    ],
+    "badges": [
+      "Keyless Reader",
+      "10M Tokens"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "All-in-one search foundation key: Reader (URL→Markdown), Web Search, Embeddings, Reranker, and OCR.",
+    "quota": "10M free tokens (key) · Reader 20 RPM keyless",
+    "trainingPolicy": "Non-commercial free key (CC-BY-NC)",
+    "models": [
+      "Jina Reader",
+      "Embeddings v3",
+      "Reranker",
+      "OCR"
+    ],
+    "primaryUrl": "https://jina.ai/api-key/",
+    "docsUrl": "https://jina.ai/api-dashboard/pricing/",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Try Reader instantly with zero key: prepend <code>https://r.jina.ai/</code> to any URL (20 RPM).",
+      "For 500 RPM + 10M free tokens across Search, Embeddings, Reranker & OCR, create a free key at <a href='https://jina.ai/api-key/' target='_blank' rel='noopener noreferrer'>jina.ai/api-key</a>."
+    ],
+    "gotcha": "The free 10M-token key is licensed for non-commercial experimentation.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Zero-key URL to Markdown!\ncurl \"https://r.jina.ai/https://example.com\"\n\n# With free key:\ncurl \"https://r.jina.ai/https://example.com\" -H \"Authorization: Bearer $JINA_API_KEY\"",
+    "secondaryCode": "import requests\nprint(requests.get('https://r.jina.ai/https://example.com', timeout=30).text[:500])",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://jina.ai/api-dashboard/pricing/"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "serper",
+    "kind": "api",
+    "name": "Serper (Google Search API)",
+    "modalities": [
+      "search"
+    ],
+    "badges": [
+      "Google SERP"
+    ],
+    "status": "credits",
+    "flags": {
+      "noCard": true,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Fast, low-cost Google Search results API returning structured JSON (web, news, images, maps) for AI agents.",
+    "quota": "2,500 free queries (one-time, no card)",
+    "trainingPolicy": "Check Serper terms",
+    "models": [
+      "Google Search JSON",
+      "News",
+      "Images"
+    ],
+    "primaryUrl": "https://serper.dev/",
+    "docsUrl": "https://serper.dev/playground",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href='https://serper.dev/' target='_blank' rel='noopener noreferrer'>serper.dev</a> (no card).",
+      "Copy your API key and send POST requests to <code>google.serper.dev/search</code>."
+    ],
+    "gotcha": "One-time 2,500 query allowance — great for prototyping agent search tools.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl -X POST https://google.serper.dev/search -H \"X-API-KEY: $SERPER_API_KEY\" \\\n  -H \"Content-Type: application/json\" -d '{\"q\":\"Free AI Guide\"}'",
+    "secondaryCode": "import os, requests\nprint(requests.post('https://google.serper.dev/search', headers={'X-API-KEY': os.environ['SERPER_API_KEY']}, json={'q':'Free AI Guide'}).json())",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://serper.dev/playground"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "voyage-ai",
+    "kind": "api",
+    "name": "Voyage AI (by MongoDB)",
+    "modalities": [
+      "embeddings"
+    ],
+    "badges": [
+      "200M Free Tokens"
+    ],
+    "status": "credits",
+    "flags": {
+      "noCard": true,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": false
+    },
+    "desc": "Top-ranked embedding and reranking models for RAG, semantic search, code search, finance, and legal retrieval.",
+    "quota": "200M free tokens (voyage-4 / rerank-3, no card)",
+    "trainingPolicy": "No training on inputs",
+    "models": [
+      "voyage-4-large",
+      "voyage-code-4",
+      "rerank-3"
+    ],
+    "primaryUrl": "https://docs.voyageai.com/docs/api-key-and-installation",
+    "docsUrl": "https://docs.voyageai.com/docs/pricing",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up with email + password (no card, no phone) and verify your email.",
+      "Create an API key in the Voyage AI dashboard.",
+      "Use up to 200M free tokens across <code>voyage-4-large</code>, <code>voyage-4</code>, <code>voyage-code-4</code>, and <code>rerank-3</code>."
+    ],
+    "gotcha": "One-time per-account token grant (does not reset monthly); Batch API is excluded.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl https://api.voyageai.com/v1/embeddings -H \"Authorization: Bearer $VOYAGE_API_KEY\" \\\n  -H \"Content-Type: application/json\" -d '{\"model\":\"voyage-4-lite\",\"input\":[\"Hello RAG\"]}'",
+    "secondaryCode": "import os, requests\nprint(requests.post('https://api.voyageai.com/v1/embeddings', headers={'Authorization': f\"Bearer {os.environ['VOYAGE_API_KEY']}\"}, json={'model':'voyage-4-lite','input':['Hello RAG']}).json())",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://docs.voyageai.com/docs/pricing"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "mixedbread",
+    "kind": "api",
+    "name": "Mixedbread",
+    "modalities": [
+      "embeddings"
+    ],
+    "badges": [
+      "Embeddings + Rerank"
+    ],
+    "status": "credits",
+    "flags": {
+      "noCard": true,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Developer-friendly embedding and reranking APIs built for accurate retrieval and hybrid search.",
+    "quota": "$5 one-time credits (no card)",
+    "trainingPolicy": "Check Mixedbread terms",
+    "models": [
+      "mxbai-embed",
+      "mxbai-rerank"
+    ],
+    "primaryUrl": "https://www.mixedbread.com/",
+    "docsUrl": "https://www.mixedbread.com/docs",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href='https://www.mixedbread.com/' target='_blank' rel='noopener noreferrer'>mixedbread.com</a> (no card).",
+      "Create an API key in your dashboard to claim $5 in starter credits."
+    ],
+    "gotcha": "One-time credit grant ideal for testing RAG retrieval quality against Cohere/Voyage.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# See docs: https://www.mixedbread.com/docs",
+    "secondaryCode": "# pip install mixedbread",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://www.mixedbread.com/docs"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "pinecone",
+    "kind": "api",
+    "name": "Pinecone (Starter)",
+    "modalities": [
+      "embeddings"
+    ],
+    "badges": [
+      "Vector DB"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": false
+    },
+    "desc": "Managed serverless vector database with built-in hosted embeddings and reranking for RAG projects.",
+    "quota": "2 GB storage + 5M embedding tokens/mo free",
+    "trainingPolicy": "Enterprise-grade isolation",
+    "models": [
+      "Serverless Index",
+      "Hosted Embeddings"
+    ],
+    "primaryUrl": "https://www.pinecone.io/",
+    "docsUrl": "https://docs.pinecone.io/",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Create a free Starter account at <a href='https://www.pinecone.io/' target='_blank' rel='noopener noreferrer'>pinecone.io</a>.",
+      "Copy your API key and create a serverless index."
+    ],
+    "gotcha": "Includes both vector storage and hosted inference embeddings on the free Starter plan.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Docs: https://docs.pinecone.io/",
+    "secondaryCode": "# pip install pinecone",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://docs.pinecone.io/"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "qdrant",
+    "kind": "api",
+    "name": "Qdrant Cloud",
+    "modalities": [
+      "embeddings"
+    ],
+    "badges": [
+      "Vector DB",
+      "Open Source"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "High-performance open-source vector database with a forever-free managed cloud cluster for RAG & semantic search.",
+    "quota": "Free cluster: 1 GB RAM, 4 GB disk",
+    "trainingPolicy": "Isolated cluster",
+    "models": [
+      "Qdrant Cloud",
+      "Hybrid Search"
+    ],
+    "primaryUrl": "https://qdrant.tech/cloud/",
+    "docsUrl": "https://qdrant.tech/documentation/",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href='https://qdrant.tech/cloud/' target='_blank' rel='noopener noreferrer'>qdrant.tech/cloud</a>.",
+      "Launch the free-tier cluster and generate an API key."
+    ],
+    "gotcha": "Inactive free clusters may pause after inactivity — wake them from the dashboard anytime.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Docs: https://qdrant.tech/documentation/",
+    "secondaryCode": "# pip install qdrant-client",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://qdrant.tech/documentation/"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "cartesia",
+    "kind": "api",
+    "name": "Cartesia (Sonic TTS)",
+    "modalities": [
+      "audio"
+    ],
+    "badges": [
+      "Ultra-Low Latency TTS"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "State-space voice AI platform delivering ultra-fast streaming Text-to-Speech (~90ms TTFA) and STT for real-time voice agents.",
+    "quota": "20,000 credits / month (~27 min Sonic TTS)",
+    "trainingPolicy": "Personal / eval only on Free",
+    "models": [
+      "Sonic 3.6 TTS",
+      "Ink STT"
+    ],
+    "primaryUrl": "https://www.cartesia.ai/",
+    "docsUrl": "https://www.cartesia.ai/pricing",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up free at <a href='https://www.cartesia.ai/' target='_blank' rel='noopener noreferrer'>cartesia.ai</a>.",
+      "Create an API key from the console (20K monthly credits reset automatically with no overages)."
+    ],
+    "gotcha": "Free plan is for evaluation & personal use; commercial licensing starts on the $5/mo Pro plan.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Docs: https://docs.cartesia.ai/",
+    "secondaryCode": "# pip install cartesia",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://www.cartesia.ai/pricing"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "speechmatics",
+    "kind": "api",
+    "name": "Speechmatics",
+    "modalities": [
+      "audio"
+    ],
+    "badges": [
+      "55+ Lang STT"
+    ],
+    "status": "credits",
+    "flags": {
+      "noCard": true,
+      "recurring": false,
+      "indic": true,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": false
+    },
+    "desc": "Enterprise-grade batch & real-time speech-to-text across 55+ languages (strong accent handling & diarization).",
+    "quota": "$100 free signup credits (no card)",
+    "trainingPolicy": "Check workspace retention",
+    "models": [
+      "Batch STT",
+      "Real-time STT"
+    ],
+    "primaryUrl": "https://www.speechmatics.com/",
+    "docsUrl": "https://docs.speechmatics.com",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Create a developer account at <a href='https://www.speechmatics.com/' target='_blank' rel='noopener noreferrer'>speechmatics.com</a>.",
+      "Generate an API key from the portal to use your $100 starter balance."
+    ],
+    "gotcha": "One-time credit grant — generous for evaluating transcription accuracy on real audio.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Docs: https://docs.speechmatics.com",
+    "secondaryCode": "# pip install speechmatics-python",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://docs.speechmatics.com"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "gladia",
+    "kind": "api",
+    "name": "Gladia",
+    "modalities": [
+      "audio"
+    ],
+    "badges": [
+      "STT + Diarization"
+    ],
+    "status": "credits",
+    "flags": {
+      "noCard": true,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": false
+    },
+    "desc": "Fast async and real-time multilingual transcription API built for meetings, voice agents, and audio analytics.",
+    "quota": "€50 free signup credits (valid 1 year)",
+    "trainingPolicy": "Check Gladia retention docs",
+    "models": [
+      "Solaria-3 STT",
+      "Real-time API"
+    ],
+    "primaryUrl": "https://www.gladia.io/",
+    "docsUrl": "https://docs.gladia.io",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href='https://www.gladia.io/' target='_blank' rel='noopener noreferrer'>gladia.io</a>.",
+      "Copy your API key from the dashboard; new accounts receive €50 in credits valid for 1 year."
+    ],
+    "gotcha": "One-time credit balance — great for long prototyping runs.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Docs: https://docs.gladia.io",
+    "secondaryCode": "# See https://docs.gladia.io for Python quickstart",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://docs.gladia.io"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "unreal-speech",
+    "kind": "api",
+    "name": "Unreal Speech",
+    "modalities": [
+      "audio"
+    ],
+    "badges": [
+      "TTS API"
+    ],
+    "status": "credits",
+    "flags": {
+      "noCard": true,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Low-cost natural text-to-speech REST API offering a sizable starter character allowance.",
+    "quota": "250,000 characters free plan",
+    "trainingPolicy": "Check Unreal Speech terms",
+    "models": [
+      "Natural TTS voices"
+    ],
+    "primaryUrl": "https://unrealspeech.com/",
+    "docsUrl": "https://docs.unrealspeech.com/reference/getting-started-with-your-api",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href='https://unrealspeech.com/' target='_blank' rel='noopener noreferrer'>unrealspeech.com</a>.",
+      "Generate your bearer token from the dashboard."
+    ],
+    "gotcha": "Good budget TTS alternative once ElevenLabs/Cartesia monthly allowances run out.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Docs: https://docs.unrealspeech.com/reference/getting-started-with-your-api",
+    "secondaryCode": "# See docs for Python SDK",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://docs.unrealspeech.com/reference/getting-started-with-your-api"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "clipdrop",
+    "kind": "api",
+    "name": "Clipdrop API",
+    "modalities": [
+      "image"
+    ],
+    "badges": [
+      "Image Editing"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Image editing API suite: background removal, cleanup, upscaling, relighting, and text-to-image utilities.",
+    "quota": "100 API calls / day free tier",
+    "trainingPolicy": "Check Clipdrop terms",
+    "models": [
+      "Remove BG",
+      "Cleanup",
+      "Upscale"
+    ],
+    "primaryUrl": "https://clipdrop.co/apis",
+    "docsUrl": "https://clipdrop.co/apis/docs",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign in at <a href='https://clipdrop.co/apis' target='_blank' rel='noopener noreferrer'>clipdrop.co/apis</a>.",
+      "Generate a free API key (100 calls/day)."
+    ],
+    "gotcha": "Super practical for product/design workflows needing programmatic background removal or cleanup.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl -X POST https://clipdrop-api.co/text-to-image/v1 \\\n  -H \"x-api-key: $CLIPDROP_API_KEY\" -F 'prompt=minimal desk' --output out.png",
+    "secondaryCode": "import os, requests\nr = requests.post('https://clipdrop-api.co/text-to-image/v1', headers={'x-api-key': os.environ['CLIPDROP_API_KEY']}, files={'prompt': (None, 'minimal desk')})\nopen('out.png','wb').write(r.content)",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://clipdrop.co/apis/docs"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "leonardo-ai",
+    "kind": "api",
+    "name": "Leonardo.Ai API",
+    "modalities": [
+      "image",
+      "video"
+    ],
+    "badges": [
+      "Image + Video"
+    ],
+    "status": "credits",
+    "flags": {
+      "noCard": true,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Unified media API spanning image, video, 3D, and audio generation models with non-expiring starter credit.",
+    "quota": "$5 free API credit (does not expire)",
+    "trainingPolicy": "Check Leonardo terms",
+    "models": [
+      "Image Gen",
+      "Video Gen",
+      "3D/Audio"
+    ],
+    "primaryUrl": "https://leonardo.ai/api",
+    "docsUrl": "https://docs.leonardo.ai",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href='https://leonardo.ai/api' target='_blank' rel='noopener noreferrer'>leonardo.ai/api</a>.",
+      "Create a Production/Sandbox API key from the developer console."
+    ],
+    "gotcha": "API credit pool is separate from the consumer web app's daily tokens.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Docs: https://docs.leonardo.ai",
+    "secondaryCode": "# See docs for REST/Python examples",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://docs.leonardo.ai"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "stability-ai",
+    "kind": "api",
+    "name": "Stability AI API",
+    "modalities": [
+      "image"
+    ],
+    "badges": [
+      "Stable Diffusion"
+    ],
+    "status": "credits",
+    "flags": {
+      "noCard": true,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Official REST API for Stable Diffusion image generation, editing, upscaling, and control tools.",
+    "quota": "25 free credits for new accounts",
+    "trainingPolicy": "Check Stability terms",
+    "models": [
+      "SD3 / Core",
+      "Image Edit",
+      "Upscale"
+    ],
+    "primaryUrl": "https://platform.stability.ai/",
+    "docsUrl": "https://docs.stability.ai",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href='https://platform.stability.ai/' target='_blank' rel='noopener noreferrer'>platform.stability.ai</a>.",
+      "Copy your API key to use your 25 starter credits."
+    ],
+    "gotcha": "Small one-time trial — best for testing official SD endpoints before paying.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Docs: https://docs.stability.ai",
+    "secondaryCode": "# See docs for Python examples",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://docs.stability.ai"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "kling-ai",
+    "kind": "api",
+    "name": "Kling AI API",
+    "modalities": [
+      "video",
+      "image"
+    ],
+    "badges": [
+      "Video Gen"
+    ],
+    "status": "credits",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "High-quality AI video and image generation API offering limited free credits for experimentation.",
+    "quota": "Free daily/trial credits (verify dev portal)",
+    "trainingPolicy": "Check Kling terms",
+    "models": [
+      "Kling Video",
+      "Image-to-Video"
+    ],
+    "primaryUrl": "https://kling.ai/dev",
+    "docsUrl": "https://kling.ai/dev",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign in at <a href='https://kling.ai/dev' target='_blank' rel='noopener noreferrer'>kling.ai/dev</a>.",
+      "Create an API key and inspect current free credit allowances on the developer dashboard."
+    ],
+    "gotcha": "Video API quotas change frequently — verify active free credits in the console before integrating.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Docs: https://kling.ai/dev",
+    "secondaryCode": "# See developer portal for SDK examples",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://kling.ai/dev"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "llamaparse",
+    "kind": "api",
+    "name": "LlamaParse (LlamaIndex)",
+    "modalities": [
+      "ocr",
+      "text",
+      "embeddings"
+    ],
+    "badges": [
+      "10K Pages/Mo"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Agentic PDF/document OCR and parsing API turning complex tables, scans, and slides into clean Markdown/JSON for RAG.",
+    "quota": "10,000 credits / month (~10K Fast OCR pages)",
+    "trainingPolicy": "Check LlamaCloud terms",
+    "models": [
+      "Fast OCR",
+      "Agentic Parse",
+      "JSON Extract"
+    ],
+    "primaryUrl": "https://www.llamaindex.ai/llamaparse",
+    "docsUrl": "https://docs.cloud.llamaindex.ai",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href='https://www.llamaindex.ai/llamaparse' target='_blank' rel='noopener noreferrer'>LlamaIndex Cloud</a>.",
+      "Generate an API key from the dashboard (10,000 credits reset monthly)."
+    ],
+    "gotcha": "Fast tier parses ~1 page per credit; heavier Agentic Plus modes consume more credits per page.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Docs: https://docs.cloud.llamaindex.ai",
+    "secondaryCode": "# pip install llama-cloud-services",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://docs.cloud.llamaindex.ai"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "ocr-space",
+    "kind": "api",
+    "name": "OCR.space",
+    "modalities": [
+      "ocr"
+    ],
+    "badges": [
+      "25K Req/Mo"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": true,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Simple, dependable REST OCR API for extracting text from images and PDFs in dozens of languages.",
+    "quota": "25,000 req / month (500/day per IP)",
+    "trainingPolicy": "Public API terms",
+    "models": [
+      "Engine 1",
+      "Engine 2 (Auto-lang)"
+    ],
+    "primaryUrl": "https://ocr.space/ocrapi",
+    "docsUrl": "https://ocr.space/ocrapi",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Register for a free API key at <a href='https://ocr.space/ocrapi' target='_blank' rel='noopener noreferrer'>ocr.space/ocrapi</a>.",
+      "Pass <code>apikey</code> header or parameter with your image URL or uploaded file."
+    ],
+    "gotcha": "Free tier caps individual uploaded file size (1 MB) — great for receipts, forms, and screenshots.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl \"https://api.ocr.space/parse/imageurl?apikey=$OCR_SPACE_KEY&url=https://example.com/scan.png\"",
+    "secondaryCode": "import os, requests\nprint(requests.get('https://api.ocr.space/parse/imageurl', params={'apikey': os.environ['OCR_SPACE_KEY'], 'url': 'https://example.com/scan.png'}).json())",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://ocr.space/ocrapi"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "deepl",
+    "kind": "api",
+    "name": "DeepL API (Developer)",
+    "modalities": [
+      "indic",
+      "text"
+    ],
+    "badges": [
+      "Translation"
+    ],
+    "status": "credits",
+    "flags": {
+      "noCard": true,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": false
+    },
+    "desc": "Industry-leading neural translation API with strong quality across 30+ global languages.",
+    "quota": "1M characters one-time (Developer, no card)",
+    "trainingPolicy": "Not stored/trained on API",
+    "models": [
+      "DeepL Translate"
+    ],
+    "primaryUrl": "https://www.deepl.com/pro-api",
+    "docsUrl": "https://developers.deepl.com/docs",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up for the Developer plan at <a href='https://www.deepl.com/pro-api' target='_blank' rel='noopener noreferrer'>deepl.com/pro-api</a>.",
+      "Generate an auth key and send text to <code>api-free.deepl.com/v2/translate</code>."
+    ],
+    "gotcha": "Note: DeepL closed its old 500K chars/month recurring Free plan to new signups in favor of the 1M one-time allowance.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl -X POST https://api-free.deepl.com/v2/translate -H \"Authorization: DeepL-Auth-Key $DEEPL_KEY\" \\\n  -d 'text=Hello world&target_lang=DE'",
+    "secondaryCode": "import os, requests\nprint(requests.post('https://api-free.deepl.com/v2/translate', headers={'Authorization': f\"DeepL-Auth-Key {os.environ['DEEPL_KEY']}\"}, data={'text':'Hello','target_lang':'DE'}).json())",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://developers.deepl.com/docs"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "libretranslate",
+    "kind": "api",
+    "name": "LibreTranslate / MyMemory",
+    "modalities": [
+      "text",
+      "indic"
+    ],
+    "badges": [
+      "Open Source",
+      "Keyless Option"
+    ],
+    "status": "nokey",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": true,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "Open-source machine translation ecosystem: MyMemory offers 5,000 words/day without a key, and LibreTranslate can be self-hosted free forever.",
+    "quota": "MyMemory: 5,000 words/day (no key) · Self-host LibreTranslate unlimited",
+    "trainingPolicy": "Open-source / self-hostable",
+    "models": [
+      "MyMemory API",
+      "LibreTranslate OSS"
+    ],
+    "primaryUrl": "https://mymemory.translated.net/doc/",
+    "docsUrl": "https://github.com/LibreTranslate/LibreTranslate",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Call MyMemory directly with zero API key for quick translations (up to 5,000 words/day).",
+      "Or self-host <strong>LibreTranslate</strong> locally via Docker/pip for unlimited private translation."
+    ],
+    "gotcha": "Public LibreTranslate mirrors require a key/rate limit; MyMemory is keyless for light use.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl \"https://api.mymemory.translated.net/get?q=Hello%20world!&langpair=en|hi\"",
+    "secondaryCode": "import requests\nprint(requests.get('https://api.mymemory.translated.net/get', params={'q':'Hello world!','langpair':'en|hi'}).json()['responseData']['translatedText'])",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://github.com/LibreTranslate/LibreTranslate"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "cline-cli",
+    "kind": "terminal",
+    "name": "Cline CLI",
+    "modalities": [
+      "coding-agent",
+      "byok",
+      "local",
+      "text"
+    ],
+    "badges": [
+      "Open Source",
+      "IDE + CLI"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "Autonomous coding agent for terminal, VS Code & JetBrains with headless automation, MCP plugins, and full BYOK free-key support.",
+    "installCmd": "npm install -g cline",
+    "runCmd": "cline \"build a feature\"",
+    "freeMode": "Free open-source CLI + BYOK / Ollama",
+    "surface": "CLI, VS Code, JetBrains, Desktop",
+    "authNeed": "BYOK free API key or Ollama",
+    "license": "Open Source (Apache 2.0)",
+    "models": [
+      "BYOK any LLM",
+      "Ollama local",
+      "Plugins"
+    ],
+    "primaryUrl": "https://github.com/cline/cline",
+    "docsUrl": "https://docs.cline.bot/getting-started/installing-cline",
+    "checkMethod": "npm + Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Install globally via <code>npm install -g cline</code> (also available as VS Code/JetBrains extension).",
+      "Run <code>cline auth</code> and pick a free provider (OpenRouter, Gemini, Groq) or local Ollama.",
+      "Run tasks interactively or pipe text directly: <code>cat README.md | cline \"summarize\"</code>."
+    ],
+    "gotcha": "Always install the latest version (Cline recovered swiftly from a Feb 2026 npm incident on v2.3.0).",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "npm install -g cline",
+    "secondaryCode": "cline auth\ncline \"explain this repo\"",
+    "verify": {
+      "docsUrl": "https://docs.cline.bot/getting-started/installing-cline",
+      "type": "npm_and_docs",
+      "npmPackage": "cline",
+      "githubRepo": "cline/cline"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": "3.0.77"
+  },
+  {
+    "id": "crush",
+    "kind": "terminal",
+    "name": "Charm Crush",
+    "modalities": [
+      "coding-agent",
+      "byok",
+      "local",
+      "text"
+    ],
+    "badges": [
+      "Charmbracelet",
+      "Go TUI"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "Sleek terminal AI coding agent built in Go by Charmbracelet (replacing Mods). Works seamlessly with free BYOK API keys and local Ollama.",
+    "installCmd": "brew install charmbracelet/tap/crush",
+    "runCmd": "crush",
+    "freeMode": "Free CLI + BYOK / Ollama",
+    "surface": "macOS, Linux, Windows (Go)",
+    "authNeed": "BYOK free API key or Ollama",
+    "license": "FSL-1.1-MIT",
+    "models": [
+      "OpenRouter / Gemini / Groq",
+      "Ollama local"
+    ],
+    "primaryUrl": "https://github.com/charmbracelet/crush",
+    "docsUrl": "https://charm.land/",
+    "checkMethod": "GitHub Release",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Install from <a href='https://github.com/charmbracelet/crush' target='_blank' rel='noopener noreferrer'>charmbracelet/crush</a> (Homebrew, Go, or release binary).",
+      "Point it at your free OpenRouter, Gemini, Groq, or local Ollama endpoint.",
+      "Run <code>crush</code> inside any repository."
+    ],
+    "gotcha": "Charmbracelet officially archived Mods on March 9, 2026 to focus all development on Crush.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "# Homebrew\nbrew install charmbracelet/tap/crush\n\n# Go\ngo install github.com/charmbracelet/crush@latest",
+    "secondaryCode": "cd your-project\ncrush",
+    "verify": {
+      "docsUrl": "https://charm.land/",
+      "type": "github_and_docs",
+      "githubRepo": "charmbracelet/crush"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "simonw-llm",
+    "kind": "terminal",
+    "name": "llm (by Simon Willison)",
+    "modalities": [
+      "text",
+      "byok",
+      "local",
+      "embeddings"
+    ],
+    "badges": [
+      "Open Source",
+      "Swiss-Army CLI"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "Legendarily practical CLI & Python library for piping shell outputs into Gemini, Groq, OpenRouter, Ollama, and local embedding models.",
+    "installCmd": "pip install llm",
+    "runCmd": "llm \"explain awk\"",
+    "freeMode": "100% Free CLI + BYOK / Ollama",
+    "surface": "macOS, Linux, Windows (Python)",
+    "authNeed": "Free key plugin or local Ollama",
+    "license": "Apache 2.0",
+    "models": [
+      "llm-gemini",
+      "llm-openrouter",
+      "llm-ollama"
+    ],
+    "primaryUrl": "https://github.com/simonw/llm",
+    "docsUrl": "https://github.com/simonw/llm",
+    "checkMethod": "GitHub Release",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Install with <code>pip install llm</code> (or <code>brew install llm</code>).",
+      "Add a free plugin like <code>llm install llm-gemini</code> or <code>llm install llm-ollama</code>.",
+      "Pipe anything from your terminal: <code>git diff | llm \"write a commit message\"</code>."
+    ],
+    "gotcha": "Best lightweight non-agent CLI for scripting, summarization, and embeddings.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "pip install llm\nllm install llm-gemini",
+    "secondaryCode": "git diff | llm \"summarize changes\"",
+    "verify": {
+      "docsUrl": "https://github.com/simonw/llm",
+      "type": "github_and_docs",
+      "githubRepo": "simonw/llm"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "llama-cpp",
+    "kind": "terminal",
+    "name": "llama.cpp",
+    "modalities": [
+      "local",
+      "text",
+      "coding-agent",
+      "multimodal"
+    ],
+    "badges": [
+      "Unlimited Local",
+      "C/C++"
+    ],
+    "status": "local",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": true,
+      "openaiCompat": true,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "The ultra-fast C/C++ inference engine powering local AI — runs GGUF LLMs, vision & coding models with a built-in OpenAI-compatible server.",
+    "installCmd": "brew install llama.cpp",
+    "runCmd": "llama-server -hf Qwen/...",
+    "freeMode": "Unlimited forever offline",
+    "surface": "macOS, Linux, Windows (CPU/GPU)",
+    "authNeed": "None — 100% offline",
+    "license": "MIT",
+    "models": [
+      "Any GGUF model",
+      "OpenAI-compat server"
+    ],
+    "primaryUrl": "https://github.com/ggml-org/llama.cpp",
+    "docsUrl": "https://github.com/ggml-org/llama.cpp",
+    "checkMethod": "GitHub Release",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Install via <code>brew install llama.cpp</code> or download a prebuilt release binary.",
+      "Run <code>llama-cli</code> interactively or start <code>llama-server</code> to serve any CLI agent locally."
+    ],
+    "gotcha": "Lower overhead and finer GPU/RAM tuning than Ollama; ideal for power users.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "# macOS / Linux (Homebrew)\nbrew install llama.cpp",
+    "secondaryCode": "llama-server --port 8080 -m your-model.gguf",
+    "verify": {
+      "docsUrl": "https://github.com/ggml-org/llama.cpp",
+      "type": "github_and_docs",
+      "githubRepo": "ggml-org/llama.cpp"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "whisper-cpp",
+    "kind": "terminal",
+    "name": "whisper.cpp",
+    "modalities": [
+      "local",
+      "audio"
+    ],
+    "badges": [
+      "Offline STT",
+      "C/C++"
+    ],
+    "status": "local",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": true,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "High-speed offline port of OpenAI Whisper in C/C++ with Metal, CUDA, and CPU support — zero API fees or upload limits.",
+    "installCmd": "brew install whisper-cpp",
+    "runCmd": "whisper-cli -m model.bin -f audio.wav",
+    "freeMode": "Unlimited offline transcription",
+    "surface": "macOS, Linux, Windows",
+    "authNeed": "None — 100% offline",
+    "license": "MIT",
+    "models": [
+      "whisper base/small/large-v3"
+    ],
+    "primaryUrl": "https://github.com/ggml-org/whisper.cpp",
+    "docsUrl": "https://github.com/ggml-org/whisper.cpp",
+    "checkMethod": "GitHub Release",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Install via Homebrew (<code>brew install whisper-cpp</code>) or build with CMake from GitHub.",
+      "Download a ggml model file (e.g., <code>base.en</code> or <code>large-v3-turbo</code>).",
+      "Convert audio to 16 kHz WAV with FFmpeg and transcribe offline."
+    ],
+    "gotcha": "Runs surprisingly fast even without a GPU on Apple Silicon (Metal) or modern CPUs.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "brew install whisper-cpp\n# or clone & build with cmake",
+    "secondaryCode": "ffmpeg -i input.mp3 -ar 16000 -ac 1 out.wav\nwhisper-cli -m ggml-base.en.bin -f out.wav",
+    "verify": {
+      "docsUrl": "https://github.com/ggml-org/whisper.cpp",
+      "type": "github_and_docs",
+      "githubRepo": "ggml-org/whisper.cpp"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "piper-tts",
+    "kind": "terminal",
+    "name": "Piper TTS",
+    "modalities": [
+      "local",
+      "audio"
+    ],
+    "badges": [
+      "Offline TTS",
+      "Fast Neural"
+    ],
+    "status": "local",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "Fast, lightweight local neural text-to-speech engine that generates natural spoken audio completely offline (even on Raspberry Pi).",
+    "installCmd": "pip install piper-tts",
+    "runCmd": "echo 'Hello' | piper --model en_US-lessac-medium --output_file out.wav",
+    "freeMode": "Unlimited offline speech synthesis",
+    "surface": "macOS, Linux, Windows, ARM",
+    "authNeed": "None — 100% offline",
+    "license": "GPL-3.0",
+    "models": [
+      "Dozens of local voices"
+    ],
+    "primaryUrl": "https://github.com/OHF-Voice/piper1-gpl",
+    "docsUrl": "https://github.com/OHF-Voice/piper1-gpl",
+    "checkMethod": "GitHub Release",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Install with <code>pip install piper-tts</code>.",
+      "Download a voice model (.onnx) and pipe text into <code>piper</code> to emit WAV audio locally."
+    ],
+    "gotcha": "Pair with <code>whisper.cpp</code> + <code>Ollama</code> for a 100% free, offline voice assistant.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "pip install piper-tts",
+    "secondaryCode": "echo 'Hello Free AI Guide' | piper --model en_US-lessac-medium --output_file out.wav",
+    "verify": {
+      "docsUrl": "https://github.com/OHF-Voice/piper1-gpl",
+      "type": "github_and_docs",
+      "githubRepo": "OHF-Voice/piper1-gpl"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "openai-whisper-local",
+    "kind": "terminal",
+    "name": "OpenAI Whisper (Local)",
+    "modalities": [
+      "local",
+      "audio"
+    ],
+    "badges": [
+      "Offline STT",
+      "Python"
+    ],
+    "status": "local",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": true,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "Official open-source Python CLI for multilingual speech recognition and translation across 99 languages (including Hindi, Tamil, Telugu, etc.).",
+    "installCmd": "pip install -U openai-whisper",
+    "runCmd": "whisper audio.mp3 --model turbo",
+    "freeMode": "Unlimited offline transcription",
+    "surface": "macOS, Linux, Windows (FFmpeg)",
+    "authNeed": "None — 100% offline",
+    "license": "MIT",
+    "models": [
+      "whisper turbo",
+      "large-v3",
+      "small"
+    ],
+    "primaryUrl": "https://github.com/openai/whisper",
+    "docsUrl": "https://github.com/openai/whisper",
+    "checkMethod": "GitHub Release",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Install FFmpeg, then run <code>pip install -U openai-whisper</code>.",
+      "Transcribe any audio/video file straight from your terminal with subtitles (.srt/.vtt/txt)."
+    ],
+    "gotcha": "Use <code>whisper.cpp</code> if you want faster CPU/Apple-Silicon execution without PyTorch.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "pip install -U openai-whisper",
+    "secondaryCode": "whisper meeting.mp3 --model turbo --output_format srt",
+    "verify": {
+      "docsUrl": "https://github.com/openai/whisper",
+      "type": "github_and_docs",
+      "githubRepo": "openai/whisper"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "surya-ocr",
+    "kind": "terminal",
+    "name": "Surya OCR (Local)",
+    "modalities": [
+      "local",
+      "ocr",
+      "multimodal"
+    ],
+    "badges": [
+      "Offline OCR",
+      "Layout + Tables"
+    ],
+    "status": "local",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": true,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "Open-source multilingual OCR, layout analysis, and reading-order detection toolkit supporting 90+ languages completely offline.",
+    "installCmd": "pip install surya-ocr",
+    "runCmd": "surya_ocr path/to/doc.pdf",
+    "freeMode": "Unlimited local document OCR",
+    "surface": "macOS, Linux, Windows (Python)",
+    "authNeed": "None — 100% offline",
+    "license": "Open Weights",
+    "models": [
+      "OCR 90+ langs",
+      "Layout Detection"
+    ],
+    "primaryUrl": "https://github.com/datalab-to/surya",
+    "docsUrl": "https://github.com/datalab-to/surya",
+    "checkMethod": "GitHub Release",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Install with <code>pip install surya-ocr</code>.",
+      "Run <code>surya_ocr document.pdf</code> to extract structured text and layout blocks locally."
+    ],
+    "gotcha": "Much faster with a GPU/Apple Silicon; great free self-hosted alternative to paid OCR APIs.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "pip install surya-ocr",
+    "secondaryCode": "surya_ocr invoice.pdf",
+    "verify": {
+      "docsUrl": "https://github.com/datalab-to/surya",
+      "type": "github_and_docs",
+      "githubRepo": "datalab-to/surya"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "charm-mods",
+    "kind": "terminal",
+    "name": "Charmbracelet Mods",
+    "modalities": [
+      "text",
+      "byok"
+    ],
+    "badges": [
+      "Archived Mar 2026"
+    ],
+    "status": "off",
+    "flags": {
+      "noCard": false,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "Archived on March 9, 2026 — Charmbracelet sunset Mods to focus on Charm Crush.",
+    "installCmd": "Replaced by: brew install charmbracelet/tap/crush",
+    "runCmd": "See Charm Crush",
+    "freeMode": "Archived / replaced by Crush",
+    "surface": "Terminal CLI",
+    "authNeed": "N/A",
+    "license": "MIT",
+    "models": [
+      "Archived"
+    ],
+    "primaryUrl": "https://github.com/charmbracelet/mods",
+    "docsUrl": "https://github.com/charmbracelet/crush",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Switch to <strong>Charm Crush</strong> (listed under Terminal & CLI Tools) or <code>simonw/llm</code> for shell piping."
+    ],
+    "gotcha": "Kept here so visitors skip old tutorials recommending Mods.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "# Archived Mar 9, 2026 — use Charm Crush instead:",
+    "secondaryCode": "brew install charmbracelet/tap/crush",
+    "verify": {
+      "docsUrl": "https://github.com/charmbracelet/crush",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "brave-search",
+    "kind": "api",
+    "name": "Brave Search API",
+    "modalities": [
+      "search"
+    ],
+    "badges": [
+      "Card Required"
+    ],
+    "status": "off",
+    "flags": {
+      "noCard": false,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": false
+    },
+    "desc": "Offers $5/mo credits (~1,000 queries), but now requires a credit card for account verification.",
+    "quota": "$5/mo credits (card required to verify)",
+    "trainingPolicy": "Privacy-focused index",
+    "models": [
+      "Web Search",
+      "LLM Context"
+    ],
+    "primaryUrl": "https://brave.com/search/api/",
+    "docsUrl": "https://brave.com/search/api/",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "For card-free AI web search, use <strong>Tavily</strong> (1,000/mo), <strong>Exa</strong> (~2,500/mo), or <strong>Firecrawl</strong> (1,000/mo) instead."
+    ],
+    "gotcha": "Moved to Changed & Retired so visitors wanting zero-card APIs aren't surprised at checkout.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Card required for verification — see Tavily, Exa, or Firecrawl for no-card alternatives.",
+    "secondaryCode": "# No-card search APIs: Tavily, Exa, Firecrawl, Jina Reader, Serper",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://brave.com/search/api/"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
   }
 ]

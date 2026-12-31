@@ -1,16 +1,16 @@
 # Free AI Guide
 
-A clean, daily-verified directory of **free-tier AI API keys** and **free terminal / CLI AI tools** — organized by access type and modality (Text, Coding, Image, Audio STT/TTS, Indic & Translation, Embeddings/RAG, Video/Multimodal, and Local/Offline).
+A clean, daily-verified directory of **free-tier AI API keys** and **free terminal / CLI AI tools** — organized by access type and modality (Text, Coding, Image, Audio STT/TTS, Indic & Translation, Search & Web, OCR & Docs, Embeddings/RAG, Video/Multimodal, and Local/Offline).
 
 - **Live Site:** https://vamsi4162.github.io/Free-AI-Guide/
 - **Daily Check Schedule:** Every morning at **7:00 AM IST (`01:30 UTC`)** via GitHub Actions
 - **Policy:** No shared/leaked keys are ever published — every entry links directly to official signup consoles, pricing docs, or install commands.
 
-## What's Inside
+## What's Inside (51 Active + 6 Warnings)
 
-- **API Keys Space** — Google AI Studio (Gemini), Sarvam AI (India / 22 Indic languages), OpenRouter (`:free`), Groq, Cloudflare Workers AI, Z.ai (GLM Flash), NVIDIA NIM, Cohere, AssemblyAI, ElevenLabs, Deepgram, Pollinations.ai, SambaNova Cloud
-- **Terminal & CLI Tools Space** — OpenCode CLI, Gemini CLI, Kilo Code CLI, Aider, Goose (Block / AAIF), Ollama (unlimited local)
-- **Changed & Retired Tracker** — Mistral API, Hugging Face Inference Providers, Cerebras (card required), Qwen Code free OAuth tier
+- **API Keys Space (37)** — Google AI Studio (Gemini), Sarvam AI, BHASHINI (India / 22 languages), OpenRouter (`:free`), Groq, Cloudflare Workers AI, OVHcloud AI Endpoints, Z.ai (GLM Flash), NVIDIA NIM, OpenAI Moderation, Cohere, Voyage AI (200M free tokens), Jina AI (10M tokens + keyless Reader), Mixedbread, Pinecone, Qdrant Cloud, Tavily, Exa, Firecrawl, Serper, AssemblyAI, ElevenLabs, Deepgram, Cartesia, Speechmatics, Gladia, Unreal Speech, Pollinations.ai, Clipdrop, Leonardo.Ai, Stability AI, Kling AI, LlamaParse, OCR.space, DeepL, LibreTranslate / MyMemory, SambaNova Cloud
+- **Terminal & CLI Tools Space (14)** — OpenCode CLI, Gemini CLI, Kilo Code CLI, Cline CLI, Charm Crush, Aider, Goose, `simonw/llm`, Ollama, `llama.cpp`, `whisper.cpp`, Piper TTS, OpenAI Whisper (Local), Surya OCR
+- **Changed & Retired Tracker (6)** — Mistral API, Hugging Face Inference Providers, Cerebras (card required), Qwen Code free OAuth tier, Charmbracelet Mods (archived), Brave Search API (card required)
 
 ## Architecture
 
