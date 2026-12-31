@@ -237,7 +237,8 @@ def main() -> int:
                 item["consecutiveFailures"] = 0
                 if old_hash and old_hash != new_hash:
                     record["note"] = (record["note"] + " | Docs text changed").strip(" |")
-                    if item["status"] != "off":
+                    is_gh_page = "://github.com/" in docs_url.lower()
+                    if item["status"] != "off" and not is_gh_page:
                         flagged.append({
                             "id": item_id,
                             "name": item["name"],
