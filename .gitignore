@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+_site/
+verify-report.md
+discover-report.md
+.DS_Store
