@@ -34,7 +34,7 @@
     "extraUrl": "https://aistudio.google.com/docs/models",
     "extraLabel": "Models",
     "checkMethod": "API + Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign in to <a href=\"https://aistudio.google.com/apikey\" target=\"_blank\" rel=\"noopener noreferrer\">Google AI Studio</a> with a Google account.",
       "Click <strong>Get API key → Create API key</strong>.",
@@ -86,7 +86,7 @@
     "extraUrl": "https://docs.sarvam.ai/api/getting-started/rate-limits",
     "extraLabel": "Rate Limits",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up and verify your account at <a href=\"https://www.sarvam.ai/\" target=\"_blank\" rel=\"noopener noreferrer\">sarvam.ai</a> to claim <strong>₹100 free signup credits</strong>.",
       "Create an API Subscription Key in the Sarvam dashboard.",
@@ -139,7 +139,7 @@
     "extraUrl": "https://openrouter.ai/openrouter/free",
     "extraLabel": "Free Router",
     "checkMethod": "Public /models API",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href=\"https://openrouter.ai/\" target=\"_blank\" rel=\"noopener noreferrer\">openrouter.ai</a>.",
       "Open <a href=\"https://openrouter.ai/keys\" target=\"_blank\" rel=\"noopener noreferrer\">openrouter.ai/keys</a> and create a key (<code>sk-or-v1-...</code>).",
@@ -189,7 +189,7 @@
     "primaryUrl": "https://console.groq.com/keys",
     "docsUrl": "https://console.groq.com/docs",
     "checkMethod": "API + Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href=\"https://console.groq.com/\" target=\"_blank\" rel=\"noopener noreferrer\">console.groq.com</a>.",
       "Go to <a href=\"https://console.groq.com/keys\" target=\"_blank\" rel=\"noopener noreferrer\">API Keys → Create API Key</a> and copy it immediately.",
@@ -240,7 +240,7 @@
     "primaryUrl": "https://dash.cloudflare.com/",
     "docsUrl": "https://developers.cloudflare.com/workers-ai/",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href=\"https://dash.cloudflare.com/\" target=\"_blank\" rel=\"noopener noreferrer\">dash.cloudflare.com</a>.",
       "Open <strong>Workers AI</strong> and copy your <strong>Account ID</strong>.",
@@ -290,7 +290,7 @@
     "primaryUrl": "https://z.ai/model-api",
     "docsUrl": "https://z.ai/pricing",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href=\"https://z.ai/model-api\" target=\"_blank\" rel=\"noopener noreferrer\">z.ai/model-api</a> and generate an API key.",
       "Check which models remain priced at <strong>$0</strong> on <a href=\"https://z.ai/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">z.ai/pricing</a>.",
@@ -341,7 +341,7 @@
     "primaryUrl": "https://build.nvidia.com/explore/discover",
     "docsUrl": "https://build.nvidia.com/",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign in at <a href=\"https://build.nvidia.com/explore/discover\" target=\"_blank\" rel=\"noopener noreferrer\">build.nvidia.com</a>.",
       "Pick any model card (e.g., FLUX.1-schnell or an LLM) and click <strong>Get API Key</strong>.",
@@ -390,7 +390,7 @@
     "primaryUrl": "https://dashboard.cohere.com/api-keys",
     "docsUrl": "https://docs.cohere.com/docs/how-does-cohere-pricing-work",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Register at <a href=\"https://dashboard.cohere.com/api-keys\" target=\"_blank\" rel=\"noopener noreferrer\">dashboard.cohere.com/api-keys</a>.",
       "Copy your auto-created <strong>Trial key</strong>."
@@ -436,7 +436,7 @@
     "primaryUrl": "https://www.assemblyai.com/",
     "docsUrl": "https://www.assemblyai.com/blog/the-top-free-speech-to-text-apis-and-open-source-engines",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up free at <a href=\"https://www.assemblyai.com/\" target=\"_blank\" rel=\"noopener noreferrer\">assemblyai.com</a> (no card).",
       "Copy your API key from the dashboard."
@@ -482,7 +482,7 @@
     "primaryUrl": "https://elevenlabs.io/api",
     "docsUrl": "https://elevenlabs.io/text-to-speech",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href=\"https://elevenlabs.io/api\" target=\"_blank\" rel=\"noopener noreferrer\">elevenlabs.io/api</a>.",
       "Generate an API key under <strong>Developers / Profile → API Keys</strong>."
@@ -578,7 +578,7 @@
     "primaryUrl": "https://enter.pollinations.ai/",
     "docsUrl": "https://gen.pollinations.ai/docs",
     "checkMethod": "API Ping + Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Read docs at <a href=\"https://gen.pollinations.ai/docs\" target=\"_blank\" rel=\"noopener noreferrer\">gen.pollinations.ai/docs</a>.",
       "Create a key at <a href=\"https://enter.pollinations.ai/\" target=\"_blank\" rel=\"noopener noreferrer\">enter.pollinations.ai</a> (starter pollen earned via quests)."
@@ -627,7 +627,7 @@
     "extraUrl": "https://cloud.sambanova.ai/plans",
     "extraLabel": "Plans",
     "checkMethod": "Docs Diff (Flagged)",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Check <a href=\"https://cloud.sambanova.ai/plans\" target=\"_blank\" rel=\"noopener noreferrer\">SambaNova plans</a> to confirm card-free status.",
       "Create a key at <a href=\"https://cloud.sambanova.ai/apis\" target=\"_blank\" rel=\"noopener noreferrer\">cloud.sambanova.ai/apis</a>."
@@ -685,7 +685,7 @@
     "extraUrl": "https://opencode.ai/docs/providers/",
     "extraLabel": "Providers",
     "checkMethod": "npm + Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Install globally via npm (or <code>bun install -g --trust @opencode/cli</code> / <code>brew install anomalyco/tap/opencode-v2</code>).",
       "Run <code>opencode</code> inside any project folder.",
@@ -742,7 +742,7 @@
     "extraUrl": "https://geminicli.com/docs/resources/quota-and-pricing/",
     "extraLabel": "Quotas",
     "checkMethod": "npm + GitHub Release",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Install with <code>npm install -g @google/gemini-cli</code> (or run via <code>npx @google/gemini-cli</code>).",
       "Grab a free key from <a href=\"https://aistudio.google.com/apikey\" target=\"_blank\" rel=\"noopener noreferrer\">Google AI Studio</a>.",
@@ -801,7 +801,7 @@
     "extraUrl": "https://github.com/kilo-org/kilocode",
     "extraLabel": "GitHub",
     "checkMethod": "npm + GitHub Release",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Install via <code>npm install -g @kilocode/cli</code>.",
       "Run <code>kilo</code> inside any folder.",
@@ -858,7 +858,7 @@
     "primaryUrl": "https://github.com/aider-ai/aider",
     "docsUrl": "https://github.com/aider-ai/aider",
     "checkMethod": "PyPI + GitHub Release",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Install Aider cleanly with <code>python -m pip install aider-install && aider-install</code>.",
       "Export a free key (e.g., <code>OPENROUTER_API_KEY</code> or <code>GEMINI_API_KEY</code>).",
@@ -915,7 +915,7 @@
     "primaryUrl": "https://github.com/aaif-goose/goose",
     "docsUrl": "https://github.com/aaif-goose/goose",
     "checkMethod": "GitHub Release",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Open <a href=\"https://github.com/aaif-goose/goose\" target=\"_blank\" rel=\"noopener noreferrer\">aaif-goose/goose</a> and install for macOS/Linux/Windows.",
       "Run <code>goose configure</code> and choose a free provider (OpenRouter, Gemini, Groq) or local Ollama.",
@@ -971,7 +971,7 @@
     "primaryUrl": "https://ollama.com/",
     "docsUrl": "https://ollama.com/",
     "checkMethod": "GitHub Release",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Download from <a href=\"https://ollama.com/\" target=\"_blank\" rel=\"noopener noreferrer\">ollama.com</a> or run the one-line Linux/macOS install command.",
       "Run <code>ollama run qwen2.5-coder</code> (or any smaller model that fits your RAM).",
@@ -1019,7 +1019,7 @@
     "primaryUrl": "https://console.mistral.ai/",
     "docsUrl": "https://mistral.ai/",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Use <a href=\"https://openrouter.ai/collections/free-models\" target=\"_blank\" rel=\"noopener noreferrer\">OpenRouter :free models</a> for zero-cost alternatives."
     ],
@@ -1065,7 +1065,7 @@
     "primaryUrl": "https://huggingface.co/settings/tokens",
     "docsUrl": "https://huggingface.co/docs/inference-providers/en/index",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Use Cloudflare Workers AI (10k Neurons/day) or NVIDIA NIM for free open-weight inference."
     ],
@@ -1110,7 +1110,7 @@
     "primaryUrl": "https://cloud.cerebras.ai/",
     "docsUrl": "https://cloud.cerebras.ai/",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "For no-card ultra-fast inference, use <a href=\"https://console.groq.com/keys\" target=\"_blank\" rel=\"noopener noreferrer\">Groq</a> instead."
     ],
@@ -1159,7 +1159,7 @@
     "primaryUrl": "https://opencode.ai/terminal",
     "docsUrl": "https://openrouter.ai/collections/free-models",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Switch to <strong>OpenCode CLI</strong> or pair any BYOK CLI with a free <strong>OpenRouter</strong> / <strong>Gemini</strong> / <strong>Groq</strong> key."
     ],
@@ -1212,7 +1212,7 @@
     "extraUrl": "https://bhashini-developer-portal.bhashini.co.in/docs/get-started/models",
     "extraLabel": "Models",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Register at <a href='https://bhashini-developer-portal.bhashini.co.in/' target='_blank' rel='noopener noreferrer'>BHASHINI Developer Portal</a>.",
       "After approval, open <strong>My Profile → API Keys</strong> and generate an Inference API Key.",
@@ -1264,7 +1264,7 @@
     "primaryUrl": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
     "docsUrl": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Test immediately without signing up at 2 RPM per IP via the OpenAI-compatible base URL.",
       "For higher rate limits (400 RPM), create an OVHcloud Public Cloud project and generate an AI Endpoints key."
@@ -1310,7 +1310,7 @@
     "primaryUrl": "https://platform.openai.com/api-keys",
     "docsUrl": "https://developers.openai.com/api/docs/guides/moderation",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Create an account at <a href='https://platform.openai.com/api-keys' target='_blank' rel='noopener noreferrer'>platform.openai.com</a> and generate an API key.",
       "Call <code>/v1/moderations</code> — moderation requests are billed at $0."
@@ -1359,7 +1359,7 @@
     "primaryUrl": "https://tavily.com/",
     "docsUrl": "https://www.tavily.com/pricing",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up free at <a href='https://tavily.com/' target='_blank' rel='noopener noreferrer'>tavily.com</a> (no card required).",
       "Copy your API key from the dashboard (resets to 1,000 credits on the 1st of every month)."
@@ -1407,7 +1407,7 @@
     "primaryUrl": "https://exa.ai/",
     "docsUrl": "https://exa.ai/blog/best-free-web-search-apis",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href='https://exa.ai/' target='_blank' rel='noopener noreferrer'>exa.ai</a> (no card required).",
       "Generate an API key from your dashboard and start calling <code>api.exa.ai/search</code>."
@@ -1456,7 +1456,7 @@
     "primaryUrl": "https://firecrawl.dev/",
     "docsUrl": "https://docs.firecrawl.dev",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href='https://firecrawl.dev/' target='_blank' rel='noopener noreferrer'>firecrawl.dev</a> (no card).",
       "Copy your API key and call <code>/v1/scrape</code> or install the Firecrawl CLI/SDK."
@@ -1507,7 +1507,7 @@
     "primaryUrl": "https://jina.ai/api-key/",
     "docsUrl": "https://jina.ai/api-dashboard/pricing/",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Try Reader instantly with zero key: prepend <code>https://r.jina.ai/</code> to any URL (20 RPM).",
       "For 500 RPM + 10M free tokens across Search, Embeddings, Reranker & OCR, create a free key at <a href='https://jina.ai/api-key/' target='_blank' rel='noopener noreferrer'>jina.ai/api-key</a>."
@@ -1554,7 +1554,7 @@
     "primaryUrl": "https://serper.dev/",
     "docsUrl": "https://serper.dev/playground",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href='https://serper.dev/' target='_blank' rel='noopener noreferrer'>serper.dev</a> (no card).",
       "Copy your API key and send POST requests to <code>google.serper.dev/search</code>."
@@ -1601,7 +1601,7 @@
     "primaryUrl": "https://docs.voyageai.com/docs/api-key-and-installation",
     "docsUrl": "https://docs.voyageai.com/docs/pricing",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up with email + password (no card, no phone) and verify your email.",
       "Create an API key in the Voyage AI dashboard.",
@@ -1648,7 +1648,7 @@
     "primaryUrl": "https://www.mixedbread.com/",
     "docsUrl": "https://www.mixedbread.com/docs",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href='https://www.mixedbread.com/' target='_blank' rel='noopener noreferrer'>mixedbread.com</a> (no card).",
       "Create an API key in your dashboard to claim $5 in starter credits."
@@ -1694,7 +1694,7 @@
     "primaryUrl": "https://www.pinecone.io/",
     "docsUrl": "https://docs.pinecone.io/",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Create a free Starter account at <a href='https://www.pinecone.io/' target='_blank' rel='noopener noreferrer'>pinecone.io</a>.",
       "Copy your API key and create a serverless index."
@@ -1741,7 +1741,7 @@
     "primaryUrl": "https://qdrant.tech/cloud/",
     "docsUrl": "https://qdrant.tech/documentation/",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href='https://qdrant.tech/cloud/' target='_blank' rel='noopener noreferrer'>qdrant.tech/cloud</a>.",
       "Launch the free-tier cluster and generate an API key."
@@ -1787,7 +1787,7 @@
     "primaryUrl": "https://www.cartesia.ai/",
     "docsUrl": "https://www.cartesia.ai/pricing",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up free at <a href='https://www.cartesia.ai/' target='_blank' rel='noopener noreferrer'>cartesia.ai</a>.",
       "Create an API key from the console (20K monthly credits reset automatically with no overages)."
@@ -1833,7 +1833,7 @@
     "primaryUrl": "https://www.speechmatics.com/",
     "docsUrl": "https://docs.speechmatics.com",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Create a developer account at <a href='https://www.speechmatics.com/' target='_blank' rel='noopener noreferrer'>speechmatics.com</a>.",
       "Generate an API key from the portal to use your $100 starter balance."
@@ -1879,7 +1879,7 @@
     "primaryUrl": "https://www.gladia.io/",
     "docsUrl": "https://docs.gladia.io",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href='https://www.gladia.io/' target='_blank' rel='noopener noreferrer'>gladia.io</a>.",
       "Copy your API key from the dashboard; new accounts receive €50 in credits valid for 1 year."
@@ -1924,7 +1924,7 @@
     "primaryUrl": "https://unrealspeech.com/",
     "docsUrl": "https://docs.unrealspeech.com/reference/getting-started-with-your-api",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href='https://unrealspeech.com/' target='_blank' rel='noopener noreferrer'>unrealspeech.com</a>.",
       "Generate your bearer token from the dashboard."
@@ -1971,7 +1971,7 @@
     "primaryUrl": "https://clipdrop.co/apis",
     "docsUrl": "https://clipdrop.co/apis/docs",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign in at <a href='https://clipdrop.co/apis' target='_blank' rel='noopener noreferrer'>clipdrop.co/apis</a>.",
       "Generate a free API key (100 calls/day)."
@@ -2019,7 +2019,7 @@
     "primaryUrl": "https://leonardo.ai/api",
     "docsUrl": "https://docs.leonardo.ai",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href='https://leonardo.ai/api' target='_blank' rel='noopener noreferrer'>leonardo.ai/api</a>.",
       "Create a Production/Sandbox API key from the developer console."
@@ -2066,7 +2066,7 @@
     "primaryUrl": "https://platform.stability.ai/",
     "docsUrl": "https://docs.stability.ai",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href='https://platform.stability.ai/' target='_blank' rel='noopener noreferrer'>platform.stability.ai</a>.",
       "Copy your API key to use your 25 starter credits."
@@ -2113,7 +2113,7 @@
     "primaryUrl": "https://kling.ai/dev",
     "docsUrl": "https://kling.ai/dev",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign in at <a href='https://kling.ai/dev' target='_blank' rel='noopener noreferrer'>kling.ai/dev</a>.",
       "Create an API key and inspect current free credit allowances on the developer dashboard."
@@ -2162,7 +2162,7 @@
     "primaryUrl": "https://www.llamaindex.ai/llamaparse",
     "docsUrl": "https://docs.cloud.llamaindex.ai",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up at <a href='https://www.llamaindex.ai/llamaparse' target='_blank' rel='noopener noreferrer'>LlamaIndex Cloud</a>.",
       "Generate an API key from the dashboard (10,000 credits reset monthly)."
@@ -2208,7 +2208,7 @@
     "primaryUrl": "https://ocr.space/ocrapi",
     "docsUrl": "https://ocr.space/ocrapi",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Register for a free API key at <a href='https://ocr.space/ocrapi' target='_blank' rel='noopener noreferrer'>ocr.space/ocrapi</a>.",
       "Pass <code>apikey</code> header or parameter with your image URL or uploaded file."
@@ -2254,7 +2254,7 @@
     "primaryUrl": "https://www.deepl.com/pro-api",
     "docsUrl": "https://developers.deepl.com/docs",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Sign up for the Developer plan at <a href='https://www.deepl.com/pro-api' target='_blank' rel='noopener noreferrer'>deepl.com/pro-api</a>.",
       "Generate an auth key and send text to <code>api-free.deepl.com/v2/translate</code>."
@@ -2302,7 +2302,7 @@
     "primaryUrl": "https://mymemory.translated.net/doc/",
     "docsUrl": "https://github.com/LibreTranslate/LibreTranslate",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Call MyMemory directly with zero API key for quick translations (up to 5,000 words/day).",
       "Or self-host <strong>LibreTranslate</strong> locally via Docker/pip for unlimited private translation."
@@ -2357,7 +2357,7 @@
     "primaryUrl": "https://github.com/cline/cline",
     "docsUrl": "https://docs.cline.bot/getting-started/installing-cline",
     "checkMethod": "npm + Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Install globally via <code>npm install -g cline</code> (also available as VS Code/JetBrains extension).",
       "Run <code>cline auth</code> and pick a free provider (OpenRouter, Gemini, Groq) or local Ollama.",
@@ -2414,7 +2414,7 @@
     "primaryUrl": "https://github.com/charmbracelet/crush",
     "docsUrl": "https://charm.land/",
     "checkMethod": "GitHub Release",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Install from <a href='https://github.com/charmbracelet/crush' target='_blank' rel='noopener noreferrer'>charmbracelet/crush</a> (Homebrew, Go, or release binary).",
       "Point it at your free OpenRouter, Gemini, Groq, or local Ollama endpoint.",
@@ -2431,7 +2431,7 @@
       "githubRepo": "charmbracelet/crush"
     },
     "consecutiveFailures": 0,
-    "latestVersion": null
+    "latestVersion": "v1.2.1"
   },
   {
     "id": "simonw-llm",
@@ -2471,7 +2471,7 @@
     "primaryUrl": "https://github.com/simonw/llm",
     "docsUrl": "https://github.com/simonw/llm",
     "checkMethod": "GitHub Release",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Install with <code>pip install llm</code> (or <code>brew install llm</code>).",
       "Add a free plugin like <code>llm install llm-gemini</code> or <code>llm install llm-ollama</code>.",
@@ -2488,7 +2488,7 @@
       "githubRepo": "simonw/llm"
     },
     "consecutiveFailures": 0,
-    "latestVersion": null
+    "latestVersion": "0.38"
   },
   {
     "id": "llama-cpp",
@@ -2527,7 +2527,7 @@
     "primaryUrl": "https://github.com/ggml-org/llama.cpp",
     "docsUrl": "https://github.com/ggml-org/llama.cpp",
     "checkMethod": "GitHub Release",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Install via <code>brew install llama.cpp</code> or download a prebuilt release binary.",
       "Run <code>llama-cli</code> interactively or start <code>llama-server</code> to serve any CLI agent locally."
@@ -2543,7 +2543,7 @@
       "githubRepo": "ggml-org/llama.cpp"
     },
     "consecutiveFailures": 0,
-    "latestVersion": null
+    "latestVersion": "v1.3.0"
   },
   {
     "id": "whisper-cpp",
@@ -2579,7 +2579,7 @@
     "primaryUrl": "https://github.com/ggml-org/whisper.cpp",
     "docsUrl": "https://github.com/ggml-org/whisper.cpp",
     "checkMethod": "GitHub Release",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Install via Homebrew (<code>brew install whisper-cpp</code>) or build with CMake from GitHub.",
       "Download a ggml model file (e.g., <code>base.en</code> or <code>large-v3-turbo</code>).",
@@ -2596,7 +2596,7 @@
       "githubRepo": "ggml-org/whisper.cpp"
     },
     "consecutiveFailures": 0,
-    "latestVersion": null
+    "latestVersion": "v1.9.6"
   },
   {
     "id": "piper-tts",
@@ -2632,7 +2632,7 @@
     "primaryUrl": "https://github.com/OHF-Voice/piper1-gpl",
     "docsUrl": "https://github.com/OHF-Voice/piper1-gpl",
     "checkMethod": "GitHub Release",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Install with <code>pip install piper-tts</code>.",
       "Download a voice model (.onnx) and pipe text into <code>piper</code> to emit WAV audio locally."
@@ -2648,7 +2648,7 @@
       "githubRepo": "OHF-Voice/piper1-gpl"
     },
     "consecutiveFailures": 0,
-    "latestVersion": null
+    "latestVersion": "v1.9.3"
   },
   {
     "id": "openai-whisper-local",
@@ -2686,7 +2686,7 @@
     "primaryUrl": "https://github.com/openai/whisper",
     "docsUrl": "https://github.com/openai/whisper",
     "checkMethod": "GitHub Release",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Install FFmpeg, then run <code>pip install -U openai-whisper</code>.",
       "Transcribe any audio/video file straight from your terminal with subtitles (.srt/.vtt/txt)."
@@ -2702,7 +2702,7 @@
       "githubRepo": "openai/whisper"
     },
     "consecutiveFailures": 0,
-    "latestVersion": null
+    "latestVersion": "v20250625"
   },
   {
     "id": "surya-ocr",
@@ -2740,7 +2740,7 @@
     "primaryUrl": "https://github.com/datalab-to/surya",
     "docsUrl": "https://github.com/datalab-to/surya",
     "checkMethod": "GitHub Release",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Install with <code>pip install surya-ocr</code>.",
       "Run <code>surya_ocr document.pdf</code> to extract structured text and layout blocks locally."
@@ -2756,7 +2756,7 @@
       "githubRepo": "datalab-to/surya"
     },
     "consecutiveFailures": 0,
-    "latestVersion": null
+    "latestVersion": "v0.24.1"
   },
   {
     "id": "charm-mods",
@@ -2791,7 +2791,7 @@
     "primaryUrl": "https://github.com/charmbracelet/mods",
     "docsUrl": "https://github.com/charmbracelet/crush",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "Switch to <strong>Charm Crush</strong> (listed under Terminal & CLI Tools) or <code>simonw/llm</code> for shell piping."
     ],
@@ -2836,7 +2836,7 @@
     "primaryUrl": "https://brave.com/search/api/",
     "docsUrl": "https://brave.com/search/api/",
     "checkMethod": "Docs Diff",
-    "lastVerified": "2026-12-31",
+    "lastVerified": "2027-01-01",
     "steps": [
       "For card-free AI web search, use <strong>Tavily</strong> (1,000/mo), <strong>Exa</strong> (~2,500/mo), or <strong>Firecrawl</strong> (1,000/mo) instead."
     ],
