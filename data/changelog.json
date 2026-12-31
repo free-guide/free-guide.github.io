@@ -1,5 +1,10 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Added Vosk, SpeechBrain (from Issue #4)",
+    "detail": "Verified Apache-2.0 open-source offline speech tools (no API key, no credit card required) discovered via daily candidate scan."
+  },
+  {
     "date": "2026-12-31",
     "title": "Major Expansion: +34 Verified APIs & CLI Tools (51 Active, 6 Warnings)",
     "detail": "Added BHASHINI (India / 22 languages), OVHcloud AI Endpoints (no-key option), OpenAI Moderation, Tavily, Exa, Firecrawl, Jina AI (10M tokens + keyless Reader), Serper, Voyage AI (200M free tokens), Mixedbread, Pinecone, Qdrant Cloud, Cartesia, Speechmatics, Gladia, Unreal Speech, Clipdrop, Leonardo.Ai, Stability AI, Kling AI, LlamaParse, OCR.space, DeepL, LibreTranslate/MyMemory — plus Cline CLI, Charm Crush, simonw/llm, llama.cpp, whisper.cpp, Piper TTS, OpenAI Whisper (Local), and Surya OCR. Flagged Charmbracelet Mods (archived) and Brave Search API (card required)."

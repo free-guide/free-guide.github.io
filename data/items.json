@@ -2851,5 +2851,111 @@
     },
     "consecutiveFailures": 0,
     "latestVersion": null
+  },
+  {
+    "id": "vosk",
+    "kind": "terminal",
+    "name": "Vosk",
+    "modalities": [
+      "local",
+      "audio"
+    ],
+    "badges": [
+      "Offline STT",
+      "20+ Languages"
+    ],
+    "status": "local",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": true,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "Lightweight offline speech-to-text toolkit supporting 20+ languages (including Hindi and Indian English) with no API key or internet required.",
+    "installCmd": "pip install vosk",
+    "runCmd": "vosk-transcriber -i input.wav -o transcript.txt",
+    "freeMode": "Unlimited offline speech recognition",
+    "surface": "macOS, Linux, Windows, ARM, Mobile",
+    "authNeed": "None — 100% offline",
+    "license": "Apache-2.0",
+    "models": [
+      "vosk-model-small-en-in",
+      "vosk-model-small-hi",
+      "20+ languages"
+    ],
+    "primaryUrl": "https://alphacephei.com/vosk/",
+    "docsUrl": "https://alphacephei.com/vosk/",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2027-01-01",
+    "steps": [
+      "Install the Python package with <code>pip install vosk</code>.",
+      "Download a language model (e.g., Hindi or Indian English) from <a href=\"https://alphacephei.com/vosk/models\" target=\"_blank\" rel=\"noopener noreferrer\">alphacephei.com/vosk/models</a>.",
+      "Run <code>vosk-transcriber</code> locally on audio files with zero cloud calls."
+    ],
+    "gotcha": "Small models run easily on CPUs and Raspberry Pi; larger models improve accuracy at higher RAM cost.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "pip install vosk",
+    "secondaryCode": "vosk-transcriber -i input.wav -o transcript.txt",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://alphacephei.com/vosk/"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": "0.3.45"
+  },
+  {
+    "id": "speechbrain",
+    "kind": "terminal",
+    "name": "SpeechBrain",
+    "modalities": [
+      "local",
+      "audio"
+    ],
+    "badges": [
+      "PyTorch Toolkit",
+      "Apache-2.0"
+    ],
+    "status": "local",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "Open-source all-in-one PyTorch speech toolkit for local STT, TTS, speaker verification, enhancement, and diarization.",
+    "installCmd": "pip install speechbrain",
+    "runCmd": "python3 -c \"import speechbrain; print(speechbrain.__version__)\"",
+    "freeMode": "Unlimited offline speech & audio pipelines",
+    "surface": "macOS, Linux, Windows (CPU / CUDA)",
+    "authNeed": "None — 100% offline",
+    "license": "Apache-2.0",
+    "models": [
+      "Pretrained Hugging Face recipes"
+    ],
+    "primaryUrl": "https://speechbrain.github.io/",
+    "docsUrl": "https://speechbrain.github.io/",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2027-01-01",
+    "steps": [
+      "Install with <code>pip install speechbrain</code> (requires PyTorch).",
+      "Pick a pretrained speech recipe from <a href=\"https://speechbrain.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">speechbrain.github.io</a>.",
+      "Run inference locally without any API key or credit card."
+    ],
+    "gotcha": "Heavier than Vosk/Piper because it depends on PyTorch; best when you need flexible multi-task speech models.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "pip install speechbrain",
+    "secondaryCode": "python3 -c \"import speechbrain; print(speechbrain.__version__)\"",
+    "verify": {
+      "type": "docs_watch",
+      "docsUrl": "https://speechbrain.github.io/"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": "1.1.2"
   }
 ]
