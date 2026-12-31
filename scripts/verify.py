@@ -237,12 +237,13 @@ def main() -> int:
                 item["consecutiveFailures"] = 0
                 if old_hash and old_hash != new_hash:
                     record["note"] = (record["note"] + " | Docs text changed").strip(" |")
-                    flagged.append({
-                        "id": item_id,
-                        "name": item["name"],
-                        "reason": "Official docs/pricing page text changed (needs quick review)",
-                        "url": docs_url,
-                    })
+                    if item["status"] != "off":
+                        flagged.append({
+                            "id": item_id,
+                            "name": item["name"],
+                            "reason": "Official docs/pricing page text changed (needs quick review)",
+                            "url": docs_url,
+                        })
                 elif not record["note"]:
                     record["note"] = "Docs unchanged"
             elif code in {403, 429, 503}:
