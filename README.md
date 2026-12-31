@@ -35,7 +35,8 @@ free-guide.github.io/
 │       └── report-change.yml
 ├── LICENSE                           # MIT License (original code, layout & original text)
 ├── NOTICE.md                         # Third-party attribution, upstream license statuses & takedown policy
-└── CONTRIBUTING.md                   # Contribution rules & MIT licensing agreement
+├── CONTRIBUTING.md                   # Contribution rules & MIT licensing agreement
+└── ISSUE_GUIDE.md                    # Exact [Add]/[Change] issue format & auto-promotion guide
 ```
 
 ## How Automation Works (1 Single Workflow)
@@ -70,7 +71,7 @@ python3 -m http.server 8000
 
 ## Contributing
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting (all original contributions are licensed under MIT; no copied text or leaked keys).
+Please read [ISSUE_GUIDE.md](ISSUE_GUIDE.md) for the exact copy-ready format and [CONTRIBUTING.md](CONTRIBUTING.md) before submitting (all original contributions are licensed under MIT; no copied text or leaked keys).
 
 - Found a new free AI API or terminal tool? Open a [Submit Resource issue](https://github.com/free-guide/free-guide.github.io/issues/new?template=submit-resource.yml).
 - Noticed a quota cut or shutdown? Open a [Report Change issue](https://github.com/free-guide/free-guide.github.io/issues/new?template=report-change.yml).

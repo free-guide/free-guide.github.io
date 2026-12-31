@@ -873,6 +873,43 @@
       .log-item { grid-template-columns: minmax(0, 1fr); gap: 3px; }
       .card-verified { margin-left: 0; width: 100%; }
       .hide-sm { display: none; }
+      .guide-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    .guide-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+    .guide-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0;
+    }
+    .guide-card h3 { margin: 0; font-size: 14.5px; letter-spacing: -0.01em; }
+    .guide-card p { margin: 0; font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+    .builder-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+    .builder-field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+    .builder-field.full { grid-column: 1 / -1; }
+    .builder-field label { font-size: 12px; font-weight: 600; color: var(--text-muted); }
+    .builder-field input, .builder-field select, .builder-field textarea {
+      font: inherit;
+      font-size: 13px;
+      color: var(--text);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      width: 100%;
+    }
+    .builder-field textarea { min-height: 76px; resize: vertical; }
+    .builder-field input:focus, .builder-field select:focus, .builder-field textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: var(--surface);
+    }
+    @media (max-width: 640px) {
+      .guide-grid, .builder-form { grid-template-columns: minmax(0, 1fr); }
     }
   </style>
 </head>
@@ -889,10 +926,11 @@
       <nav class="nav-tabs" role="tablist" aria-label="Main sections">
         <button class="nav-tab" role="tab" id="tab-directory" aria-selected="true" data-panel="panel-directory">Directory</button>
         <button class="nav-tab" role="tab" id="tab-changelog" aria-selected="false" data-panel="panel-changelog">Changelog</button>
+        <button class="nav-tab" role="tab" id="tab-submit" aria-selected="false" data-panel="panel-submit">Submit Guide</button>
       </nav>
 
       <div class="topbar-actions">
-        <a class="btn-ghost" href="https://github.com/free-guide/free-guide.github.io/issues/new" target="_blank" rel="noopener noreferrer">
+        <a class="btn-ghost" href="https://github.com/free-guide/free-guide.github.io/issues/new?template=submit-resource.yml" target="_blank" rel="noopener noreferrer">
           <span>+ <span class="hide-sm">Submit API / Tool</span></span>
         </a>
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode">
@@ -1032,6 +1070,125 @@
         <h2>Recent Additions &amp; Tier Changes</h2>
         <p>Tracks newly added free AI APIs, terminal tools, quota changes, and retired tiers — updated automatically as the directory changes.</p>
         <div id="changelog-list"></div>
+      </div>
+    </section>
+
+    <!-- PANEL 3: Submit Guide -->
+    <section id="panel-submit" class="panel" role="tabpanel" aria-labelledby="tab-submit" hidden>
+      <div class="section-card">
+        <h2>How to Open an Issue or Add a Tool</h2>
+        <p>Use the exact format below so our daily pipeline (<code>scripts/triage_issues.py</code>) can automatically check, approve, and publish additions to this site at <strong>7:00 AM IST</strong>.</p>
+        <div class="link-list" style="margin-top:12px;">
+          <a class="btn-primary" href="https://github.com/free-guide/free-guide.github.io/issues/new?template=submit-resource.yml" target="_blank" rel="noopener noreferrer">+ Open [Add] Form on GitHub ↗</a>
+          <a class="btn-ghost" href="https://github.com/free-guide/free-guide.github.io/issues/new?template=report-change.yml" target="_blank" rel="noopener noreferrer">Report [Change] ↗</a>
+          <a class="btn-ghost" href="https://github.com/free-guide/free-guide.github.io/blob/main/ISSUE_GUIDE.md" target="_blank" rel="noopener noreferrer">Full ISSUE_GUIDE.md ↗</a>
+        </div>
+
+        <div class="callout-note" style="margin-top:14px;">
+          <strong>Approval Flow:</strong> Submit using the <code>[Add]</code> format (<code>new-candidate</code> label) → daily bot checks live HTTP &amp; duplicates → maintainer verifies official site &amp; adds the <code>approved</code> label → auto-added &amp; published live the next morning.
+        </div>
+
+        <h3 style="margin:20px 0 6px;font-size:15px;">Quick Pre-Fill Builder (Generates Ready-to-Post Issue)</h3>
+        <p>Fill these fields and click <strong>Open Pre-Filled Issue</strong> to launch GitHub with the exact auto-parseable format.</p>
+        <form class="builder-form" id="issue-builder" onsubmit="return false;">
+          <div class="builder-field">
+            <label for="b-kind">Resource Type</label>
+            <select id="b-kind">
+              <option value="API Key (Hosted REST / SDK)">API Key (Hosted REST / SDK)</option>
+              <option value="Terminal & CLI Tool">Terminal &amp; CLI Tool</option>
+            </select>
+          </div>
+          <div class="builder-field">
+            <label for="b-name">Provider / Tool Name</label>
+            <input id="b-name" type="text" placeholder="e.g., Sarvam AI, OpenCode CLI" />
+          </div>
+          <div class="builder-field">
+            <label for="b-url">Official Signup / Install URL</label>
+            <input id="b-url" type="url" placeholder="https://example.com/signup" />
+          </div>
+          <div class="builder-field">
+            <label for="b-docs">Official Pricing / Free Limits Docs URL</label>
+            <input id="b-docs" type="url" placeholder="https://example.com/pricing" />
+          </div>
+          <div class="builder-field">
+            <label for="b-modalities">Modalities / Capabilities</label>
+            <input id="b-modalities" type="text" placeholder="Text, Coding, Image, Audio, Indic, Search, OCR, Local" />
+          </div>
+          <div class="builder-field">
+            <label for="b-card">Credit Card Required?</label>
+            <select id="b-card">
+              <option value="No">No</option>
+              <option value="Yes">Yes</option>
+              <option value="Not sure">Not sure</option>
+            </select>
+          </div>
+          <div class="builder-field full">
+            <label for="b-details">Free Tier Limits &amp; Catch (own words only)</label>
+            <textarea id="b-details" placeholder="e.g., 100 req/day recurring free, no card. For CLI tools, include install command."></textarea>
+          </div>
+          <div class="builder-field full" style="flex-direction:row;flex-wrap:wrap;gap:8px;align-items:center;">
+            <button type="button" class="btn-primary" id="builder-open-gh">Open Pre-Filled Issue on GitHub ↗</button>
+            <button type="button" class="btn-ghost" id="builder-copy-md">Copy Formatted Markdown</button>
+            <span id="builder-status" style="font-size:12px;color:var(--text-subtle);"></span>
+          </div>
+        </form>
+
+        <div class="guide-grid">
+          <div class="guide-card">
+            <div class="snippet-header" style="margin:0;">
+              <h3>Exact <code>[Add]</code> Format</h3>
+              <button class="btn-ghost" style="height:26px;font-size:11.5px;padding:0 9px;" type="button" id="copy-add-tpl">Copy</button>
+            </div>
+            <p>Title: <code>[Add] Provider Name</code> · Label: <code>new-candidate</code></p>
+            <pre class="code-box" id="tpl-add">### Resource Type
+
+API Key (Hosted REST / SDK)
+
+### Provider / Tool Name
+
+Example AI
+
+### Official Signup / API Key / Install URL
+
+https://example.com/signup
+
+### Official Pricing / Free Limits Docs URL
+
+https://example.com/pricing
+
+### Modalities / Capabilities
+
+Text, Coding
+
+### Credit Card Required?
+
+No
+
+### Free Tier Limits &amp; Catch
+
+100 req/day recurring free, no card required.</pre>
+          </div>
+
+          <div class="guide-card">
+            <div class="snippet-header" style="margin:0;">
+              <h3>Exact <code>[Change]</code> Format</h3>
+              <button class="btn-ghost" style="height:26px;font-size:11.5px;padding:0 9px;" type="button" id="copy-change-tpl">Copy</button>
+            </div>
+            <p>Title: <code>[Change] Provider Name</code> · Label: <code>needs-review</code></p>
+            <pre class="code-box" id="tpl-change">### Provider / Tool Name
+
+Example AI
+
+### Official Source URL Showing the Change
+
+https://example.com/pricing
+
+### What Changed?
+
+Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</pre>
+            <p style="margin-top:4px;font-size:12px;">Note: Original contributions are licensed under <strong>MIT</strong>. Do not copy prose from third-party or unlicensed awesome-lists, and never share leaked API keys.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1549,6 +1706,65 @@
       catch { $('copy-install-btn').textContent = 'Select'; }
       setTimeout(() => $('copy-install-btn').textContent = 'Copy', 1400);
     };
+
+    /* Submit Guide copy + pre-filled GitHub issue builder */
+    function bindCopyBtn(btnId, srcId) {
+      const btn = $(btnId), src = $(srcId);
+      if (!btn || !src) return;
+      btn.onclick = async () => {
+        try { await navigator.clipboard.writeText(src.textContent); btn.textContent = 'Copied!'; }
+        catch { btn.textContent = 'Select'; }
+        setTimeout(() => btn.textContent = 'Copy', 1400);
+      };
+    }
+    bindCopyBtn('copy-add-tpl', 'tpl-add');
+    bindCopyBtn('copy-change-tpl', 'tpl-change');
+
+    function buildIssuePayload() {
+      const kind = $('b-kind').value;
+      const name = $('b-name').value.trim();
+      const url = $('b-url').value.trim();
+      const docs = $('b-docs').value.trim() || url;
+      const modalities = $('b-modalities').value.trim() || (kind.includes('Terminal') ? 'Coding, Local' : 'Text');
+      const card = $('b-card').value;
+      const details = $('b-details').value.trim() || 'Verify current free-tier limits in official docs.';
+      const body = [
+        '### Resource Type', '', kind, '',
+        '### Provider / Tool Name', '', name || 'Example AI', '',
+        '### Official Signup / API Key / Install URL', '', url || 'https://example.com/signup', '',
+        '### Official Pricing / Free Limits Docs URL', '', docs || 'https://example.com/pricing', '',
+        '### Modalities / Capabilities', '', modalities, '',
+        '### Credit Card Required?', '', card, '',
+        '### Free Tier Limits & Catch', '', details,
+      ].join('\n');
+      return { name, url, body };
+    }
+    if ($('builder-copy-md')) {
+      $('builder-copy-md').onclick = async () => {
+        const { body } = buildIssuePayload();
+        const st = $('builder-status');
+        try { await navigator.clipboard.writeText(body); st.textContent = 'Copied markdown — paste into a new GitHub issue.'; }
+        catch { st.textContent = 'Copy failed; use the exact format block below.'; }
+        setTimeout(() => st.textContent = '', 3000);
+      };
+    }
+    if ($('builder-open-gh')) {
+      $('builder-open-gh').onclick = () => {
+        const { name, url, body } = buildIssuePayload();
+        const st = $('builder-status');
+        if (!name || !url.startsWith('https://')) {
+          st.textContent = 'Please enter a Provider / Tool Name and an https:// URL first.';
+          return;
+        }
+        st.textContent = '';
+        const params = new URLSearchParams({
+          title: `[Add] ${name}`,
+          labels: 'new-candidate',
+          body,
+        });
+        window.open(`https://github.com/free-guide/free-guide.github.io/issues/new?${params.toString()}`, '_blank', 'noopener,noreferrer');
+      };
+    }
 
     /* Theme toggle */
     const html = document.documentElement;
