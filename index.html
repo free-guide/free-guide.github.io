@@ -879,7 +879,6 @@
 
       <nav class="nav-tabs" role="tablist" aria-label="Main sections">
         <button class="nav-tab" role="tab" id="tab-directory" aria-selected="true" data-panel="panel-directory">Directory</button>
-        <button class="nav-tab" role="tab" id="tab-automation" aria-selected="false" data-panel="panel-automation">Automation Plan</button>
         <button class="nav-tab" role="tab" id="tab-changelog" aria-selected="false" data-panel="panel-changelog">Changelog</button>
       </nav>
 
@@ -1018,79 +1017,11 @@
       </div>
     </section>
 
-    <!-- PANEL 2: Automation Plan (Checking + Discovery) -->
-    <section id="panel-automation" class="panel" role="tabpanel" aria-labelledby="tab-automation" hidden>
-      <div class="section-card">
-        <h2>Part 1 — Checking If Existing Entries Are Still Free (Daily · 7:00 AM IST)</h2>
-        <p>GitHub Actions runs <code>scripts/verify.py</code> every morning (<code>01:30 UTC</code>) against both <strong>API Keys</strong> and <strong>Terminal &amp; CLI Tools</strong> using 3 safety layers.</p>
-        <div class="tier-grid">
-          <div class="tier-box">
-            <div class="tier-step">TIER 1 · DIRECT PROBES</div>
-            <h3>APIs &amp; Package Registries</h3>
-            <p>Queries OpenRouter's public <code>/api/v1/models</code> for zero-cost <code>:free</code> models, checks npm/GitHub releases for CLI tools (OpenCode, Gemini CLI, Kilo, Aider), and optionally runs tiny secret-backed <code>/models</code> checks.</p>
-          </div>
-          <div class="tier-box">
-            <div class="tier-step">TIER 2 · PRICING DIFFS</div>
-            <h3>Official Docs Watch</h3>
-            <p>Fetches each provider's official pricing, credits, or rate-limit page (like Sarvam's docs or Z.ai pricing), hashes normalized text, and detects silent quota cuts or card-required shifts.</p>
-          </div>
-          <div class="tier-box">
-            <div class="tier-step">TIER 3 · SMART TRIAGE</div>
-            <h3>Optional LLM Diff + Issue</h3>
-            <p>When a page hash changes, an optional free-tier LLM (Gemini Flash / Groq) summarizes whether the <em>free tier</em> changed. Only confirmed shifts trigger a <code>needs-review</code> GitHub Issue — no noisy false flips.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="section-card">
-        <h2>Part 2 — Discovering &amp; Adding New Free APIs Automatically</h2>
-        <p>Instead of blindly publishing random scraped sites to your live page, use a <strong>2-speed update pipeline</strong>:</p>
-        <div class="tier-grid-2">
-          <div class="tier-box">
-            <div class="tier-step">SAFE AUTO-UPDATE (ZERO CLICK)</div>
-            <h3>Inside Already-Trusted Providers</h3>
-            <ul>
-              <li>New <code>:free</code> model IDs appearing in OpenRouter's live <code>/api/v1/models</code> JSON</li>
-              <li>Latest version numbers &amp; release notes for CLI tools via npm/GitHub Releases API</li>
-              <li>Fresh <code>lastVerified</code> timestamps &amp; uptime streak counters in <code>data/status.json</code></li>
-            </ul>
-          </div>
-          <div class="tier-box">
-            <div class="tier-step">DRAFT PR GATE (30-SECOND REVIEW)</div>
-            <h3>Brand-New APIs &amp; CLI Tools</h3>
-            <ul>
-              <li>Weekly watcher diffs curated GitHub repos (<code>awesome-free-llm-apis</code>, <code>free-ai-apis</code>, <code>awesome-cli-coding-agents</code>)</li>
-              <li>Community submissions via a structured GitHub Issue form</li>
-              <li>Bot opens a <strong>Draft PR / Issue</strong> labeled <code>new-candidate</code> with detected links, modality tags &amp; card policy — merging auto-rebuilds GitHub Pages &amp; updates the Changelog!</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="section-card">
-        <h2>Unified Entry Schema (<code>data/items.json</code>)</h2>
-        <p>One clean array powers both spaces using <code>"kind": "api" | "terminal"</code> plus rich modality and specialty tags.</p>
-        <pre class="code-box">{
-  "id": "sarvam-ai",
-  "kind": "api",
-  "name": "Sarvam AI",
-  "modalities": ["text", "audio", "indic", "embeddings"],
-  "tags": ["india", "signup-credits", "stt", "tts", "translation"],
-  "status": "credits",
-  "cardRequired": false,
-  "apiKeyUrl": "https://www.sarvam.ai/",
-  "docsUrl": "https://docs.sarvam.ai/api/getting-started/pricing",
-  "checkMethod": "docs-hash",
-  "lastVerified": "2026-12-31"
-}</pre>
-      </div>
-    </section>
-
-    <!-- PANEL 3: Changelog -->
+    <!-- PANEL 2: Changelog -->
     <section id="panel-changelog" class="panel" role="tabpanel" aria-labelledby="tab-changelog" hidden>
       <div class="section-card">
         <h2>Recent Additions &amp; Tier Changes</h2>
-        <p>Tracks both newly added APIs/CLI tools and free-tier removals or auth changes. Will auto-populate from <code>data/changelog.json</code> once automated.</p>
+        <p>Tracks newly added free AI APIs, terminal tools, quota changes, and retired tiers — updated automatically as the directory changes.</p>
         <div id="changelog-list"></div>
       </div>
     </section>
