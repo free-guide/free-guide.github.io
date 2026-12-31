@@ -1,0 +1,26 @@
+name: Report a Pricing / Free-Tier Change
+description: Let us know if a listed API or CLI tool changed limits, added a card requirement, or retired its free tier.
+title: "[Change] "
+labels: ["needs-review"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Provider / Tool Name
+      placeholder: e.g., Groq, Gemini CLI, Sarvam AI
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official Source URL Showing the Change
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What Changed?
+      placeholder: Describe the quota cut, card requirement, auth shift, or shutdown.
+    validations:
+      required: true

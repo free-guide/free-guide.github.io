@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "gemini",
+    "kind": "api",
+    "name": "Google AI Studio (Gemini)",
+    "modalities": [
+      "text",
+      "coding",
+      "audio",
+      "video"
+    ],
+    "badges": [
+      "Multimodal"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": true,
+      "openaiCompat": true,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Strongest all-round free multimodal API (text, image, audio, video, PDFs) with large context windows and strong Indic language support.",
+    "quota": "Free tier on selected Gemini & Gemma models",
+    "trainingPolicy": "May improve models (free tier)",
+    "models": [
+      "gemini-flash",
+      "gemma-models",
+      "gemini-live-1"
+    ],
+    "primaryUrl": "https://aistudio.google.com/apikey",
+    "docsUrl": "https://aistudio.google.com/docs/api-key",
+    "extraUrl": "https://aistudio.google.com/docs/models",
+    "extraLabel": "Models",
+    "checkMethod": "API + Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign in to <a href=\"https://aistudio.google.com/apikey\" target=\"_blank\" rel=\"noopener noreferrer\">Google AI Studio</a> with a Google account.",
+      "Click <strong>Get API key → Create API key</strong>.",
+      "Export it as <code>GEMINI_API_KEY</code> and inspect your project RPM/RPD caps in the console."
+    ],
+    "gotcha": "Free-tier caps vary by model and tightened in 2026 — treat as prototyping/testing quota, and avoid sending sensitive data on the unpaid tier.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl \"https://generativelanguage.googleapis.com/v1beta/openai/chat/completions\" \\\n  -H \"Authorization: Bearer $GEMINI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"model\":\"gemini-2.5-flash\",\"messages\":[{\"role\":\"user\",\"content\":\"Hello!\"}]}'",
+    "secondaryCode": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(\n    api_key=os.environ[\"GEMINI_API_KEY\"],\n    base_url=\"https://generativelanguage.googleapis.com/v1beta/openai/\"\n)\nprint(client.chat.completions.create(\n    model=\"gemini-2.5-flash\",\n    messages=[{\"role\": \"user\", \"content\": \"Hello!\"}]\n).choices[0].message.content)",
+    "verify": {
+      "docsUrl": "https://aistudio.google.com/docs/api-key",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "sarvam-ai",
+    "kind": "api",
+    "name": "Sarvam AI",
+    "modalities": [
+      "text",
+      "audio",
+      "indic"
+    ],
+    "badges": [
+      "India / Indic"
+    ],
+    "status": "credits",
+    "flags": {
+      "noCard": true,
+      "recurring": false,
+      "indic": true,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "India's full-stack sovereign AI platform covering 22 Indian languages across STT, TTS, Translation, Dubbing, Document AI, and Sarvam 105B LLM.",
+    "quota": "₹100 free credits on verified signup (~200 min STT)",
+    "trainingPolicy": "Check Sarvam API terms",
+    "models": [
+      "Sarvam 105B",
+      "Indic STT / TTS",
+      "Translate"
+    ],
+    "primaryUrl": "https://www.sarvam.ai/",
+    "docsUrl": "https://docs.sarvam.ai/api/getting-started/pricing",
+    "extraUrl": "https://docs.sarvam.ai/api/getting-started/rate-limits",
+    "extraLabel": "Rate Limits",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up and verify your account at <a href=\"https://www.sarvam.ai/\" target=\"_blank\" rel=\"noopener noreferrer\">sarvam.ai</a> to claim <strong>₹100 free signup credits</strong>.",
+      "Create an API Subscription Key in the Sarvam dashboard.",
+      "Pass the key header and pick your endpoint (STT, TTS, Translation, Document AI, or LLM) via the <a href=\"https://docs.sarvam.ai/api/getting-started/quickstart\" target=\"_blank\" rel=\"noopener noreferrer\">Quickstart Docs</a>."
+    ],
+    "gotcha": "One-time ₹100 starter credit (shared across all workspaces/keys) with no monthly base fee — once spent, pay-as-you-go INR pricing applies.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Replace endpoint/payload with your chosen Sarvam service (STT/TTS/LLM/Translate)\n# Docs: https://docs.sarvam.ai/api/getting-started/quickstart\ncurl \"https://api.sarvam.ai/translate\" \\\n  -H \"api-subscription-key: $SARVAM_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"input\":\"Hello, how are you?\",\"source_language_code\":\"en-IN\",\"target_language_code\":\"hi-IN\"}'",
+    "secondaryCode": "import os, requests\n\nresp = requests.post(\n    \"https://api.sarvam.ai/translate\",\n    headers={\"api-subscription-key\": os.environ[\"SARVAM_API_KEY\"]},\n    json={\n        \"input\": \"Hello, how are you?\",\n        \"source_language_code\": \"en-IN\",\n        \"target_language_code\": \"hi-IN\"\n    },\n    timeout=30,\n)\nprint(resp.json())",
+    "verify": {
+      "docsUrl": "https://docs.sarvam.ai/api/getting-started/pricing",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "openrouter",
+    "kind": "api",
+    "name": "OpenRouter",
+    "modalities": [
+      "text",
+      "coding",
+      "audio",
+      "video"
+    ],
+    "badges": [
+      "Model Router"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "One OpenAI-compatible key to switch across dozens of rotating :free models — ideal fallback for coding agents and CLI tools.",
+    "quota": "50 free-model req/day (18 :free models live)",
+    "trainingPolicy": "Controlled in privacy settings",
+    "models": [
+      "openrouter/free",
+      "prime-intellect/intellect-4:free",
+      "google/lyria-4"
+    ],
+    "primaryUrl": "https://openrouter.ai/keys",
+    "docsUrl": "https://openrouter.ai/collections/free-models",
+    "extraUrl": "https://openrouter.ai/openrouter/free",
+    "extraLabel": "Free Router",
+    "checkMethod": "Public /models API",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href=\"https://openrouter.ai/\" target=\"_blank\" rel=\"noopener noreferrer\">openrouter.ai</a>.",
+      "Open <a href=\"https://openrouter.ai/keys\" target=\"_blank\" rel=\"noopener noreferrer\">openrouter.ai/keys</a> and create a key (<code>sk-or-v1-...</code>).",
+      "Use <code>openrouter/free</code> to auto-route or pick any slug ending in <code>:free</code>."
+    ],
+    "gotcha": "If a :free model fails, check OpenRouter privacy settings — some upstream free hosts require allowing logging/training.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl \"https://openrouter.ai/api/v1/chat/completions\" \\\n  -H \"Authorization: Bearer $OPENROUTER_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"model\":\"openrouter/free\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a Python tip.\"}]}'",
+    "secondaryCode": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(api_key=os.environ[\"OPENROUTER_API_KEY\"], base_url=\"https://openrouter.ai/api/v1\")\nprint(client.chat.completions.create(\n    model=\"openrouter/free\",\n    messages=[{\"role\": \"user\", \"content\": \"Write a Python tip.\"}]\n).choices[0].message.content)",
+    "verify": {
+      "docsUrl": "https://openrouter.ai/collections/free-models",
+      "type": "openrouter_api"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "groq",
+    "kind": "api",
+    "name": "Groq",
+    "modalities": [
+      "text",
+      "coding",
+      "audio"
+    ],
+    "badges": [
+      "Ultra-Fast"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": true,
+      "openSource": false
+    },
+    "desc": "Extremely fast inference for open-weight LLMs and Whisper speech-to-text transcription — great for real-time voice workflows.",
+    "quota": "Per-model daily caps (100–1,000 RPD)",
+    "trainingPolicy": "No training on API inputs",
+    "models": [
+      "gpt-oss-20b",
+      "qwen models",
+      "whisper-stt"
+    ],
+    "primaryUrl": "https://console.groq.com/keys",
+    "docsUrl": "https://console.groq.com/docs",
+    "checkMethod": "API + Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href=\"https://console.groq.com/\" target=\"_blank\" rel=\"noopener noreferrer\">console.groq.com</a>.",
+      "Go to <a href=\"https://console.groq.com/keys\" target=\"_blank\" rel=\"noopener noreferrer\">API Keys → Create API Key</a> and copy it immediately.",
+      "Use base URL <code>https://api.groq.com/openai/v1</code>."
+    ],
+    "gotcha": "Daily limits vary heavily by model (some dropped to ~100 RPD). Check your Groq Console Limits page regularly.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl \"https://api.groq.com/openai/v1/chat/completions\" \\\n  -H \"Authorization: Bearer $GROQ_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"model\":\"openai/gpt-oss-20b\",\"messages\":[{\"role\":\"user\",\"content\":\"Hi!\"}]}'",
+    "secondaryCode": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(api_key=os.environ[\"GROQ_API_KEY\"], base_url=\"https://api.groq.com/openai/v1\")\nprint(client.chat.completions.create(\n    model=\"openai/gpt-oss-20b\",\n    messages=[{\"role\": \"user\", \"content\": \"Hi!\"}]\n).choices[0].message.content)",
+    "verify": {
+      "docsUrl": "https://console.groq.com/docs",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "cloudflare",
+    "kind": "api",
+    "name": "Cloudflare Workers AI",
+    "modalities": [
+      "text",
+      "image",
+      "audio",
+      "embeddings"
+    ],
+    "badges": [
+      "Edge + Image"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": true,
+      "openSource": false
+    },
+    "desc": "60+ edge models covering text LLMs, FLUX/SDXL image generation, speech, and embeddings with daily resetting Neurons.",
+    "quota": "10,000 Neurons / day (resets 00:00 UTC)",
+    "trainingPolicy": "No training on customer content",
+    "models": [
+      "FLUX / SDXL",
+      "60+ open models",
+      "embeddings"
+    ],
+    "primaryUrl": "https://dash.cloudflare.com/",
+    "docsUrl": "https://developers.cloudflare.com/workers-ai/",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href=\"https://dash.cloudflare.com/\" target=\"_blank\" rel=\"noopener noreferrer\">dash.cloudflare.com</a>.",
+      "Open <strong>Workers AI</strong> and copy your <strong>Account ID</strong>.",
+      "Under <strong>My Profile → API Tokens</strong>, create a token with <em>Workers AI</em> permission."
+    ],
+    "gotcha": "Some newer/heavier models require a paid billing method even while daily Neurons remain unused.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl \"https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/ai/run/@cf/meta/llama-3.1-8b-instruct\" \\\n  -H \"Authorization: Bearer $CF_API_TOKEN\" \\\n  -d '{\"prompt\":\"Give me 3 free AI project ideas.\"}'",
+    "secondaryCode": "import os, requests\n\nurl = f\"https://api.cloudflare.com/client/v4/accounts/{os.environ['CF_ACCOUNT_ID']}/ai/run/@cf/meta/llama-3.1-8b-instruct\"\nprint(requests.post(url, headers={\"Authorization\": f\"Bearer {os.environ['CF_API_TOKEN']}\"}, json={\"prompt\":\"Hi!\"}).json())",
+    "verify": {
+      "docsUrl": "https://developers.cloudflare.com/workers-ai/",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "z-ai",
+    "kind": "api",
+    "name": "Z.ai (GLM Flash)",
+    "modalities": [
+      "text",
+      "coding",
+      "video"
+    ],
+    "badges": [
+      "$0 Flash Models"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Official Z.ai API platform listing GLM-4.7-Flash, GLM-4.5-Flash, and vision model GLM-4.6V-Flash at $0 input/output.",
+    "quota": "$0 priced Flash models (undisclosed dynamic cap)",
+    "trainingPolicy": "Verify data-retention terms",
+    "models": [
+      "GLM-4.7-Flash",
+      "GLM-4.5-Flash",
+      "GLM-4.6V-Flash"
+    ],
+    "primaryUrl": "https://z.ai/model-api",
+    "docsUrl": "https://z.ai/pricing",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href=\"https://z.ai/model-api\" target=\"_blank\" rel=\"noopener noreferrer\">z.ai/model-api</a> and generate an API key.",
+      "Check which models remain priced at <strong>$0</strong> on <a href=\"https://z.ai/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">z.ai/pricing</a>.",
+      "Avoid newer paid GLM-5.x models unless you intend to pay."
+    ],
+    "gotcha": "Free models are previous-generation Flash models and public pricing lists no fixed RPM/RPD commitment — prices can change anytime.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "# Check latest base URL & model ID in your Z.ai console docs\ncurl \"https://api.z.ai/api/paas/v4/chat/completions\" \\\n  -H \"Authorization: Bearer $ZAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"model\":\"glm-4.7-flash\",\"messages\":[{\"role\":\"user\",\"content\":\"Hello GLM!\"}]}'",
+    "secondaryCode": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(api_key=os.environ[\"ZAI_API_KEY\"], base_url=\"https://api.z.ai/api/paas/v4\")\nprint(client.chat.completions.create(\n    model=\"glm-4.7-flash\",\n    messages=[{\"role\": \"user\", \"content\": \"Hello GLM!\"}]\n).choices[0].message.content)",
+    "verify": {
+      "docsUrl": "https://z.ai/pricing",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "nvidia-nim",
+    "kind": "api",
+    "name": "NVIDIA NIM (Build)",
+    "modalities": [
+      "text",
+      "coding",
+      "image",
+      "embeddings"
+    ],
+    "badges": [
+      "FLUX.1-schnell"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Large serverless catalog of open models — LLMs, coding, FLUX.1-schnell image generation, and embeddings for evaluation.",
+    "quota": "Free prototyping (~40 RPM on most models)",
+    "trainingPolicy": "Trial evaluation terms",
+    "models": [
+      "FLUX.1-schnell",
+      "open LLMs",
+      "embedders"
+    ],
+    "primaryUrl": "https://build.nvidia.com/explore/discover",
+    "docsUrl": "https://build.nvidia.com/",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign in at <a href=\"https://build.nvidia.com/explore/discover\" target=\"_blank\" rel=\"noopener noreferrer\">build.nvidia.com</a>.",
+      "Pick any model card (e.g., FLUX.1-schnell or an LLM) and click <strong>Get API Key</strong>.",
+      "Point OpenAI-compatible SDKs to <code>https://integrate.api.nvidia.com/v1</code>."
+    ],
+    "gotcha": "Covered by NVIDIA API Trial Terms — intended for testing and prototyping, not serving production end-users.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl \"https://integrate.api.nvidia.com/v1/chat/completions\" \\\n  -H \"Authorization: Bearer $NVIDIA_API_KEY\" \\\n  -d '{\"model\":\"meta/llama-3.1-8b-instruct\",\"messages\":[{\"role\":\"user\",\"content\":\"Hi!\"}]}'",
+    "secondaryCode": "import os\nfrom openai import OpenAI\n\nclient = OpenAI(api_key=os.environ[\"NVIDIA_API_KEY\"], base_url=\"https://integrate.api.nvidia.com/v1\")\nprint(client.models.list())",
+    "verify": {
+      "docsUrl": "https://build.nvidia.com/",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "cohere",
+    "kind": "api",
+    "name": "Cohere (Trial Key)",
+    "modalities": [
+      "text",
+      "embeddings"
+    ],
+    "badges": [
+      "RAG & Rerank"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Best free option for semantic search, RAG embeddings, and reranking with a recurring monthly non-commercial trial key.",
+    "quota": "1,000 API calls / month (non-commercial)",
+    "trainingPolicy": "Non-commercial eval terms",
+    "models": [
+      "Command",
+      "Embed",
+      "Rerank"
+    ],
+    "primaryUrl": "https://dashboard.cohere.com/api-keys",
+    "docsUrl": "https://docs.cohere.com/docs/how-does-cohere-pricing-work",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Register at <a href=\"https://dashboard.cohere.com/api-keys\" target=\"_blank\" rel=\"noopener noreferrer\">dashboard.cohere.com/api-keys</a>.",
+      "Copy your auto-created <strong>Trial key</strong>."
+    ],
+    "gotcha": "Strictly non-commercial evaluation only.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl \"https://api.cohere.com/v2/chat\" -H \"Authorization: Bearer $COHERE_API_KEY\" \\\n  -H \"Content-Type: application/json\" -d '{\"model\":\"command-a-03-2025\",\"messages\":[{\"role\":\"user\",\"content\":\"Hi!\"}]}'",
+    "secondaryCode": "import os, cohere\nco = cohere.ClientV2(api_key=os.environ[\"COHERE_API_KEY\"])\nprint(co.chat(model=\"command-a-03-2025\", messages=[{\"role\":\"user\",\"content\":\"Hi!\"}]))",
+    "verify": {
+      "docsUrl": "https://docs.cohere.com/docs/how-does-cohere-pricing-work",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "assemblyai",
+    "kind": "api",
+    "name": "AssemblyAI",
+    "modalities": [
+      "audio"
+    ],
+    "badges": [
+      "Streaming STT"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": false
+    },
+    "desc": "High-accuracy speech-to-text (batch & real-time streaming) with speaker diarization across 32–99 languages.",
+    "quota": "Free tier signup, no card (5 streams/min)",
+    "trainingPolicy": "Check retention settings",
+    "models": [
+      "assemblyai-stt-3-7",
+      "universal-2"
+    ],
+    "primaryUrl": "https://www.assemblyai.com/",
+    "docsUrl": "https://www.assemblyai.com/blog/the-top-free-speech-to-text-apis-and-open-source-engines",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up free at <a href=\"https://www.assemblyai.com/\" target=\"_blank\" rel=\"noopener noreferrer\">assemblyai.com</a> (no card).",
+      "Copy your API key from the dashboard."
+    ],
+    "gotcha": "Check remaining free hours/credits inside your dashboard before large batch runs.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl \"https://api.assemblyai.com/v2/transcript\" -H \"Authorization: $ASSEMBLYAI_API_KEY\" \\\n  -H \"Content-Type: application/json\" -d '{\"audio_url\":\"https://example.com/sample.mp3\"}'",
+    "secondaryCode": "import os, requests\nprint(requests.post(\"https://api.assemblyai.com/v2/transcript\", headers={\"authorization\": os.environ[\"ASSEMBLYAI_API_KEY\"]}, json={\"audio_url\":\"https://example.com/sample.mp3\"}).json())",
+    "verify": {
+      "docsUrl": "https://www.assemblyai.com/blog/the-top-free-speech-to-text-apis-and-open-source-engines",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "elevenlabs",
+    "kind": "api",
+    "name": "ElevenLabs",
+    "modalities": [
+      "audio"
+    ],
+    "badges": [
+      "TTS & Voice"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Realistic text-to-speech, sound effects, and Scribe STT across 90+ languages.",
+    "quota": "Limited free monthly character quota",
+    "trainingPolicy": "Attribution / non-commercial",
+    "models": [
+      "ElevenLabs TTS",
+      "Scribe STT"
+    ],
+    "primaryUrl": "https://elevenlabs.io/api",
+    "docsUrl": "https://elevenlabs.io/text-to-speech",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href=\"https://elevenlabs.io/api\" target=\"_blank\" rel=\"noopener noreferrer\">elevenlabs.io/api</a>.",
+      "Generate an API key under <strong>Developers / Profile → API Keys</strong>."
+    ],
+    "gotcha": "Free tier excludes commercial licensing and requires attribution.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl \"https://api.elevenlabs.io/v1/text-to-speech/VOICE_ID\" -H \"xi-api-key: $ELEVENLABS_API_KEY\" \\\n  -d '{\"text\":\"Hello!\"}' --output speech.mp3",
+    "secondaryCode": "import os, requests\nr = requests.post(\"https://api.elevenlabs.io/v1/text-to-speech/VOICE_ID\", headers={\"xi-api-key\": os.environ[\"ELEVENLABS_API_KEY\"]}, json={\"text\":\"Hello!\"})\nopen(\"speech.mp3\",\"wb\").write(r.content)",
+    "verify": {
+      "docsUrl": "https://elevenlabs.io/text-to-speech",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "deepgram",
+    "kind": "api",
+    "name": "Deepgram",
+    "modalities": [
+      "audio"
+    ],
+    "badges": [
+      "STT & TTS"
+    ],
+    "status": "credits",
+    "flags": {
+      "noCard": true,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": false,
+      "noTraining": true,
+      "openSource": false
+    },
+    "desc": "Low-latency batch & real-time Speech-to-Text, Flux TTS, and Voice Agent APIs with starter signup credits.",
+    "quota": "One-time starter signup credits",
+    "trainingPolicy": "Opt-out controls",
+    "models": [
+      "STT",
+      "Flux TTS",
+      "Voice Agent"
+    ],
+    "primaryUrl": "https://console.deepgram.com/",
+    "docsUrl": "https://deepgram.com/",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Sign up at <a href=\"https://console.deepgram.com/\" target=\"_blank\" rel=\"noopener noreferrer\">console.deepgram.com</a>.",
+      "Create a project and generate an API key."
+    ],
+    "gotcha": "One-time signup credits rather than recurring forever.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl -X POST \"https://api.deepgram.com/v1/listen\" -H \"Authorization: Token $DEEPGRAM_API_KEY\" \\\n  -d '{\"url\":\"https://example.com/sample.wav\"}'",
+    "secondaryCode": "import os, requests\nprint(requests.post(\"https://api.deepgram.com/v1/listen\", headers={\"Authorization\": f\"Token {os.environ['DEEPGRAM_API_KEY']}\"}, json={\"url\":\"https://example.com/sample.wav\"}).json())",
+    "verify": {
+      "docsUrl": "https://deepgram.com/",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "pollinations",
+    "kind": "api",
+    "name": "Pollinations.ai",
+    "modalities": [
+      "image",
+      "text",
+      "audio",
+      "video"
+    ],
+    "badges": [
+      "Open Source"
+    ],
+    "status": "nokey",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": false,
+      "openSource": true
+    },
+    "desc": "Open-source image/text API. New endpoint uses API keys + earned pollen; classic URL still serves limited keyless images.",
+    "quota": "Classic: 1 img/45s per IP · New API: ~60 imgs",
+    "trainingPolicy": "Public infra — avoid secrets",
+    "models": [
+      "Z-Image Turbo",
+      "classic URL"
+    ],
+    "primaryUrl": "https://enter.pollinations.ai/",
+    "docsUrl": "https://gen.pollinations.ai/docs",
+    "checkMethod": "API Ping + Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Read docs at <a href=\"https://gen.pollinations.ai/docs\" target=\"_blank\" rel=\"noopener noreferrer\">gen.pollinations.ai/docs</a>.",
+      "Create a key at <a href=\"https://enter.pollinations.ai/\" target=\"_blank\" rel=\"noopener noreferrer\">enter.pollinations.ai</a> (starter pollen earned via quests)."
+    ],
+    "gotcha": "The legacy keyless image.pollinations.ai URL is undocumented for production and may return 503.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl \"https://image.pollinations.ai/prompt/minimalist%20robot\" -o robot.jpg",
+    "secondaryCode": "import requests\nopen(\"robot.jpg\",\"wb\").write(requests.get(\"https://image.pollinations.ai/prompt/minimalist%20robot\").content)",
+    "verify": {
+      "docsUrl": "https://gen.pollinations.ai/docs",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "sambanova",
+    "kind": "api",
+    "name": "SambaNova Cloud",
+    "modalities": [
+      "text",
+      "coding"
+    ],
+    "badges": [
+      "Verify Plan"
+    ],
+    "status": "credits",
+    "flags": {
+      "noCard": true,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Very fast host for large open models. Plans page recently highlighted adding payment/credits — double-check before using.",
+    "quota": "Verify current free credit terms",
+    "trainingPolicy": "Check SambaCloud terms",
+    "models": [
+      "gpt-oss-120b",
+      "gemma-4-31B-it"
+    ],
+    "primaryUrl": "https://cloud.sambanova.ai/apis",
+    "docsUrl": "https://docs.sambanova.ai/docs/en/models/rate-limits",
+    "extraUrl": "https://cloud.sambanova.ai/plans",
+    "extraLabel": "Plans",
+    "checkMethod": "Docs Diff (Flagged)",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Check <a href=\"https://cloud.sambanova.ai/plans\" target=\"_blank\" rel=\"noopener noreferrer\">SambaNova plans</a> to confirm card-free status.",
+      "Create a key at <a href=\"https://cloud.sambanova.ai/apis\" target=\"_blank\" rel=\"noopener noreferrer\">cloud.sambanova.ai/apis</a>."
+    ],
+    "gotcha": "Marked as Caution because plans page cues conflicted with older free-tier guides.",
+    "primaryLabel": "cURL",
+    "secondaryLabel": "Python",
+    "primaryCode": "curl \"https://api.sambanova.ai/v1/chat/completions\" -H \"Authorization: Bearer $SAMBANOVA_API_KEY\" \\\n  -d '{\"model\":\"gpt-oss-120b\",\"messages\":[{\"role\":\"user\",\"content\":\"Hi!\"}]}'",
+    "secondaryCode": "import os\nfrom openai import OpenAI\nprint(OpenAI(api_key=os.environ[\"SAMBANOVA_API_KEY\"], base_url=\"https://api.sambanova.ai/v1\").models.list())",
+    "verify": {
+      "docsUrl": "https://docs.sambanova.ai/docs/en/models/rate-limits",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "opencode",
+    "kind": "terminal",
+    "name": "OpenCode CLI",
+    "modalities": [
+      "coding-agent",
+      "builtin-free",
+      "byok",
+      "local",
+      "text"
+    ],
+    "badges": [
+      "Open Source",
+      "TUI + Desktop"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": false,
+      "openSource": true
+    },
+    "desc": "Leading open-source terminal coding agent. Reads/edits your repo, runs commands, connects 200+ providers (Gemini, Groq, OpenRouter, Ollama), and includes free starter models.",
+    "installCmd": "npm install -g @opencode/cli",
+    "runCmd": "opencode",
+    "freeMode": "Built-in free models + BYOK + Ollama",
+    "surface": "Terminal TUI, Desktop, Web, Docker",
+    "authNeed": "Optional (BYOK or free models)",
+    "license": "Open Source",
+    "models": [
+      "Built-in free",
+      "200+ BYOK",
+      "Ollama local"
+    ],
+    "primaryUrl": "https://opencode.ai/terminal",
+    "docsUrl": "https://opencode.ai/docs/cli/",
+    "extraUrl": "https://opencode.ai/docs/providers/",
+    "extraLabel": "Providers",
+    "checkMethod": "npm + Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Install globally via npm (or <code>bun install -g --trust @opencode/cli</code> / <code>brew install anomalyco/tap/opencode-v2</code>).",
+      "Run <code>opencode</code> inside any project folder.",
+      "Start with built-in free models, or plug in your free <strong>Gemini / Groq / OpenRouter</strong> API key (or local Ollama) using the <a href=\"https://opencode.ai/docs/providers/\" target=\"_blank\" rel=\"noopener noreferrer\">Providers guide</a>."
+    ],
+    "gotcha": "Free built-in model availability and limits can rotate — pairing OpenCode with a free Gemini/OpenRouter/Groq key guarantees zero lock-in.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "# npm\nnpm install -g @opencode/cli\n\n# Bun\nbun install -g --trust @opencode/cli\n\n# Homebrew\nbrew install anomalyco/tap/opencode-v2",
+    "secondaryCode": "cd your-project\nopencode",
+    "verify": {
+      "docsUrl": "https://opencode.ai/docs/cli/",
+      "type": "npm_and_docs",
+      "npmPackage": "@opencode/cli"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": "2.7.0"
+  },
+  {
+    "id": "gemini-cli",
+    "kind": "terminal",
+    "name": "Gemini CLI",
+    "modalities": [
+      "coding-agent",
+      "byok",
+      "text",
+      "multimodal"
+    ],
+    "badges": [
+      "Open Source",
+      "Google"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": true,
+      "openaiCompat": false,
+      "noTraining": false,
+      "openSource": true
+    },
+    "desc": "Google's open-source terminal AI agent that reads codebases, edits files, runs shell commands, and supports tool use via your free Gemini API key.",
+    "installCmd": "npm install -g @google/gemini-cli",
+    "runCmd": "export GEMINI_API_KEY=\"your_key\" && gemini",
+    "freeMode": "Free Gemini API key (250 req/day Flash)",
+    "surface": "macOS, Linux, Windows (Node 18+)",
+    "authNeed": "Free Gemini API Key required",
+    "license": "Open Source (Apache 2.0)",
+    "models": [
+      "Gemini Flash (free tier)"
+    ],
+    "primaryUrl": "https://github.com/google-gemini/gemini-cli",
+    "docsUrl": "https://geminicli.com/docs/get-started/installation/",
+    "extraUrl": "https://geminicli.com/docs/resources/quota-and-pricing/",
+    "extraLabel": "Quotas",
+    "checkMethod": "npm + GitHub Release",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Install with <code>npm install -g @google/gemini-cli</code> (or run via <code>npx @google/gemini-cli</code>).",
+      "Grab a free key from <a href=\"https://aistudio.google.com/apikey\" target=\"_blank\" rel=\"noopener noreferrer\">Google AI Studio</a>.",
+      "Set <code>GEMINI_API_KEY</code> in your shell or <code>.env</code>, then run <code>gemini</code> inside your repo."
+    ],
+    "gotcha": "Important 2026 change: personal Google account sign-in ended in June 2026 — use a free Gemini API key (10 RPM / 250 RPD Flash tier).",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "# npm global\nnpm install -g @google/gemini-cli\n\n# Homebrew (macOS)\nbrew install gemini-cli",
+    "secondaryCode": "export GEMINI_API_KEY=\"YOUR_FREE_AI_STUDIO_KEY\"\ncd your-project\ngemini",
+    "verify": {
+      "docsUrl": "https://geminicli.com/docs/get-started/installation/",
+      "type": "npm_and_docs",
+      "npmPackage": "@google/gemini-cli",
+      "githubRepo": "google-gemini/gemini-cli"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": "0.74.1"
+  },
+  {
+    "id": "kilo-cli",
+    "kind": "terminal",
+    "name": "Kilo Code CLI",
+    "modalities": [
+      "coding-agent",
+      "builtin-free",
+      "byok",
+      "local"
+    ],
+    "badges": [
+      "Open Source",
+      "IDE + CLI"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": false,
+      "openSource": true
+    },
+    "desc": "OpenCode-compatible terminal coding agent with Architect/Ask/Debug/Orchestrator modes, Agent Skills, and rotating free models across CLI & VS Code.",
+    "installCmd": "npm install -g @kilocode/cli",
+    "runCmd": "kilo",
+    "freeMode": "Free models + 500+ BYOK / local",
+    "surface": "Terminal CLI, VS Code, JetBrains",
+    "authNeed": "Optional (free models or BYOK)",
+    "license": "Open Source",
+    "models": [
+      "Free model picker",
+      "500+ models"
+    ],
+    "primaryUrl": "https://kilo.ai/cli",
+    "docsUrl": "https://kilo.ai/landing/free-models",
+    "extraUrl": "https://github.com/kilo-org/kilocode",
+    "extraLabel": "GitHub",
+    "checkMethod": "npm + GitHub Release",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Install via <code>npm install -g @kilocode/cli</code>.",
+      "Run <code>kilo</code> inside any folder.",
+      "Pick a <strong>Free</strong> model in the picker or connect your own OpenRouter / Gemini / Groq API key."
+    ],
+    "gotcha": "Shares config format with OpenCode — easy to switch between both tools without rewriting your setup.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "npm install -g @kilocode/cli",
+    "secondaryCode": "cd your-project\nkilo",
+    "verify": {
+      "docsUrl": "https://kilo.ai/landing/free-models",
+      "type": "npm_and_docs",
+      "npmPackage": "@kilocode/cli",
+      "githubRepo": "kilo-org/kilocode"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": "7.11.3"
+  },
+  {
+    "id": "aider",
+    "kind": "terminal",
+    "name": "Aider",
+    "modalities": [
+      "coding-agent",
+      "byok",
+      "local",
+      "text"
+    ],
+    "badges": [
+      "Open Source",
+      "Git-Native"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "Classic git-native terminal pair programmer that automatically commits clean diffs. Works free with Gemini, Groq, OpenRouter, or local Ollama.",
+    "installCmd": "python -m pip install aider-install && aider-install",
+    "runCmd": "aider --model openrouter/openrouter/free",
+    "freeMode": "100% Free tool + BYOK / Ollama",
+    "surface": "macOS, Linux, Windows (Python)",
+    "authNeed": "Free API key or local Ollama",
+    "license": "Open Source",
+    "models": [
+      "Gemini / Groq / OR",
+      "Ollama local"
+    ],
+    "primaryUrl": "https://github.com/aider-ai/aider",
+    "docsUrl": "https://github.com/aider-ai/aider",
+    "checkMethod": "PyPI + GitHub Release",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Install Aider cleanly with <code>python -m pip install aider-install && aider-install</code>.",
+      "Export a free key (e.g., <code>OPENROUTER_API_KEY</code> or <code>GEMINI_API_KEY</code>).",
+      "Run <code>aider</code> inside a Git repository and watch it edit and commit step-by-step."
+    ],
+    "gotcha": "Aider itself is free and open-source; your only limit is whichever free API key or local GPU model you plug into it.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "python -m pip install aider-install\naider-install",
+    "secondaryCode": "export GEMINI_API_KEY=\"YOUR_KEY\"\ncd your-git-repo\naider --model gemini/gemini-2.5-flash",
+    "verify": {
+      "docsUrl": "https://github.com/aider-ai/aider",
+      "type": "github_and_docs",
+      "githubRepo": "aider-ai/aider"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": "v0.86.0"
+  },
+  {
+    "id": "goose",
+    "kind": "terminal",
+    "name": "Goose (Block / AAIF)",
+    "modalities": [
+      "coding-agent",
+      "byok",
+      "local",
+      "text",
+      "audio"
+    ],
+    "badges": [
+      "Open Source",
+      "Linux Foundation"
+    ],
+    "status": "verified",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "Extensible open-source AI agent under the Linux Foundation AAIF — supports terminal CLI, desktop app, MCP extensions, cloud free keys, and local models.",
+    "installCmd": "See GitHub Releases / Brew installer",
+    "runCmd": "goose configure && goose session",
+    "freeMode": "100% Free tool + BYOK / Ollama",
+    "surface": "CLI + Desktop App",
+    "authNeed": "Free API key or local Ollama",
+    "license": "Open Source (Apache 2.0)",
+    "models": [
+      "Any MCP + LLM",
+      "Ollama local"
+    ],
+    "primaryUrl": "https://github.com/aaif-goose/goose",
+    "docsUrl": "https://github.com/aaif-goose/goose",
+    "checkMethod": "GitHub Release",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Open <a href=\"https://github.com/aaif-goose/goose\" target=\"_blank\" rel=\"noopener noreferrer\">aaif-goose/goose</a> and install for macOS/Linux/Windows.",
+      "Run <code>goose configure</code> and choose a free provider (OpenRouter, Gemini, Groq) or local Ollama.",
+      "Extend it with MCP extensions for browser, database, audio, or file automation."
+    ],
+    "gotcha": "Best when you want general terminal + desktop automation beyond just editing code.",
+    "primaryLabel": "Setup",
+    "secondaryLabel": "Run",
+    "primaryCode": "# Visit official GitHub releases for the latest installer:\n# https://github.com/aaif-goose/goose/releases",
+    "secondaryCode": "goose configure\ngoose session",
+    "verify": {
+      "docsUrl": "https://github.com/aaif-goose/goose",
+      "type": "github_and_docs",
+      "githubRepo": "aaif-goose/goose"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": "v1.64.0"
+  },
+  {
+    "id": "ollama",
+    "kind": "terminal",
+    "name": "Ollama (Local AI CLI + API)",
+    "modalities": [
+      "local",
+      "coding-agent",
+      "text",
+      "multimodal"
+    ],
+    "badges": [
+      "Unlimited Local",
+      "No Key Needed"
+    ],
+    "status": "local",
+    "flags": {
+      "noCard": true,
+      "recurring": true,
+      "indic": true,
+      "openaiCompat": true,
+      "noTraining": true,
+      "openSource": true
+    },
+    "desc": "Run open-weight LLMs, coding, vision, and embedding models completely offline on your own laptop/PC with zero daily caps and a local OpenAI-compatible API.",
+    "installCmd": "curl -fsSL https://ollama.com/install.sh | sh",
+    "runCmd": "ollama run llama3.2",
+    "freeMode": "Unlimited forever on your hardware",
+    "surface": "macOS, Linux, Windows",
+    "authNeed": "None — 100% offline",
+    "license": "Open Source (MIT)",
+    "models": [
+      "Llama / Qwen / Gemma",
+      "Embeddings"
+    ],
+    "primaryUrl": "https://ollama.com/",
+    "docsUrl": "https://ollama.com/",
+    "checkMethod": "GitHub Release",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Download from <a href=\"https://ollama.com/\" target=\"_blank\" rel=\"noopener noreferrer\">ollama.com</a> or run the one-line Linux/macOS install command.",
+      "Run <code>ollama run qwen2.5-coder</code> (or any smaller model that fits your RAM).",
+      "Connect OpenCode, Aider, Kilo, or Goose directly to <code>http://localhost:11434/v1</code> as your unlimited free fallback."
+    ],
+    "gotcha": "Zero API cost or privacy risk, but speed and max model size depend on your CPU/RAM/GPU.",
+    "primaryLabel": "Install",
+    "secondaryLabel": "Run",
+    "primaryCode": "# Linux / macOS\ncurl -fsSL https://ollama.com/install.sh | sh",
+    "secondaryCode": "# Run interactively\nollama run llama3.2\n\n# Local OpenAI-compatible endpoint:\n# http://localhost:11434/v1",
+    "verify": {
+      "docsUrl": "https://ollama.com/",
+      "type": "github_and_docs",
+      "githubRepo": "ollama/ollama"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": "v0.40.26"
+  },
+  {
+    "id": "mistral",
+    "kind": "api",
+    "name": "Mistral API",
+    "modalities": [
+      "text",
+      "coding"
+    ],
+    "badges": [
+      "Warning"
+    ],
+    "status": "off",
+    "flags": {
+      "noCard": false,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Mistral's Free plan no longer includes free API usage (web chat remains separate). Use OpenRouter :free models instead.",
+    "quota": "Paid API required",
+    "trainingPolicy": "Commercial terms",
+    "models": [
+      "Paid API only"
+    ],
+    "primaryUrl": "https://console.mistral.ai/",
+    "docsUrl": "https://mistral.ai/",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Use <a href=\"https://openrouter.ai/collections/free-models\" target=\"_blank\" rel=\"noopener noreferrer\">OpenRouter :free models</a> for zero-cost alternatives."
+    ],
+    "gotcha": "Kept here so visitors skip outdated tutorials claiming Mistral API is free.",
+    "primaryLabel": "Note",
+    "secondaryLabel": "Alt",
+    "primaryCode": "# Mistral Free plan no longer includes API usage.",
+    "secondaryCode": "# Alternative: OpenRouter (:free) or Groq.",
+    "verify": {
+      "docsUrl": "https://mistral.ai/",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "huggingface",
+    "kind": "api",
+    "name": "Hugging Face Inference Providers",
+    "modalities": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "badges": [
+      "Warning"
+    ],
+    "status": "off",
+    "flags": {
+      "noCard": false,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Hugging Face no longer grants free monthly Inference Providers credits to free accounts.",
+    "quota": "No monthly free credits",
+    "trainingPolicy": "Depends on provider",
+    "models": [
+      "Paid credits required"
+    ],
+    "primaryUrl": "https://huggingface.co/settings/tokens",
+    "docsUrl": "https://huggingface.co/docs/inference-providers/en/index",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Use Cloudflare Workers AI (10k Neurons/day) or NVIDIA NIM for free open-weight inference."
+    ],
+    "gotcha": "Many older 2024–2025 videos still recommend HF Inference API as free.",
+    "primaryLabel": "Note",
+    "secondaryLabel": "Alt",
+    "primaryCode": "# Monthly free Inference Providers credits retired.",
+    "secondaryCode": "# Alternative: Cloudflare Workers AI or NVIDIA NIM.",
+    "verify": {
+      "docsUrl": "https://huggingface.co/docs/inference-providers/en/index",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "cerebras",
+    "kind": "api",
+    "name": "Cerebras Inference",
+    "modalities": [
+      "text",
+      "coding"
+    ],
+    "badges": [
+      "Card Required"
+    ],
+    "status": "off",
+    "flags": {
+      "noCard": false,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": false,
+      "openSource": false
+    },
+    "desc": "Fast inference host, but the free trial now requires adding a payment card.",
+    "quota": "Trial requires a credit card",
+    "trainingPolicy": "Check Cloud terms",
+    "models": [
+      "Trial only (card)"
+    ],
+    "primaryUrl": "https://cloud.cerebras.ai/",
+    "docsUrl": "https://cloud.cerebras.ai/",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "For no-card ultra-fast inference, use <a href=\"https://console.groq.com/keys\" target=\"_blank\" rel=\"noopener noreferrer\">Groq</a> instead."
+    ],
+    "gotcha": "Moved to Changed & Retired because a payment card is now required.",
+    "primaryLabel": "Note",
+    "secondaryLabel": "Alt",
+    "primaryCode": "# Cerebras trial requires a payment card.",
+    "secondaryCode": "# Alternative: Groq (no card).",
+    "verify": {
+      "docsUrl": "https://cloud.cerebras.ai/",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  },
+  {
+    "id": "qwen-code-oauth",
+    "kind": "terminal",
+    "name": "Qwen Code CLI (OAuth Free Tier)",
+    "modalities": [
+      "coding-agent",
+      "byok"
+    ],
+    "badges": [
+      "OAuth Ended"
+    ],
+    "status": "off",
+    "flags": {
+      "noCard": false,
+      "recurring": false,
+      "indic": false,
+      "openaiCompat": true,
+      "noTraining": false,
+      "openSource": true
+    },
+    "desc": "Qwen Code's free OAuth login tier ended on April 15, 2026. The CLI tool itself can still be used via BYOK with free OpenRouter/Gemini keys.",
+    "installCmd": "Use OpenCode, Kilo, or Aider with BYOK",
+    "runCmd": "See status notes",
+    "freeMode": "OAuth free tier ended Apr 15, 2026",
+    "surface": "Terminal CLI",
+    "authNeed": "BYOK API key now required",
+    "license": "Open Source",
+    "models": [
+      "BYOK only"
+    ],
+    "primaryUrl": "https://opencode.ai/terminal",
+    "docsUrl": "https://openrouter.ai/collections/free-models",
+    "checkMethod": "Docs Diff",
+    "lastVerified": "2026-12-31",
+    "steps": [
+      "Switch to <strong>OpenCode CLI</strong> or pair any BYOK CLI with a free <strong>OpenRouter</strong> / <strong>Gemini</strong> / <strong>Groq</strong> key."
+    ],
+    "gotcha": "Added here so developers avoid old videos claiming Qwen OAuth gives unlimited free usage.",
+    "primaryLabel": "Note",
+    "secondaryLabel": "Alt",
+    "primaryCode": "# Qwen Code free OAuth tier ended April 15, 2026.",
+    "secondaryCode": "# Alternative: npm install -g @opencode/cli",
+    "verify": {
+      "docsUrl": "https://openrouter.ai/collections/free-models",
+      "type": "docs_watch"
+    },
+    "consecutiveFailures": 0,
+    "latestVersion": null
+  }
+]

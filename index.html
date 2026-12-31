@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free AI Guide — Free AI APIs &amp; Terminal Tools Directory</title>
+  <meta name="description" content="Organized, daily-verified directory of free AI API keys and free terminal CLI coding tools — separated cleanly by access type and modality (text, coding, image, audio, Indic, embeddings, video)." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111827'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23ffffff'%3E%7B%7D%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --surface: #ffffff;
+      --surface-subtle: #f1f3f6;
+      --border: #e1e5eb;
+      --border-strong: #c8d0da;
+      --text: #101828;
+      --text-muted: #475467;
+      --text-subtle: #667085;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f2;
+      --accent-border: #99d8d1;
+      --cta-bg: #101828;
+      --cta-fg: #ffffff;
+      --cta-hover: #253046;
+      --ok-bg: #e7f6ec;
+      --ok-fg: #116336;
+      --ok-dot: #16a34a;
+      --warn-bg: #fef3e2;
+      --warn-fg: #92400e;
+      --warn-dot: #d97706;
+      --info-bg: #e8f1fb;
+      --info-fg: #1d4ed8;
+      --info-dot: #2563eb;
+      --local-bg: #eef2ff;
+      --local-fg: #3730a3;
+      --local-dot: #4f46e5;
+      --off-bg: #fbecec;
+      --off-fg: #8d1f1f;
+      --off-dot: #dc2626;
+      --code-bg: #11161e;
+      --code-fg: #e5e9f0;
+      --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.04);
+      --shadow-md: 0 10px 28px rgba(16, 24, 40, 0.08);
+      --shadow-lg: 0 24px 60px rgba(16, 24, 40, 0.18);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 14px;
+      --max-w: 1180px;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0b0e13;
+      --surface: #121720;
+      --surface-subtle: #19202c;
+      --border: #242c39;
+      --border-strong: #333e50;
+      --text: #f3f5f8;
+      --text-muted: #a4b0c0;
+      --text-subtle: #7e8b9e;
+      --accent: #2dd4bf;
+      --accent-soft: #102b2a;
+      --accent-border: #1e5954;
+      --cta-bg: #f3f5f8;
+      --cta-fg: #0b0e13;
+      --cta-hover: #dbe2eb;
+      --ok-bg: #102a1d;
+      --ok-fg: #6ee7a0;
+      --ok-dot: #22c55e;
+      --warn-bg: #2e200d;
+      --warn-fg: #fcd38d;
+      --warn-dot: #f59e0b;
+      --info-bg: #10203a;
+      --info-fg: #93c5fd;
+      --info-dot: #3b82f6;
+      --local-bg: #191d3b;
+      --local-fg: #a5b4fc;
+      --local-dot: #818cf8;
+      --off-bg: #2d1416;
+      --off-fg: #fca5a5;
+      --off-dot: #ef4444;
+      --code-bg: #080b10;
+      --code-fg: #e5e9f0;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.42);
+      --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.6);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      font-size: 14px;
+      -webkit-font-smoothing: antialiased;
+    }
+    [hidden] { display: none !important; }
+    a { color: inherit; }
+    button, input, select { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg) 90%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      height: 58px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--cta-bg);
+      color: var(--cta-fg);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .nav-tabs {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav-tabs::-webkit-scrollbar { display: none; }
+    .nav-tab {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .nav-tab:hover { color: var(--text); background: var(--surface-subtle); }
+    .nav-tab[aria-selected="true"] {
+      color: var(--text);
+      background: var(--surface);
+      border-color: var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    .topbar-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .icon-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+    .icon-btn:hover { border-color: var(--border-strong); background: var(--surface-subtle); }
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 34px;
+      padding: 0 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 500;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .btn-ghost:hover { border-color: var(--border-strong); background: var(--surface-subtle); }
+
+    /* Hero */
+    .hero {
+      padding: 32px 0 24px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .hero-copy { max-width: 680px; }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 3.8vw, 36px);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+    }
+    .hero p {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .meta-strip {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-subtle);
+    }
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+    .meta-pill code { font-family: var(--font-mono); font-size: 11.5px; color: var(--text); }
+
+    /* Level 1: Primary Space Switcher */
+    .spaces-grid {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .space-card {
+      text-align: left;
+      padding: 13px 15px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      transition: all 0.15s ease;
+    }
+    .space-card:hover { border-color: var(--border-strong); background: var(--surface); }
+    .space-card.active {
+      background: var(--cta-bg);
+      color: var(--cta-fg);
+      border-color: var(--cta-bg);
+      box-shadow: var(--shadow-md);
+    }
+    .space-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .space-title { font-size: 14px; font-weight: 600; letter-spacing: -0.01em; }
+    .space-count {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .space-card.active .space-count {
+      background: rgba(255, 255, 255, 0.16);
+      color: var(--cta-fg);
+      border-color: transparent;
+    }
+    html[data-theme="dark"] .space-card.active .space-count {
+      background: rgba(11, 14, 19, 0.14);
+    }
+    .space-sub { font-size: 12px; color: var(--text-muted); line-height: 1.35; }
+    .space-card.active .space-sub { color: var(--cta-fg); opacity: 0.78; }
+
+    /* Main */
+    main { padding: 22px 0 64px; }
+
+    /* Level 2: Dynamic Modality Bar */
+    .modality-section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .modality-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-subtle);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-right: 4px;
+    }
+    .modality-strip {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      max-width: 100%;
+      scrollbar-width: none;
+    }
+    .modality-strip::-webkit-scrollbar { display: none; }
+    .mod-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 32px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 500;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .mod-btn:hover { border-color: var(--border-strong); color: var(--text); }
+    .mod-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .mod-cnt { font-size: 11px; opacity: 0.75; font-variant-numeric: tabular-nums; }
+
+    /* Controls bar */
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px;
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+    .search-wrap { position: relative; flex: 1 1 250px; max-width: 360px; }
+    .search-wrap svg {
+      position: absolute;
+      left: 11px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-subtle);
+      pointer-events: none;
+    }
+    .search-input {
+      width: 100%;
+      height: 36px;
+      padding: 0 32px 0 34px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 13px;
+    }
+    .search-input::placeholder { color: var(--text-subtle); }
+    .search-input:focus { border-color: var(--accent); outline: none; background: var(--surface); }
+    .search-clear {
+      position: absolute;
+      right: 7px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: 0;
+      background: transparent;
+      color: var(--text-subtle);
+      cursor: pointer;
+      padding: 4px;
+      display: none;
+    }
+    .search-clear.visible { display: grid; place-items: center; }
+
+    .filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .chip-toggle {
+      height: 32px;
+      padding: 0 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .chip-toggle:hover { border-color: var(--border-strong); color: var(--text); }
+    .chip-toggle[aria-pressed="true"] {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .select-sort {
+      height: 32px;
+      padding: 0 8px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .view-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      overflow: hidden;
+    }
+    .view-btn {
+      height: 30px;
+      width: 32px;
+      border: 0;
+      background: transparent;
+      color: var(--text-subtle);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+    .view-btn.active { background: var(--surface); color: var(--text); box-shadow: var(--shadow-sm); }
+
+    .results-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 12.5px;
+      color: var(--text-subtle);
+    }
+    .reset-link {
+      border: 0;
+      background: transparent;
+      color: var(--accent);
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: underline;
+    }
+
+    /* Section Header inside "All Active" */
+    .group-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 22px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .group-heading:first-child { margin-top: 2px; }
+    .group-heading h2 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+    }
+    .group-heading span { font-size: 12px; color: var(--text-subtle); }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); }
+    .card.is-off { opacity: 0.9; background: color-mix(in srgb, var(--surface) 92%, var(--surface-subtle)); }
+
+    .card-badges-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .kind-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .kind-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: var(--surface-subtle);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .special-badge {
+      font-size: 11px;
+      font-weight: 500;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 2.5px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .status-dot { width: 6px; height: 6px; border-radius: 50%; }
+    .status-verified { background: var(--ok-bg); color: var(--ok-fg); }
+    .status-verified .status-dot { background: var(--ok-dot); }
+    .status-credits { background: var(--warn-bg); color: var(--warn-fg); }
+    .status-credits .status-dot { background: var(--warn-dot); }
+    .status-nokey { background: var(--info-bg); color: var(--info-fg); }
+    .status-nokey .status-dot { background: var(--info-dot); }
+    .status-local { background: var(--local-bg); color: var(--local-fg); }
+    .status-local .status-dot { background: var(--local-dot); }
+    .status-off { background: var(--off-bg); color: var(--off-fg); }
+    .status-off .status-dot { background: var(--off-dot); }
+
+    .card-title { margin: 0; font-size: 16.5px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.3; }
+    .card-desc { margin: 0; color: var(--text-muted); font-size: 13.5px; line-height: 1.5; }
+
+    .tag-line { display: flex; flex-wrap: wrap; gap: 5px; }
+    .mod-tag {
+      font-size: 11.5px;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: var(--surface-subtle);
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Inline Install Command box for Terminal CLI cards */
+    .install-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 10px 8px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--code-bg);
+      color: var(--code-fg);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      overflow-x: auto;
+    }
+    .install-bar code { white-space: nowrap; }
+    .mini-copy {
+      flex-shrink: 0;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.08);
+      color: #f3f5f8;
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 3px 8px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .mini-copy:hover { background: rgba(255, 255, 255, 0.16); }
+
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px 14px;
+      padding: 11px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      font-size: 12.5px;
+    }
+    .spec-label { color: var(--text-subtle); font-size: 11.5px; margin-bottom: 1px; }
+    .spec-val { color: var(--text); font-weight: 500; }
+
+    .models-line { display: flex; flex-wrap: wrap; gap: 5px; }
+    .model-chip {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .card-foot {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 34px;
+      padding: 0 13px;
+      border-radius: var(--radius-sm);
+      border: 0;
+      background: var(--cta-bg);
+      color: var(--cta-fg);
+      font-size: 12.5px;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-primary:hover { background: var(--cta-hover); }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 34px;
+      padding: 0 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 12.5px;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-secondary:hover { border-color: var(--border-strong); background: var(--surface-subtle); }
+    .card-verified { margin-left: auto; font-size: 11.5px; color: var(--text-subtle); white-space: nowrap; }
+
+    /* Table View */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow-x: auto;
+      box-shadow: var(--shadow-sm);
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 820px; font-size: 13px; }
+    th {
+      text-align: left;
+      padding: 10px 13px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface-subtle);
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    td { padding: 12px 13px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover { background: color-mix(in srgb, var(--surface-subtle) 50%, transparent); }
+
+    .empty-state {
+      text-align: center;
+      padding: 48px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      color: var(--text-muted);
+    }
+    .empty-state h3 { margin: 0 0 6px; color: var(--text); font-size: 15.5px; }
+
+    /* Info Panels */
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .section-card h2 { margin: 0 0 6px; font-size: 18px; letter-spacing: -0.02em; }
+    .section-card > p { margin: 0 0 16px; color: var(--text-muted); font-size: 13.5px; }
+    .tier-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .tier-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .tier-box {
+      padding: 15px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+    }
+    .tier-step {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+    .tier-box h3 { margin: 0 0 5px; font-size: 14px; }
+    .tier-box p, .tier-box ul { margin: 0; font-size: 12.5px; color: var(--text-muted); line-height: 1.5; }
+    .tier-box ul { padding-left: 16px; }
+    .tier-box li { margin-top: 4px; }
+
+    .log-item { display: grid; grid-template-columns: 112px 1fr; gap: 14px; padding: 14px 0; border-top: 1px solid var(--border); }
+    .log-item:first-child { border-top: 0; padding-top: 2px; }
+    .log-date { font-family: var(--font-mono); font-size: 12px; color: var(--text-subtle); }
+    .log-body h3 { margin: 0 0 3px; font-size: 14px; }
+    .log-body p { margin: 0; font-size: 13px; color: var(--text-muted); }
+
+    pre.code-box {
+      margin: 0;
+      padding: 13px 15px;
+      border-radius: var(--radius-sm);
+      background: var(--code-bg);
+      color: var(--code-fg);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.55;
+      overflow-x: auto;
+    }
+
+    /* Slide-over Drawer */
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(8, 11, 16, 0.56);
+      backdrop-filter: blur(3px);
+      display: none;
+      justify-content: flex-end;
+    }
+    .backdrop.open { display: flex; }
+    .drawer {
+      width: min(560px, 100%);
+      height: 100%;
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+    }
+    .drawer-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+    }
+    .drawer-head h2 { margin: 0 0 6px; font-size: 19px; letter-spacing: -0.02em; }
+    .drawer-body { padding: 20px 22px; overflow-y: auto; flex: 1; display: flex; flex-direction: column; gap: 20px; }
+    .drawer-section h3 {
+      margin: 0 0 9px;
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-subtle);
+    }
+    .steps-list { margin: 0; padding-left: 19px; display: flex; flex-direction: column; gap: 7px; font-size: 13.5px; }
+    .steps-list a { color: var(--accent); font-weight: 500; text-decoration: underline; }
+    .link-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .snippet-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 7px; gap: 8px; }
+    .lang-tabs { display: inline-flex; gap: 4px; }
+    .lang-tab {
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--text-muted);
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 4px 9px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .lang-tab.active { background: var(--cta-bg); color: var(--cta-fg); border-color: var(--cta-bg); }
+    .callout-note {
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .callout-note strong { color: var(--text); }
+    .drawer-foot {
+      padding: 13px 22px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--text-subtle);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 22px 0 34px;
+      color: var(--text-subtle);
+      font-size: 12.5px;
+    }
+    .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .footer-links { display: flex; gap: 16px; }
+    .footer-links a { text-decoration: none; color: var(--text-muted); }
+    .footer-links a:hover { color: var(--text); text-decoration: underline; }
+
+    @media (max-width: 960px) {
+      .spaces-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cards-grid { grid-template-columns: 1fr; }
+      .tier-grid, .tier-grid-2 { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .container { padding: 0 14px; }
+      .topbar-inner { height: auto; padding: 10px 0; flex-wrap: wrap; }
+      .nav-tabs { order: 3; width: 100%; }
+      .spaces-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+      .space-card { padding: 10px 11px; }
+      .space-sub { display: none; }
+      .specs { grid-template-columns: 1fr; }
+      .log-item { grid-template-columns: 1fr; gap: 3px; }
+      .card-verified { margin-left: 0; width: 100%; }
+      .hide-sm { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">{}</span>
+        <span>Free AI Guide</span>
+      </a>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Main sections">
+        <button class="nav-tab" role="tab" id="tab-directory" aria-selected="true" data-panel="panel-directory">Directory</button>
+        <button class="nav-tab" role="tab" id="tab-automation" aria-selected="false" data-panel="panel-automation">Automation Plan</button>
+        <button class="nav-tab" role="tab" id="tab-changelog" aria-selected="false" data-panel="panel-changelog">Changelog</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <a class="btn-ghost" href="https://github.com/vamsi4162/Free-AI-Guide/issues/new" target="_blank" rel="noopener noreferrer">
+          <span>+ <span class="hide-sm">Submit API / Tool</span></span>
+        </a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <svg id="theme-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero + Level 1 Space Switcher -->
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-top">
+        <div class="hero-copy">
+          <h1>Free AI APIs &amp; Terminal Tools</h1>
+          <p>Organized into clear spaces — <strong>API Keys</strong> you call from code and <strong>Terminal &amp; CLI Tools</strong> you install and run directly — each filterable by text, coding, image, audio, Indic languages, embeddings, and video.</p>
+          <div class="meta-strip">
+            <span class="meta-pill">Last verified: <strong id="meta-last-run">Loading…</strong></span>
+            <span class="meta-pill">Daily check: <code>01:30 UTC</code> (7:00 AM IST)</span>
+            <span class="meta-pill" id="meta-openrouter-free" hidden></span>
+            <span class="meta-pill">Official links &amp; install commands only</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Level 1: Primary Access Spaces -->
+      <div class="spaces-grid" id="spaces-grid" role="tablist" aria-label="Browse by access type">
+        <button type="button" class="space-card active" data-space="all" role="tab" aria-selected="true">
+          <div class="space-card-top">
+            <span class="space-title">All Active</span>
+            <span class="space-count" id="cnt-space-all">0</span>
+          </div>
+          <span class="space-sub">Browse API keys &amp; terminal tools together</span>
+        </button>
+        <button type="button" class="space-card" data-space="api" role="tab" aria-selected="false">
+          <div class="space-card-top">
+            <span class="space-title">API Keys</span>
+            <span class="space-count" id="cnt-space-api">0</span>
+          </div>
+          <span class="space-sub">Hosted REST/SDK keys for apps &amp; scripts</span>
+        </button>
+        <button type="button" class="space-card" data-space="terminal" role="tab" aria-selected="false">
+          <div class="space-card-top">
+            <span class="space-title">Terminal &amp; CLI Tools</span>
+            <span class="space-count" id="cnt-space-terminal">0</span>
+          </div>
+          <span class="space-sub">OpenCode, Gemini CLI, Kilo, Aider, Goose &amp; Ollama</span>
+        </button>
+        <button type="button" class="space-card" data-space="retired" role="tab" aria-selected="false">
+          <div class="space-card-top">
+            <span class="space-title">Changed &amp; Retired</span>
+            <span class="space-count" id="cnt-space-retired">0</span>
+          </div>
+          <span class="space-sub">Former free tiers to save you time</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- PANEL 1: Directory -->
+    <section id="panel-directory" class="panel" role="tabpanel" aria-labelledby="tab-directory">
+
+      <!-- Level 2: Dynamic Modality / Capability Tabs -->
+      <div class="modality-section" id="modality-section">
+        <span class="modality-label" id="modality-label">Modality</span>
+        <div class="modality-strip" id="modality-strip" role="tablist" aria-label="Filter by modality or capability"></div>
+      </div>
+
+      <!-- Search + Tag Filters -->
+      <div class="controls">
+        <div class="search-wrap">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="search-input" class="search-input" type="search" placeholder="Search Sarvam, OpenCode, Whisper, Hindi, FLUX..." aria-label="Search APIs and tools" />
+          <button id="search-clear" class="search-clear" type="button" aria-label="Clear search">✕</button>
+        </div>
+
+        <div class="filter-row">
+          <button class="chip-toggle" type="button" data-flag="noCard" aria-pressed="false">No Card</button>
+          <button class="chip-toggle" type="button" data-flag="recurring" aria-pressed="false">Recurring Free</button>
+          <button class="chip-toggle" type="button" data-flag="indic" aria-pressed="false">India / Indic</button>
+          <button class="chip-toggle" type="button" data-flag="openaiCompat" aria-pressed="false">OpenAI-Compat</button>
+          <button class="chip-toggle" type="button" data-flag="noTraining" aria-pressed="false">No Training</button>
+          <button class="chip-toggle" type="button" data-flag="openSource" aria-pressed="false">Open Source</button>
+
+          <select id="sort-select" class="select-sort" aria-label="Sort results">
+            <option value="recommended">Recommended</option>
+            <option value="name">Name (A–Z)</option>
+            <option value="status">Status</option>
+          </select>
+
+          <div class="view-toggle" role="group" aria-label="View mode">
+            <button class="view-btn active" type="button" id="view-cards" title="Cards" aria-pressed="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </button>
+            <button class="view-btn" type="button" id="view-table" title="Table" aria-pressed="false">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="results-meta">
+        <span id="results-count">Showing 0 items</span>
+        <button class="reset-link" id="reset-filters" type="button" hidden>Reset all filters</button>
+      </div>
+
+      <div id="results-root"></div>
+
+      <div id="table-wrap" class="table-wrap" hidden>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Type</th>
+              <th>Modalities / Tags</th>
+              <th>Status</th>
+              <th>Free Limit / Mode</th>
+              <th>Card</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <h3>No matching APIs or terminal tools</h3>
+        <p>Try clearing a tag filter or switching spaces above.</p>
+      </div>
+    </section>
+
+    <!-- PANEL 2: Automation Plan (Checking + Discovery) -->
+    <section id="panel-automation" class="panel" role="tabpanel" aria-labelledby="tab-automation" hidden>
+      <div class="section-card">
+        <h2>Part 1 — Checking If Existing Entries Are Still Free (Daily · 7:00 AM IST)</h2>
+        <p>GitHub Actions runs <code>scripts/verify.py</code> every morning (<code>01:30 UTC</code>) against both <strong>API Keys</strong> and <strong>Terminal &amp; CLI Tools</strong> using 3 safety layers.</p>
+        <div class="tier-grid">
+          <div class="tier-box">
+            <div class="tier-step">TIER 1 · DIRECT PROBES</div>
+            <h3>APIs &amp; Package Registries</h3>
+            <p>Queries OpenRouter's public <code>/api/v1/models</code> for zero-cost <code>:free</code> models, checks npm/GitHub releases for CLI tools (OpenCode, Gemini CLI, Kilo, Aider), and optionally runs tiny secret-backed <code>/models</code> checks.</p>
+          </div>
+          <div class="tier-box">
+            <div class="tier-step">TIER 2 · PRICING DIFFS</div>
+            <h3>Official Docs Watch</h3>
+            <p>Fetches each provider's official pricing, credits, or rate-limit page (like Sarvam's docs or Z.ai pricing), hashes normalized text, and detects silent quota cuts or card-required shifts.</p>
+          </div>
+          <div class="tier-box">
+            <div class="tier-step">TIER 3 · SMART TRIAGE</div>
+            <h3>Optional LLM Diff + Issue</h3>
+            <p>When a page hash changes, an optional free-tier LLM (Gemini Flash / Groq) summarizes whether the <em>free tier</em> changed. Only confirmed shifts trigger a <code>needs-review</code> GitHub Issue — no noisy false flips.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-card">
+        <h2>Part 2 — Discovering &amp; Adding New Free APIs Automatically</h2>
+        <p>Instead of blindly publishing random scraped sites to your live page, use a <strong>2-speed update pipeline</strong>:</p>
+        <div class="tier-grid-2">
+          <div class="tier-box">
+            <div class="tier-step">SAFE AUTO-UPDATE (ZERO CLICK)</div>
+            <h3>Inside Already-Trusted Providers</h3>
+            <ul>
+              <li>New <code>:free</code> model IDs appearing in OpenRouter's live <code>/api/v1/models</code> JSON</li>
+              <li>Latest version numbers &amp; release notes for CLI tools via npm/GitHub Releases API</li>
+              <li>Fresh <code>lastVerified</code> timestamps &amp; uptime streak counters in <code>data/status.json</code></li>
+            </ul>
+          </div>
+          <div class="tier-box">
+            <div class="tier-step">DRAFT PR GATE (30-SECOND REVIEW)</div>
+            <h3>Brand-New APIs &amp; CLI Tools</h3>
+            <ul>
+              <li>Weekly watcher diffs curated GitHub repos (<code>awesome-free-llm-apis</code>, <code>free-ai-apis</code>, <code>awesome-cli-coding-agents</code>)</li>
+              <li>Community submissions via a structured GitHub Issue form</li>
+              <li>Bot opens a <strong>Draft PR / Issue</strong> labeled <code>new-candidate</code> with detected links, modality tags &amp; card policy — merging auto-rebuilds GitHub Pages &amp; updates the Changelog!</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-card">
+        <h2>Unified Entry Schema (<code>data/items.json</code>)</h2>
+        <p>One clean array powers both spaces using <code>"kind": "api" | "terminal"</code> plus rich modality and specialty tags.</p>
+        <pre class="code-box">{
+  "id": "sarvam-ai",
+  "kind": "api",
+  "name": "Sarvam AI",
+  "modalities": ["text", "audio", "indic", "embeddings"],
+  "tags": ["india", "signup-credits", "stt", "tts", "translation"],
+  "status": "credits",
+  "cardRequired": false,
+  "apiKeyUrl": "https://www.sarvam.ai/",
+  "docsUrl": "https://docs.sarvam.ai/api/getting-started/pricing",
+  "checkMethod": "docs-hash",
+  "lastVerified": "2026-12-31"
+}</pre>
+      </div>
+    </section>
+
+    <!-- PANEL 3: Changelog -->
+    <section id="panel-changelog" class="panel" role="tabpanel" aria-labelledby="tab-changelog" hidden>
+      <div class="section-card">
+        <h2>Recent Additions &amp; Tier Changes</h2>
+        <p>Tracks both newly added APIs/CLI tools and free-tier removals or auth changes. Will auto-populate from <code>data/changelog.json</code> once automated.</p>
+        <div id="changelog-list"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Slide-Over Detail Drawer -->
+  <div class="backdrop" id="drawer-backdrop" aria-hidden="true">
+    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div class="drawer-head">
+        <div>
+          <div id="drawer-kind" style="margin-bottom:6px;"></div>
+          <h2 id="drawer-title">Item</h2>
+          <div id="drawer-status"></div>
+        </div>
+        <button class="icon-btn" id="drawer-close" type="button" aria-label="Close drawer">✕</button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="drawer-section">
+          <h3>Official Links</h3>
+          <div class="link-list" id="drawer-links"></div>
+        </div>
+
+        <div class="drawer-section" id="drawer-install-wrap" hidden>
+          <div class="snippet-header">
+            <h3 style="margin:0;">Install Command</h3>
+            <button class="btn-ghost" style="height:26px;font-size:11.5px;padding:0 9px;" type="button" id="copy-install-btn">Copy</button>
+          </div>
+          <pre class="code-box" id="drawer-install"></pre>
+        </div>
+
+        <div class="drawer-section">
+          <h3 id="drawer-steps-heading">How to Get Started Free</h3>
+          <ol class="steps-list" id="drawer-steps"></ol>
+        </div>
+
+        <div class="drawer-section">
+          <h3>Important Limits &amp; Notes</h3>
+          <div class="callout-note" id="drawer-gotcha"></div>
+        </div>
+
+        <div class="drawer-section">
+          <div class="snippet-header">
+            <h3 id="drawer-code-heading" style="margin:0;">Starter Snippet</h3>
+            <div style="display:flex;align-items:center;gap:6px;">
+              <div class="lang-tabs" id="lang-tabs" role="tablist">
+                <button class="lang-tab active" type="button" data-lang="primary">cURL</button>
+                <button class="lang-tab" type="button" data-lang="secondary">Python</button>
+              </div>
+              <button class="btn-ghost" style="height:26px;font-size:11.5px;padding:0 9px;" type="button" id="copy-code-btn">Copy</button>
+            </div>
+          </div>
+          <pre class="code-box" id="drawer-code"></pre>
+        </div>
+      </div>
+
+      <div class="drawer-foot">
+        <span id="drawer-verify-meta">Last verified: —</span>
+        <a href="https://github.com/vamsi4162/Free-AI-Guide/issues/new" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:none;font-weight:500;">Report change ↗</a>
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>Free AI Guide — Official provider links &amp; install commands only. Always double-check current limits in each console.</div>
+      <div class="footer-links">
+        <a href="https://github.com/vamsi4162/Free-AI-Guide" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        <a href="https://github.com/vamsi4162/Free-AI-Guide/issues/new" target="_blank" rel="noopener noreferrer">Submit API / Tool</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const API_MODALITIES = [
+      { id: 'all', label: 'All' },
+      { id: 'text', label: 'Text & LLM' },
+      { id: 'coding', label: 'Coding' },
+      { id: 'image', label: 'Image' },
+      { id: 'audio', label: 'Audio (STT / TTS)' },
+      { id: 'indic', label: 'Indic & Translation' },
+      { id: 'embeddings', label: 'Embeddings & RAG' },
+      { id: 'video', label: 'Video / Multimodal' }
+    ];
+
+    const CLI_MODALITIES = [
+      { id: 'all', label: 'All' },
+      { id: 'coding-agent', label: 'Coding Agent' },
+      { id: 'builtin-free', label: 'Built-in Free Tier' },
+      { id: 'byok', label: 'BYOK (Free Keys)' },
+      { id: 'local', label: 'Local / Offline' },
+      { id: 'text', label: 'Text & Chat' },
+      { id: 'audio', label: 'Voice / Audio' },
+      { id: 'multimodal', label: 'Vision / Multimodal' }
+    ];
+
+    const ALL_MODALITIES = [
+      { id: 'all', label: 'All' },
+      { id: 'text', label: 'Text & LLM' },
+      { id: 'coding', label: 'Coding' },
+      { id: 'image', label: 'Image' },
+      { id: 'audio', label: 'Audio (STT / TTS)' },
+      { id: 'indic', label: 'Indic & Translation' },
+      { id: 'embeddings', label: 'Embeddings & RAG' },
+      { id: 'video', label: 'Video / Multimodal' },
+      { id: 'local', label: 'Local / Offline' }
+    ];
+
+    const MOD_LABELS = Object.fromEntries(
+      [...API_MODALITIES, ...CLI_MODALITIES, ...ALL_MODALITIES].map(m => [m.id, m.label])
+    );
+
+    const STATUS_META = {
+      verified: { label: 'Verified Free', cls: 'status-verified', rank: 1 },
+      local: { label: 'Local Unlimited', cls: 'status-local', rank: 1 },
+      credits: { label: 'Credits / Trial', cls: 'status-credits', rank: 2 },
+      nokey: { label: 'Key / Classic', cls: 'status-nokey', rank: 3 },
+      off: { label: 'Changed / Retired', cls: 'status-off', rank: 4 }
+    };
+
+    /* Loaded dynamically from data/*.json (updated daily by GitHub Actions) */
+    let ITEMS = [];
+    let CHANGELOG = [];
+    let STATUS_DATA = null;
+
+    /* ============================================================
+       STATE & RENDERING
+       ============================================================ */
+    const state = {
+      space: 'all',
+      modality: 'all',
+      search: '',
+      flags: { noCard: false, recurring: false, indic: false, openaiCompat: false, noTraining: false, openSource: false },
+      sort: 'recommended',
+      view: 'cards',
+      activeId: null,
+      codeLang: 'primary'
+    };
+
+    const $ = id => document.getElementById(id);
+    const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+
+    function updateSpaceCounts() {
+      $('cnt-space-all').textContent = ITEMS.filter(x => x.status !== 'off').length;
+      $('cnt-space-api').textContent = ITEMS.filter(x => x.kind === 'api' && x.status !== 'off').length;
+      $('cnt-space-terminal').textContent = ITEMS.filter(x => x.kind === 'terminal' && x.status !== 'off').length;
+      $('cnt-space-retired').textContent = ITEMS.filter(x => x.status === 'off').length;
+    }
+
+    function getCurrentModalityList() {
+      if (state.space === 'api') return API_MODALITIES;
+      if (state.space === 'terminal') return CLI_MODALITIES;
+      return ALL_MODALITIES;
+    }
+
+    function matchesModality(item, mod) {
+      if (mod === 'all') return true;
+      if (mod === 'coding') return item.modalities.includes('coding') || item.modalities.includes('coding-agent');
+      if (mod === 'video') return item.modalities.includes('video') || item.modalities.includes('multimodal');
+      return item.modalities.includes(mod);
+    }
+
+    function renderModalityBar() {
+      const section = $('modality-section');
+      if (state.space === 'retired') {
+        section.hidden = true;
+        return;
+      }
+      section.hidden = false;
+      $('modality-label').textContent = state.space === 'terminal' ? 'Capability' : 'Modality';
+
+      const baseItems = ITEMS.filter(x => {
+        if (x.status === 'off') return false;
+        if (state.space === 'api') return x.kind === 'api';
+        if (state.space === 'terminal') return x.kind === 'terminal';
+        return true;
+      });
+
+      const list = getCurrentModalityList();
+      if (!list.some(m => m.id === state.modality)) state.modality = 'all';
+
+      $('modality-strip').innerHTML = list.map(m => {
+        const count = baseItems.filter(x => matchesModality(x, m.id)).length;
+        if (m.id !== 'all' && count === 0) return '';
+        const active = state.modality === m.id;
+        return `<button type="button" class="mod-btn ${active ? 'active' : ''}" data-mod="${m.id}" role="tab" aria-selected="${active}">
+          <span>${esc(m.label)}</span><span class="mod-cnt">${count}</span>
+        </button>`;
+      }).join('');
+
+      $('modality-strip').querySelectorAll('.mod-btn').forEach(btn => {
+        btn.onclick = () => { state.modality = btn.dataset.mod; renderModalityBar(); renderResults(); };
+      });
+    }
+
+    function getFiltered() {
+      const q = state.search.trim().toLowerCase();
+      let list = ITEMS.filter(x => {
+        if (state.space === 'retired') {
+          if (x.status !== 'off') return false;
+        } else {
+          if (x.status === 'off' && !q) return false;
+          if (state.space === 'api' && x.kind !== 'api') return false;
+          if (state.space === 'terminal' && x.kind !== 'terminal') return false;
+          if (!matchesModality(x, state.modality)) return false;
+        }
+        for (const [k, v] of Object.entries(state.flags)) {
+          if (v && !x.flags[k]) return false;
+        }
+        if (q) {
+          const hay = [
+            x.name, x.desc, x.quota || '', x.freeMode || '', x.installCmd || '',
+            x.trainingPolicy || '', ...x.modalities, ...(x.badges || []), ...x.models
+          ].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (state.sort === 'name') list = [...list].sort((a, b) => a.name.localeCompare(b.name));
+      else if (state.sort === 'status') list = [...list].sort((a, b) => STATUS_META[a.status].rank - STATUS_META[b.status].rank);
+      return list;
+    }
+
+    function statusPill(status) {
+      const m = STATUS_META[status] || STATUS_META.verified;
+      return `<span class="status-pill ${m.cls}"><span class="status-dot"></span>${esc(m.label)}</span>`;
+    }
+
+    function renderCardHtml(x) {
+      const kindLabel = x.kind === 'terminal' ? 'Terminal CLI' : 'API Key';
+      const badges = (x.badges || []).slice(0, 2).map(b => `<span class="special-badge">${esc(b)}</span>`).join('');
+      const modTags = x.modalities.slice(0, 4).map(m => `<span class="mod-tag">${esc(MOD_LABELS[m] || m)}</span>`).join('');
+      const models = x.models.slice(0, 3).map(m => `<span class="model-chip">${esc(m)}</span>`).join('');
+
+      const middleBlock = x.kind === 'terminal' && x.installCmd
+        ? `<div class="install-bar"><code>${esc(x.installCmd)}</code><button class="mini-copy" type="button" data-copy-cmd="${esc(x.installCmd)}">Copy</button></div>`
+        : '';
+
+      const specs = x.kind === 'terminal'
+        ? `<div class="specs">
+            <div><div class="spec-label">Free Mode</div><div class="spec-val">${escapeText(x.freeMode)}</div></div>
+            <div><div class="spec-label">Auth Needed</div><div class="spec-val">${escapeText(x.authNeed)}</div></div>
+            <div><div class="spec-label">Runs On</div><div class="spec-val">${escapeText(x.surface)}</div></div>
+            <div><div class="spec-label">License</div><div class="spec-val">${escapeText(x.license)}</div></div>
+          </div>`
+        : `<div class="specs">
+            <div><div class="spec-label">Free Limit / Credits</div><div class="spec-val">${escapeText(x.quota)}</div></div>
+            <div><div class="spec-label">Credit Card</div><div class="spec-val">${x.flags.noCard ? 'Not required' : 'Required'}</div></div>
+            <div><div class="spec-label">Compatibility</div><div class="spec-val">${x.flags.openaiCompat ? 'OpenAI-compatible' : 'Native REST / SDK'}</div></div>
+            <div><div class="spec-label">Data Policy</div><div class="spec-val">${escapeText(x.trainingPolicy)}</div></div>
+          </div>`;
+
+      const primaryBtn = x.kind === 'terminal'
+        ? `<button class="btn-primary" type="button" data-open="${esc(x.id)}">Setup &amp; Free Limits</button>`
+        : `<a class="btn-primary" href="${esc(x.primaryUrl)}" target="_blank" rel="noopener noreferrer">${x.status === 'off' ? 'Check Status ↗' : 'Get Free API Key ↗'}</a>`;
+
+      const secondaryBtn = x.kind === 'terminal'
+        ? `<a class="btn-secondary" href="${esc(x.primaryUrl)}" target="_blank" rel="noopener noreferrer">Official Site ↗</a>`
+        : `<button class="btn-secondary" type="button" data-open="${esc(x.id)}">Guide &amp; Code</button>`;
+
+      return `<article class="card ${x.status === 'off' ? 'is-off' : ''}">
+        <div class="card-badges-top">
+          <div class="kind-row"><span class="kind-badge">${kindLabel}</span>${x.latestVersion ? `<span class="kind-badge">v${esc(x.latestVersion.replace(/^v/, ""))}</span>` : ""}${badges}</div>
+          ${statusPill(x.status)}
+        </div>
+        <div>
+          <h3 class="card-title">${esc(x.name)}</h3>
+        </div>
+        <p class="card-desc">${esc(x.desc)}</p>
+        <div class="tag-line">${modTags}</div>
+        ${middleBlock}
+        ${specs}
+        <div class="models-line">${models}</div>
+        <div class="card-foot">
+          ${primaryBtn}
+          ${secondaryBtn}
+          <a class="btn-secondary" href="${esc(x.docsUrl)}" target="_blank" rel="noopener noreferrer">Docs ↗</a>
+          <span class="card-verified">Checked ${esc(x.lastVerified)}</span>
+        </div>
+      </article>`;
+    }
+
+    const escapeText = s => esc(s || '—');
+
+    function renderResults() {
+      const list = getFiltered();
+      const anyFlag = Object.values(state.flags).some(Boolean);
+      const filtered = state.modality !== 'all' || state.search || anyFlag;
+      $('reset-filters').hidden = !filtered;
+      $('results-count').textContent = `Showing ${list.length} ${list.length === 1 ? 'entry' : 'entries'}`;
+
+      const root = $('results-root');
+      const tableWrap = $('table-wrap');
+      const empty = $('empty-state');
+
+      if (list.length === 0) {
+        root.hidden = true;
+        tableWrap.hidden = true;
+        empty.hidden = false;
+        return;
+      }
+      empty.hidden = true;
+
+      if (state.view === 'cards') {
+        root.hidden = false;
+        tableWrap.hidden = true;
+
+        if (state.space === 'all') {
+          const apis = list.filter(x => x.kind === 'api' && x.status !== 'off');
+          const clis = list.filter(x => x.kind === 'terminal' && x.status !== 'off');
+          const offs = list.filter(x => x.status === 'off');
+          let html = '';
+          if (apis.length) {
+            html += `<div class="group-heading"><h2>API Keys (Hosted REST / SDK)</h2><span>${apis.length} shown</span></div>`;
+            html += `<div class="cards-grid">${apis.map(renderCardHtml).join('')}</div>`;
+          }
+          if (clis.length) {
+            html += `<div class="group-heading"><h2>Terminal &amp; CLI Tools</h2><span>${clis.length} shown</span></div>`;
+            html += `<div class="cards-grid">${clis.map(renderCardHtml).join('')}</div>`;
+          }
+          if (offs.length) {
+            html += `<div class="group-heading"><h2>Changed &amp; Retired Matches</h2><span>${offs.length} shown</span></div>`;
+            html += `<div class="cards-grid">${offs.map(renderCardHtml).join('')}</div>`;
+          }
+          root.innerHTML = html;
+        } else {
+          root.innerHTML = `<div class="cards-grid">${list.map(renderCardHtml).join('')}</div>`;
+        }
+
+        root.querySelectorAll('[data-open]').forEach(btn => btn.onclick = () => openDrawer(btn.dataset.open));
+        root.querySelectorAll('[data-copy-cmd]').forEach(btn => {
+          btn.onclick = async () => {
+            try { await navigator.clipboard.writeText(btn.dataset.copyCmd); btn.textContent = 'Copied!'; }
+            catch { btn.textContent = 'Select'; }
+            setTimeout(() => btn.textContent = 'Copy', 1400);
+          };
+        });
+      } else {
+        root.hidden = true;
+        tableWrap.hidden = false;
+        $('table-body').innerHTML = list.map(x => `<tr>
+          <td><strong>${esc(x.name)}</strong></td>
+          <td><span class="kind-badge">${x.kind === 'terminal' ? 'Terminal CLI' : 'API Key'}</span></td>
+          <td>${esc(x.modalities.slice(0, 3).map(m => MOD_LABELS[m] || m).join(', '))}</td>
+          <td>${statusPill(x.status)}</td>
+          <td style="max-width:220px;">${escapeText(x.kind === 'terminal' ? x.freeMode : x.quota)}</td>
+          <td>${x.flags.noCard ? 'No' : 'Yes'}</td>
+          <td style="white-space:nowrap;">
+            <a class="btn-primary" style="height:28px;font-size:11.5px;padding:0 10px;" href="${esc(x.primaryUrl)}" target="_blank" rel="noopener noreferrer">${x.kind === 'terminal' ? 'Site ↗' : 'Get Key ↗'}</a>
+            <button class="btn-secondary" style="height:28px;font-size:11.5px;padding:0 9px;" type="button" data-open="${esc(x.id)}">Guide</button>
+          </td>
+        </tr>`).join('');
+        $('table-body').querySelectorAll('[data-open]').forEach(btn => btn.onclick = () => openDrawer(btn.dataset.open));
+      }
+    }
+
+    function openDrawer(id) {
+      const x = ITEMS.find(i => i.id === id);
+      if (!x) return;
+      state.activeId = id;
+      state.codeLang = 'primary';
+
+      $('drawer-kind').innerHTML = `<span class="kind-badge">${x.kind === 'terminal' ? 'Terminal & CLI Tool' : 'API Key Provider'}</span>`;
+      $('drawer-title').textContent = x.name;
+      $('drawer-status').innerHTML = statusPill(x.status);
+
+      const links = [
+        `<a class="btn-primary" href="${esc(x.primaryUrl)}" target="_blank" rel="noopener noreferrer">${x.kind === 'terminal' ? 'Open Official Site ↗' : 'Open API Key Console ↗'}</a>`,
+        `<a class="btn-secondary" href="${esc(x.docsUrl)}" target="_blank" rel="noopener noreferrer">Official Docs ↗</a>`
+      ];
+      if (x.extraUrl) links.push(`<a class="btn-secondary" href="${esc(x.extraUrl)}" target="_blank" rel="noopener noreferrer">${esc(x.extraLabel || 'More')} ↗</a>`);
+      $('drawer-links').innerHTML = links.join('');
+
+      const installWrap = $('drawer-install-wrap');
+      if (x.kind === 'terminal' && x.installCmd) {
+        installWrap.hidden = false;
+        $('drawer-install').textContent = x.installCmd;
+      } else {
+        installWrap.hidden = true;
+      }
+
+      $('drawer-steps-heading').textContent = x.kind === 'terminal' ? 'How to Set Up & Use Free' : 'How to Get Your Free API Key';
+      $('drawer-steps').innerHTML = x.steps.map(s => `<li>${s}</li>`).join('');
+      $('drawer-gotcha').innerHTML = `<strong>Important:</strong> ${esc(x.gotcha)}`;
+      $('drawer-code-heading').textContent = x.kind === 'terminal' ? 'Quick Commands' : 'Starter Snippet';
+
+      const tabs = $('lang-tabs').querySelectorAll('.lang-tab');
+      tabs[0].textContent = x.primaryLabel || 'cURL';
+      tabs[1].textContent = x.secondaryLabel || 'Python';
+      syncDrawerCode();
+
+      $('drawer-verify-meta').textContent = `Method: ${x.checkMethod} · Checked ${x.lastVerified}`;
+      $('drawer-backdrop').classList.add('open');
+      $('drawer-backdrop').setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      $('drawer-close').focus();
+    }
+
+    function closeDrawer() {
+      $('drawer-backdrop').classList.remove('open');
+      $('drawer-backdrop').setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    function syncDrawerCode() {
+      const x = ITEMS.find(i => i.id === state.activeId);
+      if (!x) return;
+      $('drawer-code').textContent = state.codeLang === 'primary' ? x.primaryCode : x.secondaryCode;
+      $('lang-tabs').querySelectorAll('.lang-tab').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === state.codeLang);
+      });
+    }
+
+    function renderChangelog() {
+      $('changelog-list').innerHTML = CHANGELOG.map(c => `
+        <div class="log-item">
+          <div class="log-date">${esc(c.date)}</div>
+          <div class="log-body"><h3>${esc(c.title)}</h3><p>${esc(c.detail)}</p></div>
+        </div>
+      `).join('');
+    }
+
+    /* Wire events */
+    document.querySelectorAll('.nav-tab').forEach(tab => {
+      tab.onclick = () => {
+        document.querySelectorAll('.nav-tab').forEach(t => t.setAttribute('aria-selected', String(t === tab)));
+        document.querySelectorAll('.panel').forEach(p => p.hidden = p.id !== tab.dataset.panel);
+      };
+    });
+
+    document.querySelectorAll('.space-card').forEach(card => {
+      card.onclick = () => {
+        state.space = card.dataset.space;
+        state.modality = 'all';
+        document.querySelectorAll('.space-card').forEach(c => {
+          const active = c === card;
+          c.classList.toggle('active', active);
+          c.setAttribute('aria-selected', String(active));
+        });
+        // Switch back to Directory if user clicked a Space card from another tab
+        document.querySelectorAll('.nav-tab').forEach(t => t.setAttribute('aria-selected', String(t.id === 'tab-directory')));
+        document.querySelectorAll('.panel').forEach(p => p.hidden = p.id !== 'panel-directory');
+        renderModalityBar();
+        renderResults();
+      };
+    });
+
+    const searchInput = $('search-input');
+    const searchClear = $('search-clear');
+    searchInput.addEventListener('input', () => {
+      state.search = searchInput.value;
+      searchClear.classList.toggle('visible', Boolean(state.search));
+      renderResults();
+    });
+    searchClear.onclick = () => {
+      searchInput.value = '';
+      state.search = '';
+      searchClear.classList.remove('visible');
+      renderResults();
+      searchInput.focus();
+    };
+
+    document.querySelectorAll('.chip-toggle').forEach(btn => {
+      btn.onclick = () => {
+        const flag = btn.dataset.flag;
+        state.flags[flag] = !state.flags[flag];
+        btn.setAttribute('aria-pressed', String(state.flags[flag]));
+        renderResults();
+      };
+    });
+
+    $('sort-select').onchange = e => { state.sort = e.target.value; renderResults(); };
+    $('view-cards').onclick = () => {
+      state.view = 'cards';
+      $('view-cards').classList.add('active'); $('view-table').classList.remove('active');
+      $('view-cards').setAttribute('aria-pressed', 'true'); $('view-table').setAttribute('aria-pressed', 'false');
+      renderResults();
+    };
+    $('view-table').onclick = () => {
+      state.view = 'table';
+      $('view-table').classList.add('active'); $('view-cards').classList.remove('active');
+      $('view-table').setAttribute('aria-pressed', 'true'); $('view-cards').setAttribute('aria-pressed', 'false');
+      renderResults();
+    };
+    $('reset-filters').onclick = () => {
+      state.modality = 'all'; state.search = '';
+      Object.keys(state.flags).forEach(k => state.flags[k] = false);
+      searchInput.value = ''; searchClear.classList.remove('visible');
+      document.querySelectorAll('.chip-toggle').forEach(b => b.setAttribute('aria-pressed', 'false'));
+      renderModalityBar(); renderResults();
+    };
+
+    $('drawer-close').onclick = closeDrawer;
+    $('drawer-backdrop').onclick = e => { if (e.target.id === 'drawer-backdrop') closeDrawer(); };
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
+    $('lang-tabs').querySelectorAll('.lang-tab').forEach(btn => {
+      btn.onclick = () => { state.codeLang = btn.dataset.lang; syncDrawerCode(); };
+    });
+    $('copy-code-btn').onclick = async () => {
+      try { await navigator.clipboard.writeText($('drawer-code').textContent); $('copy-code-btn').textContent = 'Copied!'; }
+      catch { $('copy-code-btn').textContent = 'Select'; }
+      setTimeout(() => $('copy-code-btn').textContent = 'Copy', 1400);
+    };
+    $('copy-install-btn').onclick = async () => {
+      try { await navigator.clipboard.writeText($('drawer-install').textContent); $('copy-install-btn').textContent = 'Copied!'; }
+      catch { $('copy-install-btn').textContent = 'Select'; }
+      setTimeout(() => $('copy-install-btn').textContent = 'Copy', 1400);
+    };
+
+    /* Theme toggle */
+    const html = document.documentElement;
+    const saved = localStorage.getItem('free-ai-guide-theme');
+    if (saved === 'dark' || saved === 'light') html.setAttribute('data-theme', saved);
+    else if (window.matchMedia('(prefers-color-scheme: dark)').matches) html.setAttribute('data-theme', 'dark');
+    function syncThemeIcon() {
+      const dark = html.getAttribute('data-theme') === 'dark';
+      $('theme-icon').innerHTML = dark
+        ? '<circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>'
+        : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+    }
+    syncThemeIcon();
+    $('theme-toggle').onclick = () => {
+      const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('free-ai-guide-theme', next);
+      syncThemeIcon();
+    };
+
+    async function boot() {
+      try {
+        const [itemsRes, logRes, statusRes] = await Promise.all([
+          fetch('./data/items.json', { cache: 'no-store' }),
+          fetch('./data/changelog.json', { cache: 'no-store' }),
+          fetch('./data/status.json', { cache: 'no-store' }).catch(() => null)
+        ]);
+        if (!itemsRes.ok || !logRes.ok) throw new Error('Failed to load directory data');
+        ITEMS = await itemsRes.json();
+        CHANGELOG = await logRes.json();
+        if (statusRes && statusRes.ok) {
+          STATUS_DATA = await statusRes.json();
+          if (STATUS_DATA.lastRunIst) {
+            $('meta-last-run').textContent = STATUS_DATA.lastRunIst;
+          }
+          if (typeof STATUS_DATA.openrouterFreeCount === 'number') {
+            const orPill = $('meta-openrouter-free');
+            orPill.textContent = `OpenRouter :free live: ${STATUS_DATA.openrouterFreeCount} models`;
+            orPill.hidden = false;
+          }
+        } else {
+          $('meta-last-run').textContent = 'Unavailable';
+        }
+        updateSpaceCounts();
+        renderModalityBar();
+        renderResults();
+        renderChangelog();
+      } catch (err) {
+        $('meta-last-run').textContent = 'Offline / file://';
+        $('results-count').textContent = 'Unable to load data/*.json';
+        $('results-root').innerHTML = `<div class="empty-state">
+          <h3>Could not load directory JSON files</h3>
+          <p>When opening locally, serve this folder over HTTP (for example <code>python3 -m http.server</code>) or visit the live GitHub Pages site.</p>
+        </div>`;
+      }
+    }
+
+    boot();
+  </script>
+</body>
+</html>

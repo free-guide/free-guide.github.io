@@ -1,0 +1,51 @@
+name: Weekly New API Discovery
+
+on:
+  schedule:
+    # Mondays 02:00 UTC == 07:30 AM IST
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scan curated lists for new free AI APIs & CLI tools
+        run: python3 scripts/discover.py --report discover-report.md
+
+      - name: Save candidates snapshot
+        run: |
+          git config user.name "free-ai-guide-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/candidates.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(discover): update weekly candidates $(date -u +'%Y-%m-%d')"
+            git push
+          fi
+
+      - name: Open candidate review issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          COUNT=$(python3 -c 'import json; print(json.load(open("data/candidates.json")).get("count", 0))')
+          if [ "$COUNT" -gt 0 ]; then
+            gh label create "new-candidate" --color "0f766e" --description "Potential new free AI API or CLI tool" --force || true
+            gh issue create \
+              --title "Weekly candidate scan: $COUNT new domains ($(date -u +'%Y-%m-%d'))" \
+              --label "new-candidate" \
+              --body-file discover-report.md
+          else
+            echo "No new candidates found."
+          fi

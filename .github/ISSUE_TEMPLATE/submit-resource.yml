@@ -1,0 +1,59 @@
+name: Submit a Free AI API or CLI Tool
+description: Suggest a free-tier AI API provider or terminal tool for Free AI Guide.
+title: "[Add] "
+labels: ["new-candidate"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Resource Type
+      options:
+        - API Key (Hosted REST / SDK)
+        - Terminal & CLI Tool
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Provider / Tool Name
+      placeholder: e.g., Sarvam AI, OpenCode CLI
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official Signup / API Key / Install URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Official Pricing / Free Limits Docs URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: modalities
+    attributes:
+      label: Modalities / Capabilities
+      placeholder: Text, Coding, Image, Audio (STT/TTS), Indic, Embeddings, Video, Local
+    validations:
+      required: true
+  - type: dropdown
+    id: card
+    attributes:
+      label: Credit Card Required?
+      options:
+        - "No"
+        - "Yes"
+        - "Not sure"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Free Tier Limits & Catch
+      placeholder: Mention RPM/RPD, recurring vs one-time credits, training policy, or install command.
+    validations:
+      required: true

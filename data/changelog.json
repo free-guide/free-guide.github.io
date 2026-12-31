@@ -1,0 +1,17 @@
+[
+  {
+    "date": "2026-12-31",
+    "title": "v2 Layout: Separated API Keys & Terminal CLI Tools",
+    "detail": "Split the directory into API Keys, Terminal & CLI Tools, and Changed & Retired with modality sub-filters and rich tags (India / Indic, Open Source, BYOK, Local, No Card)."
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Added Sarvam AI, Z.ai (GLM Flash), OpenCode, Gemini CLI, Kilo CLI, Aider, Goose & Ollama",
+    "detail": "Sarvam AI adds ₹100 free signup credits across 22 Indian languages (STT/TTS/Translate/LLM). Added copyable install commands for all free terminal agents and noted Gemini CLI's June 2026 API-key requirement."
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Flagged Retired / Changed Tiers",
+    "detail": "Tracked Mistral (free API removed), Hugging Face (monthly free credits removed), Cerebras (card required), and Qwen Code free OAuth tier (ended April 15, 2026)."
+  }
+]
