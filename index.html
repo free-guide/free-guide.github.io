@@ -514,6 +514,8 @@
       display: flex;
       flex-direction: column;
       gap: 12px;
+      min-width: 0;
+      max-width: 100%;
       box-shadow: var(--shadow-sm);
       transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
@@ -591,15 +593,22 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
+      min-width: 0;
+      max-width: 100%;
       padding: 8px 10px 8px 12px;
       border-radius: var(--radius-sm);
       background: var(--code-bg);
       color: var(--code-fg);
       font-family: var(--font-mono);
       font-size: 12px;
-      overflow-x: auto;
     }
-    .install-bar code { white-space: nowrap; }
+    .install-bar code {
+      white-space: nowrap;
+      overflow-x: auto;
+      min-width: 0;
+      flex: 1 1 auto;
+      scrollbar-width: thin;
+    }
     .mini-copy {
       flex-shrink: 0;
       border: 1px solid rgba(255, 255, 255, 0.2);
@@ -850,18 +859,18 @@
 
     @media (max-width: 960px) {
       .spaces-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .cards-grid { grid-template-columns: 1fr; }
-      .tier-grid, .tier-grid-2 { grid-template-columns: 1fr; }
+      .cards-grid { grid-template-columns: minmax(0, 1fr); }
+      .tier-grid, .tier-grid-2 { grid-template-columns: minmax(0, 1fr); }
     }
     @media (max-width: 640px) {
       .container { padding: 0 14px; }
-      .topbar-inner { height: auto; padding: 10px 0; flex-wrap: wrap; }
+      .topbar-inner { height: auto; padding: 10px 14px; flex-wrap: wrap; }
       .nav-tabs { order: 3; width: 100%; }
-      .spaces-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+      .spaces-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
       .space-card { padding: 10px 11px; }
       .space-sub { display: none; }
-      .specs { grid-template-columns: 1fr; }
-      .log-item { grid-template-columns: 1fr; gap: 3px; }
+      .specs { grid-template-columns: minmax(0, 1fr); }
+      .log-item { grid-template-columns: minmax(0, 1fr); gap: 3px; }
       .card-verified { margin-left: 0; width: 100%; }
       .hide-sm { display: none; }
     }
