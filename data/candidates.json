@@ -1,54 +1,12 @@
 {
-  "lastScanned": "2026-12-31T18:52:01Z",
-  "count": 40,
+  "lastScanned": "2026-12-31T19:16:29Z",
+  "count": 39,
   "candidates": [
-    {
-      "name": "alook.ai",
-      "url": "https://alook.ai",
-      "domain": "alook.ai",
-      "source": "awesome-cli-coding-agents"
-    },
-    {
-      "name": "Vosk",
-      "url": "https://alphacephei.com/vosk/",
-      "domain": "alphacephei.com",
-      "source": "free-ai-apis"
-    },
     {
       "name": "Amazon Polly",
       "url": "https://aws.amazon.com/polly/",
       "domain": "amazon.com",
       "source": "free-ai-apis"
-    },
-    {
-      "name": "browsercode.io",
-      "url": "https://browsercode.io",
-      "domain": "browsercode.io",
-      "source": "awesome-cli-coding-agents"
-    },
-    {
-      "name": "Buzzpot",
-      "url": "https://buzzpot.app",
-      "domain": "buzzpot.app",
-      "source": "awesome-cli-coding-agents"
-    },
-    {
-      "name": "Bwee",
-      "url": "https://bwee.app",
-      "domain": "bwee.app",
-      "source": "awesome-cli-coding-agents"
-    },
-    {
-      "name": "CodeAgentSwarm",
-      "url": "https://www.codeagentswarm.com",
-      "domain": "codeagentswarm.com",
-      "source": "awesome-cli-coding-agents"
-    },
-    {
-      "name": "Cursor CLI",
-      "url": "https://cursor.com/cli",
-      "domain": "cursor.com",
-      "source": "awesome-cli-coding-agents"
     },
     {
       "name": "DeepInfra",
@@ -63,22 +21,10 @@
       "source": "free-ai-apis"
     },
     {
-      "name": "defract",
-      "url": "https://defract.dev",
-      "domain": "defract.dev",
-      "source": "awesome-cli-coding-agents"
-    },
-    {
       "name": "backup models",
       "url": "https://derouter.app/docs#backup",
       "domain": "derouter.app",
       "source": "awesome-free-llm-apis"
-    },
-    {
-      "name": "Devin",
-      "url": "https://devin.ai",
-      "domain": "devin.ai",
-      "source": "awesome-cli-coding-agents"
     },
     {
       "name": "Diffbot",
@@ -87,33 +33,9 @@
       "source": "free-ai-apis"
     },
     {
-      "name": "Even",
-      "url": "https://even.dev",
-      "domain": "even.dev",
-      "source": "awesome-cli-coding-agents"
-    },
-    {
       "name": "Fireworks AI",
       "url": "https://fireworks.ai",
       "domain": "fireworks.ai",
-      "source": "free-ai-apis"
-    },
-    {
-      "name": "VibeFuse",
-      "url": "https://fuseintelligence.org/products/vibefuse",
-      "domain": "fuseintelligence.org",
-      "source": "awesome-cli-coding-agents"
-    },
-    {
-      "name": "TermLink",
-      "url": "https://www.getterm.link",
-      "domain": "getterm.link",
-      "source": "awesome-cli-coding-agents"
-    },
-    {
-      "name": "SpeechBrain",
-      "url": "https://speechbrain.github.io",
-      "domain": "github.io",
       "source": "free-ai-apis"
     },
     {
@@ -121,12 +43,6 @@
       "url": "https://gonkabroker.com/free-llm-api/",
       "domain": "gonkabroker.com",
       "source": "awesome-free-llm-apis"
-    },
-    {
-      "name": "harnsy",
-      "url": "https://harnsy.dev",
-      "domain": "harnsy.dev",
-      "source": "awesome-cli-coding-agents"
     },
     {
       "name": "documentation",
@@ -139,12 +55,6 @@
       "url": "https://inpherio.co.uk/models/gemma4:e4b",
       "domain": "inpherio.co.uk",
       "source": "awesome-free-llm-apis"
-    },
-    {
-      "name": "Junie CLI",
-      "url": "https://junie.jetbrains.com",
-      "domain": "jetbrains.com",
-      "source": "awesome-cli-coding-agents"
     },
     {
       "name": "Kado",
@@ -213,24 +123,6 @@
       "source": "awesome-free-llm-apis"
     },
     {
-      "name": "mercury-cli.ai",
-      "url": "https://mercury-cli.ai",
-      "domain": "mercury-cli.ai",
-      "source": "awesome-cli-coding-agents"
-    },
-    {
-      "name": "Muse Code",
-      "url": "https://dev.meta.ai/docs/muse-code",
-      "domain": "meta.ai",
-      "source": "awesome-cli-coding-agents"
-    },
-    {
-      "name": "minicode.fun",
-      "url": "https://minicode.fun",
-      "domain": "minicode.fun",
-      "source": "awesome-cli-coding-agents"
-    },
-    {
       "name": "Modal",
       "url": "https://modal.com",
       "domain": "modal.com",
@@ -241,6 +133,108 @@
       "url": "https://modelscope.cn/docs/model-service/API-Inference/limits",
       "domain": "modelscope.cn",
       "source": "awesome-free-llm-apis"
+    },
+    {
+      "name": "Nomic",
+      "url": "https://nomic.ai",
+      "domain": "nomic.ai",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Novita AI",
+      "url": "https://novita.ai",
+      "domain": "novita.ai",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Puter",
+      "url": "https://puter.com",
+      "domain": "puter.com",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Replicate",
+      "url": "https://replicate.com",
+      "domain": "replicate.com",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Roboflow",
+      "url": "https://roboflow.com",
+      "domain": "roboflow.com",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "free inference page",
+      "url": "https://www.runcrate.ai/inference/free",
+      "domain": "runcrate.ai",
+      "source": "awesome-free-llm-apis"
+    },
+    {
+      "name": "SerpApi",
+      "url": "https://serpapi.com",
+      "domain": "serpapi.com",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Sightengine",
+      "url": "https://sightengine.com",
+      "domain": "sightengine.com",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "release notes",
+      "url": "https://api-docs.siliconflow.cn/docs/release-notes/overview",
+      "domain": "siliconflow.cn",
+      "source": "awesome-free-llm-apis"
+    },
+    {
+      "name": "![skills.sh",
+      "url": "https://skills.sh/b/mnfst/awesome-free-llm-apis",
+      "domain": "skills.sh",
+      "source": "awesome-free-llm-apis"
+    },
+    {
+      "name": "Suno",
+      "url": "https://suno.com",
+      "domain": "suno.com",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Supabase",
+      "url": "https://supabase.com",
+      "domain": "supabase.com",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Udio",
+      "url": "https://udio.com",
+      "domain": "udio.com",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Unstructured",
+      "url": "https://unstructured.io",
+      "domain": "unstructured.io",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Upstash Vector",
+      "url": "https://upstash.com/vector",
+      "domain": "upstash.com",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "free LLM API page",
+      "url": "https://vaaya.ai/free-llm-api",
+      "domain": "vaaya.ai",
+      "source": "awesome-free-llm-apis"
+    },
+    {
+      "name": "Weaviate Cloud",
+      "url": "https://weaviate.io/pricing",
+      "domain": "weaviate.io",
+      "source": "free-ai-apis"
     }
   ]
 }

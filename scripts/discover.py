@@ -5,10 +5,9 @@ Scans maintained community awesome-lists for public URLs not yet tracked in
 data/items.json and saves candidates to data/candidates.json so the owner can
 quickly review and promote legitimate free AI APIs/CLI tools via Issue/PR.
 
-Licensing note: Upstream watchlists carry different licenses (including repos
-with no license file / all rights reserved by default). This script extracts
-only factual public URLs and short anchor labels — never README prose, tables,
-or code — and never auto-publishes unverified third-party links. See NOTICE.md.
+Licensing note: Only CC0-1.0 (public domain dedication) upstream watchlists
+are scanned. No README prose, tables, or code are copied into data/items.json,
+and nothing is auto-published without review. See NOTICE.md.
 """
 
 from __future__ import annotations
@@ -29,7 +28,6 @@ USER_AGENT = "Free-AI-Guide-Discover/1.0 (+https://github.com/free-guide/free-gu
 WATCHLISTS = [
     ("awesome-free-llm-apis", "https://raw.githubusercontent.com/mnfst/awesome-free-llm-apis/main/README.md"),
     ("free-ai-apis", "https://raw.githubusercontent.com/OuterSpacee/free-ai-apis/main/README.md"),
-    ("awesome-cli-coding-agents", "https://raw.githubusercontent.com/bradAGI/awesome-cli-coding-agents/main/README.md"),
 ]
 
 IGNORED_DOMAINS = {
@@ -128,7 +126,7 @@ def main() -> int:
     lines.extend([
         "",
         "---",
-        "> **Attribution & Licensing Notice:** Public URLs only are extracted from upstream watchlists (`mnfst/awesome-free-llm-apis` [CC0-1.0], `OuterSpacee/free-ai-apis` [CC0-1.0], `bradAGI/awesome-cli-coding-agents` [no license file — all rights reserved by default]). Do not copy README prose or tables. Always verify official pricing, Terms of Service, and licenses before adding an entry. See [NOTICE.md](https://github.com/free-guide/free-guide.github.io/blob/main/NOTICE.md).",
+        "> **Attribution & Licensing Notice:** Public URLs only are extracted from `CC0-1.0` upstream watchlists (`mnfst/awesome-free-llm-apis`, `OuterSpacee/free-ai-apis`). Always verify official pricing, Terms of Service, and licenses before adding an entry. See [NOTICE.md](https://github.com/free-guide/free-guide.github.io/blob/main/NOTICE.md).",
     ])
     report = "\n".join(lines) + "\n"
     if args.report:

@@ -50,15 +50,13 @@ Every morning at **7:00 AM IST (`01:30 UTC`)**, [`.github/workflows/free-ai-guid
 
 ## Upstream Sources & Licensing Notices
 
-`scripts/discover.py` uses the community repositories below **only to discover candidate public URLs for human review** — it never copies README prose, tables, or code into the live directory.
-
-> **Important licensing note:** Upstream repositories have different licenses (and one has **no license file**, meaning all rights reserved by default). Do **not** copy text, descriptions, or code from those repositories into PRs or issues. See [NOTICE.md](NOTICE.md) for full details.
+`scripts/discover.py` uses only **`CC0-1.0` (public domain dedication)** community repositories to discover candidate public URLs for human review — it never copies README prose, tables, or code into the live directory.
 
 | Upstream Repository | License Status | How Used |
 |---|---|---|
-| [`mnfst/awesome-free-llm-apis`](https://github.com/mnfst/awesome-free-llm-apis) | `CC0-1.0` | Public URL discovery only |
-| [`OuterSpacee/free-ai-apis`](https://github.com/OuterSpacee/free-ai-apis) | `CC0-1.0` *(text-only `LICENSE`, GitHub shows `NOASSERTION`)* | Public URL discovery only |
-| [`bradAGI/awesome-cli-coding-agents`](https://github.com/bradAGI/awesome-cli-coding-agents) | **No license** *(all rights reserved by default)* | Public URL discovery only — **do not copy README text** |
+| [`mnfst/awesome-free-llm-apis`](https://github.com/mnfst/awesome-free-llm-apis) | `CC0-1.0` | Active — public URL discovery only |
+| [`OuterSpacee/free-ai-apis`](https://github.com/OuterSpacee/free-ai-apis) | `CC0-1.0` *(text-only `LICENSE`, GitHub shows `NOASSERTION`)* | Active — public URL discovery only |
+| [`bradAGI/awesome-cli-coding-agents`](https://github.com/bradAGI/awesome-cli-coding-agents) | **No license** *(all rights reserved by default)* | **Removed** from automated scanning — factual URLs only saved in `data/cli-watchlist.json` |
 
 ## Local Preview
 

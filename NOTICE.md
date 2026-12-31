@@ -4,13 +4,13 @@ Free AI Guide is licensed under the [MIT License](LICENSE). That license covers 
 
 ## Upstream Discovery Watchlists
 
-`scripts/discover.py` reads public README link lists from the following community repositories **solely to surface candidate public URLs for human review**. No README prose, formatting, descriptions, or code from those repositories is copied into `data/items.json` or published on the live site.
+`scripts/discover.py` reads public README link lists **only** from `CC0-1.0` (public domain dedication) community repositories to surface candidate public URLs for human review. No README prose, formatting, descriptions, or code from those repositories is copied into `data/items.json` or published on the live site.
 
-| Repository | Verified License (as of 2026-12-31) | How It Is Used | Licensing / Caution Note |
+| Repository | Verified License (as of 2026-12-31) | Status | Licensing / Caution Note |
 |---|---|---|---|
-| [`mnfst/awesome-free-llm-apis`](https://github.com/mnfst/awesome-free-llm-apis) | `CC0-1.0` (Public Domain Dedication) | Scans public URLs only for candidate discovery | Public domain dedication; attribution still provided out of courtesy. |
-| [`OuterSpacee/free-ai-apis`](https://github.com/OuterSpacee/free-ai-apis) | `CC0-1.0` (Public Domain Dedication — GitHub detects `NOASSERTION` due to concise `LICENSE` file text) | Scans public URLs only for candidate discovery | Verify upstream `LICENSE` if reusing content directly; we only read public URLs. |
-| [`bradAGI/awesome-cli-coding-agents`](https://github.com/bradAGI/awesome-cli-coding-agents) | **No license file** (all rights reserved by default) | Scans public URLs only for candidate discovery | **Caution:** Do not copy descriptions, tables, or README text from this repository. We only extract uncopyrightable factual links to public projects for review. |
+| [`mnfst/awesome-free-llm-apis`](https://github.com/mnfst/awesome-free-llm-apis) | `CC0-1.0` (Public Domain Dedication) | Active watchlist | Public domain dedication; attribution still provided out of courtesy. |
+| [`OuterSpacee/free-ai-apis`](https://github.com/OuterSpacee/free-ai-apis) | `CC0-1.0` (Public Domain Dedication — GitHub detects `NOASSERTION` due to concise `LICENSE` file text) | Active watchlist | Public domain dedication; we only extract public URLs. |
+| [`bradAGI/awesome-cli-coding-agents`](https://github.com/bradAGI/awesome-cli-coding-agents) | **No license file** (all rights reserved by default) | **Removed from scanning** | Removed from `scripts/discover.py` to avoid licensing ambiguity. Only factual public URLs are retained alphabetically in `data/cli-watchlist.json` with zero copied prose or formatting. |
 
 ## Provider APIs, Tools & Trademarks
 

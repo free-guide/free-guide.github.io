@@ -1,0 +1,21 @@
+{
+  "note": "Factual-only public tool names and official URLs for optional future review. Contains no third-party README text, descriptions, or formatting. Listed alphabetically; verify pricing and license directly on each official site before adding to data/items.json.",
+  "items": [
+    { "name": "alook.ai", "url": "https://alook.ai", "status": "unreviewed" },
+    { "name": "browsercode.io", "url": "https://browsercode.io", "status": "unreviewed" },
+    { "name": "Buzzpot", "url": "https://buzzpot.app", "status": "unreviewed" },
+    { "name": "Bwee", "url": "https://bwee.app", "status": "unreviewed" },
+    { "name": "CodeAgentSwarm", "url": "https://www.codeagentswarm.com", "status": "unreviewed" },
+    { "name": "Cursor CLI", "url": "https://cursor.com/cli", "status": "unreviewed" },
+    { "name": "defract", "url": "https://defract.dev", "status": "unreviewed" },
+    { "name": "Devin", "url": "https://devin.ai", "status": "unreviewed" },
+    { "name": "Even", "url": "https://even.dev", "status": "unreviewed" },
+    { "name": "harnsy", "url": "https://harnsy.dev", "status": "unreviewed" },
+    { "name": "Junie CLI", "url": "https://junie.jetbrains.com", "status": "unreviewed" },
+    { "name": "mercury-cli.ai", "url": "https://mercury-cli.ai", "status": "unreviewed" },
+    { "name": "minicode.fun", "url": "https://minicode.fun", "status": "unreviewed" },
+    { "name": "Muse Code", "url": "https://dev.meta.ai/docs/muse-code", "status": "unreviewed" },
+    { "name": "TermLink", "url": "https://www.getterm.link", "status": "unreviewed" },
+    { "name": "VibeFuse", "url": "https://fuseintelligence.org/products/vibefuse", "status": "unreviewed" }
+  ]
+}
