@@ -56,7 +56,6 @@ Every morning at **7:00 AM IST (`01:30 UTC`)**, [`.github/workflows/free-ai-guid
 |---|---|---|
 | [`mnfst/awesome-free-llm-apis`](https://github.com/mnfst/awesome-free-llm-apis) | `CC0-1.0` | Active — public URL discovery only |
 | [`OuterSpacee/free-ai-apis`](https://github.com/OuterSpacee/free-ai-apis) | `CC0-1.0` *(text-only `LICENSE`, GitHub shows `NOASSERTION`)* | Active — public URL discovery only |
-| [`bradAGI/awesome-cli-coding-agents`](https://github.com/bradAGI/awesome-cli-coding-agents) | **No license** *(all rights reserved by default)* | **Removed** from automated scanning — factual URLs only saved in `data/cli-watchlist.json` |
 
 ## Local Preview
 
