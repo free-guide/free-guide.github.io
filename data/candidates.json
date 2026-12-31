@@ -1,5 +1,5 @@
 {
-  "lastScanned": "2026-12-31T17:57:06Z",
+  "lastScanned": "2026-12-31T18:52:01Z",
   "count": 40,
   "candidates": [
     {
@@ -21,24 +21,6 @@
       "source": "free-ai-apis"
     },
     {
-      "name": "pricing",
-      "url": "https://axforge.ai/pricing/",
-      "domain": "axforge.ai",
-      "source": "awesome-free-llm-apis"
-    },
-    {
-      "name": "registration FAQ",
-      "url": "https://docs.bigmodel.cn/cn/faq/registration-login.md",
-      "domain": "bigmodel.cn",
-      "source": "awesome-free-llm-apis"
-    },
-    {
-      "name": "Brave Search API",
-      "url": "https://brave.com/search/api/",
-      "domain": "brave.com",
-      "source": "free-ai-apis"
-    },
-    {
       "name": "browsercode.io",
       "url": "https://browsercode.io",
       "domain": "browsercode.io",
@@ -57,40 +39,10 @@
       "source": "awesome-cli-coding-agents"
     },
     {
-      "name": "Cartesia",
-      "url": "https://cartesia.ai",
-      "domain": "cartesia.ai",
-      "source": "free-ai-apis"
-    },
-    {
-      "name": "Clipdrop",
-      "url": "https://clipdrop.co",
-      "domain": "clipdrop.co",
-      "source": "free-ai-apis"
-    },
-    {
-      "name": "models page",
-      "url": "https://app.clod.io/models",
-      "domain": "clod.io",
-      "source": "awesome-free-llm-apis"
-    },
-    {
       "name": "CodeAgentSwarm",
       "url": "https://www.codeagentswarm.com",
       "domain": "codeagentswarm.com",
       "source": "awesome-cli-coding-agents"
-    },
-    {
-      "name": "Codeberg",
-      "url": "https://codeberg.org/ominiverdi/ferrum",
-      "domain": "codeberg.org",
-      "source": "awesome-cli-coding-agents"
-    },
-    {
-      "name": "Docs",
-      "url": "https://docs.coqui.ai/en/latest/",
-      "domain": "coqui.ai",
-      "source": "free-ai-apis"
     },
     {
       "name": "Cursor CLI",
@@ -102,12 +54,6 @@
       "name": "DeepInfra",
       "url": "https://deepinfra.com",
       "domain": "deepinfra.com",
-      "source": "free-ai-apis"
-    },
-    {
-      "name": "DeepL",
-      "url": "https://deepl.com",
-      "domain": "deepl.com",
       "source": "free-ai-apis"
     },
     {
@@ -123,8 +69,8 @@
       "source": "awesome-cli-coding-agents"
     },
     {
-      "name": "free use",
-      "url": "https://derouter.app/docs#free",
+      "name": "backup models",
+      "url": "https://derouter.app/docs#backup",
       "domain": "derouter.app",
       "source": "awesome-free-llm-apis"
     },
@@ -141,28 +87,10 @@
       "source": "free-ai-apis"
     },
     {
-      "name": "free plan page",
-      "url": "https://dl.new/free",
-      "domain": "dl.new",
-      "source": "awesome-free-llm-apis"
-    },
-    {
       "name": "Even",
       "url": "https://even.dev",
       "domain": "even.dev",
       "source": "awesome-cli-coding-agents"
-    },
-    {
-      "name": "Exa",
-      "url": "https://exa.ai",
-      "domain": "exa.ai",
-      "source": "free-ai-apis"
-    },
-    {
-      "name": "Firecrawl",
-      "url": "https://firecrawl.dev",
-      "domain": "firecrawl.dev",
-      "source": "free-ai-apis"
     },
     {
       "name": "Fireworks AI",
@@ -189,21 +117,9 @@
       "source": "free-ai-apis"
     },
     {
-      "name": "Gladia",
-      "url": "https://www.gladia.io",
-      "domain": "gladia.io",
-      "source": "free-ai-apis"
-    },
-    {
-      "name": "billing docs",
-      "url": "https://docs.gonkabroker.com/guides/billing-and-deposits/",
+      "name": "free tier page",
+      "url": "https://gonkabroker.com/free-llm-api/",
       "domain": "gonkabroker.com",
-      "source": "awesome-free-llm-apis"
-    },
-    {
-      "name": "available regions",
-      "url": "https://ai.google.dev/gemini-api/docs/available-regions",
-      "domain": "google.dev",
       "source": "awesome-free-llm-apis"
     },
     {
@@ -213,14 +129,14 @@
       "source": "awesome-cli-coding-agents"
     },
     {
-      "name": "models page",
-      "url": "https://inferdex.dev/models",
+      "name": "documentation",
+      "url": "https://inferdex.dev/docs",
       "domain": "inferdex.dev",
       "source": "awesome-free-llm-apis"
     },
     {
-      "name": "free models page",
-      "url": "https://inpherio.co.uk/free-models",
+      "name": "gemma4:e4b",
+      "url": "https://inpherio.co.uk/models/gemma4:e4b",
       "domain": "inpherio.co.uk",
       "source": "awesome-free-llm-apis"
     },
@@ -231,16 +147,100 @@
       "source": "awesome-cli-coding-agents"
     },
     {
-      "name": "Jina AI",
-      "url": "https://jina.ai",
-      "domain": "jina.ai",
-      "source": "free-ai-apis"
-    },
-    {
       "name": "Kado",
       "url": "https://kado.so",
       "domain": "kado.so",
       "source": "free-ai-apis"
+    },
+    {
+      "name": "Kaggle Notebooks",
+      "url": "https://kaggle.com",
+      "domain": "kaggle.com",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Keenable",
+      "url": "https://keenable.ai",
+      "domain": "keenable.ai",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "LangSearch",
+      "url": "https://langsearch.com",
+      "domain": "langsearch.com",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "LibreTranslate",
+      "url": "https://libretranslate.com",
+      "domain": "libretranslate.com",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Lightning AI",
+      "url": "https://lightning.ai",
+      "domain": "lightning.ai",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Lingva",
+      "url": "https://lingva.ml",
+      "domain": "lingva.ml",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Linkup",
+      "url": "https://www.linkup.so",
+      "domain": "linkup.so",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "model catalog",
+      "url": "https://api.llm7.io/v1/models",
+      "domain": "llm7.io",
+      "source": "awesome-free-llm-apis"
+    },
+    {
+      "name": "LM Studio",
+      "url": "https://lmstudio.ai",
+      "domain": "lmstudio.ai",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "Aion Labs",
+      "url": "https://go.manifest.build/aion-labs",
+      "domain": "manifest.build",
+      "source": "awesome-free-llm-apis"
+    },
+    {
+      "name": "mercury-cli.ai",
+      "url": "https://mercury-cli.ai",
+      "domain": "mercury-cli.ai",
+      "source": "awesome-cli-coding-agents"
+    },
+    {
+      "name": "Muse Code",
+      "url": "https://dev.meta.ai/docs/muse-code",
+      "domain": "meta.ai",
+      "source": "awesome-cli-coding-agents"
+    },
+    {
+      "name": "minicode.fun",
+      "url": "https://minicode.fun",
+      "domain": "minicode.fun",
+      "source": "awesome-cli-coding-agents"
+    },
+    {
+      "name": "Modal",
+      "url": "https://modal.com",
+      "domain": "modal.com",
+      "source": "free-ai-apis"
+    },
+    {
+      "name": "limits",
+      "url": "https://modelscope.cn/docs/model-service/API-Inference/limits",
+      "domain": "modelscope.cn",
+      "source": "awesome-free-llm-apis"
     }
   ]
 }
