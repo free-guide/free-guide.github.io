@@ -1,86 +1,50 @@
-# Free AI Guide
+# Free Guide
 
-A clean, daily-verified directory of **free-tier AI API keys** and **free terminal / CLI AI tools** — organized by access type and modality (Text, Coding, Image, Audio STT/TTS, Indic & Translation, Search & Web, OCR & Docs, Embeddings/RAG, Video/Multimodal, and Local/Offline).
+A daily-verified directory of free developer resources — currently featuring **AI** (**API Keys** and **Terminal & CLI Tools**), with more categories planned.
 
 - **Live Site:** https://free-guide.github.io/
-- **Daily Check Schedule:** Every morning at **7:00 AM IST (`01:30 UTC`)** via GitHub Actions
-- **Policy:** No shared/leaked keys are ever published — every entry links directly to official signup consoles, pricing docs, or install commands.
+- **Daily Check:** **7:00 AM IST (`01:30 UTC`)** via GitHub Actions
+- **Policy:** Official signup links, docs, and install commands only — no leaked or shared keys.
 
-## What's Inside (51 Active + 6 Warnings)
+## What's Inside (59 Entries)
 
-- **API Keys Space (37)** — Google AI Studio (Gemini), Sarvam AI, BHASHINI (India / 22 languages), OpenRouter (`:free`), Groq, Cloudflare Workers AI, OVHcloud AI Endpoints, Z.ai (GLM Flash), NVIDIA NIM, OpenAI Moderation, Cohere, Voyage AI (200M free tokens), Jina AI (10M tokens + keyless Reader), Mixedbread, Pinecone, Qdrant Cloud, Tavily, Exa, Firecrawl, Serper, AssemblyAI, ElevenLabs, Deepgram, Cartesia, Speechmatics, Gladia, Unreal Speech, Pollinations.ai, Clipdrop, Leonardo.Ai, Stability AI, Kling AI, LlamaParse, OCR.space, DeepL, LibreTranslate / MyMemory, SambaNova Cloud
-- **Terminal & CLI Tools Space (14)** — OpenCode CLI, Gemini CLI, Kilo Code CLI, Cline CLI, Charm Crush, Aider, Goose, `simonw/llm`, Ollama, `llama.cpp`, `whisper.cpp`, Piper TTS, OpenAI Whisper (Local), Surya OCR
-- **Changed & Retired Tracker (6)** — Mistral API, Hugging Face Inference Providers, Cerebras (card required), Qwen Code free OAuth tier, Charmbracelet Mods (archived), Brave Search API (card required)
+- **API Keys (`37`)** — Text, Coding, Image, Audio (STT/TTS), Indic & Translation, Search & Web, OCR & Docs, Embeddings/RAG, and Video/Multimodal
+- **Terminal & CLI Tools (`16`)** — Coding agents, shell CLIs, and offline/local AI tools (incl. Vosk & SpeechBrain)
+- **Changed & Retired (`6`)** — Former free tiers flagged to save time
 
-## Architecture
+## How Automation Works
 
-```text
-free-guide.github.io/
-├── index.html                        # Static UI (loads data/*.json dynamically)
-├── data/
-│   ├── items.json                    # Source of truth (APIs, CLI tools, retired warnings)
-│   ├── status.json                   # Daily verification timestamps, hashes & live counts
-│   ├── changelog.json                # Notable tier changes, additions & auto-retirements
-│   ├── candidates.json               # Candidate discovery scan results pending review
-│   └── issue-triage.json             # Daily open-issue readiness report
-├── scripts/
-│   ├── triage_issues.py              # Step 1: check open issues & auto-promote approved [Add] items
-│   ├── discover.py                   # Step 2: scan curated lists for brand-new candidates (URLs only)
-│   └── verify.py                     # Step 3: verify all entries & auto-retire persistent 404/410s
-├── .github/
-│   ├── workflows/
-│   │   └── free-ai-guide.yml         # Single daily 01:30 UTC pipeline (triage -> discover -> verify -> deploy)
-│   └── ISSUE_TEMPLATE/
-│       ├── submit-resource.yml
-│       └── report-change.yml
-├── LICENSE                           # MIT License (original code, layout & original text)
-├── NOTICE.md                         # Third-party attribution, upstream license statuses & takedown policy
-├── CONTRIBUTING.md                   # Contribution rules & MIT licensing agreement
-└── ISSUE_GUIDE.md                    # Exact [Add]/[Change] issue format & auto-promotion guide
-```
+One workflow ([`.github/workflows/free-ai-guide.yml`](.github/workflows/free-ai-guide.yml)) runs daily at **7:00 AM IST (`01:30 UTC`)**:
 
-## How Automation Works (1 Single Workflow)
+1. **Triage (`scripts/triage_issues.py`)** — Checks open candidate/`[Add]` issues and auto-promotes `[Add]` submissions labeled **`approved`**.
+2. **Discover (`scripts/discover.py`)** — Scans `CC0-1.0` watchlists for new public URLs and updates 1 review issue only when candidates change.
+3. **Verify (`scripts/verify.py`)** — Checks OpenRouter `:free` models, npm/GitHub CLI versions, and docs hashes; auto-retires entries returning `404`/`410` for 5 consecutive days.
+4. **Deploy** — Publishes directly to GitHub Pages (pushes to `main` skip steps 1–3 and deploy immediately).
 
-Every morning at **7:00 AM IST (`01:30 UTC`)**, [`.github/workflows/free-ai-guide.yml`](.github/workflows/free-ai-guide.yml) runs four sequential stages (pushes to `main` skip straight to Stage 4 for fast deploys):
+## Upstream Discovery Sources (`CC0-1.0`)
 
-1. **Triage open issues (`scripts/triage_issues.py`):** Evaluates open candidate/`[Add]` issues and automatically promotes any structured `[Add]` submission labeled **`approved`** into `data/items.json` + `data/changelog.json`. Reviewers should confirm official provider terms & write original descriptions before approving.
-2. **Discover new resources (`scripts/discover.py`):** Reads public URLs only from upstream community watchlists (see **Upstream Sources & Licensing Notices** below) and opens/updates a single `new-candidate` review issue only when new domains appear. Nothing is auto-published from these lists.
-3. **Verify & handle expired entries (`scripts/verify.py`):** Queries OpenRouter's live `:free` catalog, npm/GitHub Releases, and official docs hashes (no third-party page content is redistributed). Entries returning hard `HTTP 404`/`410` for **5 consecutive days** are safely auto-moved to **Changed & Retired** (never on transient `403`/`429`/`503`).
-4. **Deploy to GitHub Pages:** Publishes the refreshed site live to https://free-guide.github.io/.
+Only public URLs are read for candidate review — no README prose, tables, or code are copied. See [NOTICE.md](NOTICE.md).
 
-## Upstream Sources & Licensing Notices
-
-`scripts/discover.py` uses only **`CC0-1.0` (public domain dedication)** community repositories to discover candidate public URLs for human review — it never copies README prose, tables, or code into the live directory.
-
-| Upstream Repository | License Status | How Used |
-|---|---|---|
-| [`mnfst/awesome-free-llm-apis`](https://github.com/mnfst/awesome-free-llm-apis) | `CC0-1.0` | Active — public URL discovery only |
-| [`OuterSpacee/free-ai-apis`](https://github.com/OuterSpacee/free-ai-apis) | `CC0-1.0` *(text-only `LICENSE`, GitHub shows `NOASSERTION`)* | Active — public URL discovery only |
-
-## Local Preview
-
-Because `index.html` fetches `./data/*.json`, serve the folder over HTTP when previewing locally:
-
-```bash
-python3 -m http.server 8000
-# then open http://localhost:8000
-```
+- [`mnfst/awesome-free-llm-apis`](https://github.com/mnfst/awesome-free-llm-apis) (`CC0-1.0`)
+- [`OuterSpacee/free-ai-apis`](https://github.com/OuterSpacee/free-ai-apis) (`CC0-1.0`)
 
 ## Contributing
 
-Please read [ISSUE_GUIDE.md](ISSUE_GUIDE.md) for the exact copy-ready format and [CONTRIBUTING.md](CONTRIBUTING.md) before submitting (all original contributions are licensed under MIT; no copied text or leaked keys).
+- Read [ISSUE_GUIDE.md](ISSUE_GUIDE.md) for the exact auto-parseable `[Add]` / `[Change]` format (also available on the site's **Submit Guide** tab).
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting (contributions are licensed under MIT).
+- [Submit a Resource](https://github.com/free-guide/free-guide.github.io/issues/new?template=submit-resource.yml) · [Report a Change](https://github.com/free-guide/free-guide.github.io/issues/new?template=report-change.yml)
 
-- Found a new free AI API or terminal tool? Open a [Submit Resource issue](https://github.com/free-guide/free-guide.github.io/issues/new?template=submit-resource.yml).
-- Noticed a quota cut or shutdown? Open a [Report Change issue](https://github.com/free-guide/free-guide.github.io/issues/new?template=report-change.yml).
+## Local Preview
 
-## License
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
 
-This repository's original code, site layout, automation scripts, and original descriptions are licensed under the **[MIT License](LICENSE)**. Third-party APIs, tools, documentation, and upstream watchlists remain under their respective licenses — see **[NOTICE.md](NOTICE.md)**.
+## License & Disclaimer
 
-## Disclaimer & Takedown Policy
+Original code, layout, scripts, and descriptions are licensed under the **[MIT License](LICENSE)**. Third-party services, trademarks, and repos remain under their respective licenses — see **[NOTICE.md](NOTICE.md)**.
 
-- **No warranty ("AS IS"):** Free-tier limits, pricing, rate limits, and availability change frequently without notice. Always verify current terms directly in each provider's official console before relying on any service.
-- **No affiliation / Trademarks:** Free AI Guide is an independent community directory and is **not** affiliated with, endorsed by, or sponsored by any listed provider. All product names and trademarks belong to their respective owners.
-- **Terms of Service & Privacy:** You are solely responsible for complying with each provider's Terms of Service, Acceptable Use Policy, and data-training/privacy policies when using any listed API or CLI tool.
-- **No legal advice:** Nothing in this repository constitutes legal advice.
-- **Takedown / Removal / Attribution:** If you own a listed website, repository, or mark and want an entry corrected, re-attributed, or removed (including removal from `scripts/discover.py`), please [open an issue](https://github.com/free-guide/free-guide.github.io/issues/new) and it will be addressed promptly.
+- Provided **"AS IS"** with no warranty; always verify current limits and Terms of Service directly in each provider's console.
+- Not affiliated with or endorsed by any listed provider.
+- Need a correction, attribution update, or takedown? [Open an issue](https://github.com/free-guide/free-guide.github.io/issues/new).

@@ -9,7 +9,6 @@ on:
     paths:
       - "index.html"
       - "data/**"
-      - ".nojekyll"
       - ".github/workflows/free-ai-guide.yml"
   workflow_dispatch:
 
@@ -182,7 +181,7 @@ jobs:
       - name: Prepare static site bundle
         run: |
           mkdir -p _site/data
-          cp index.html .nojekyll _site/
+          cp index.html _site/
           cp data/*.json _site/data/
 
       - name: Setup Pages
