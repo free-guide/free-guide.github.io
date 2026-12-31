@@ -30,7 +30,7 @@ ITEMS_PATH = DATA_DIR / "items.json"
 STATUS_PATH = DATA_DIR / "status.json"
 CHANGELOG_PATH = DATA_DIR / "changelog.json"
 
-USER_AGENT = "Free-AI-Guide-Bot/1.0 (+https://github.com/vamsi4162/Free-AI-Guide)"
+USER_AGENT = "Free-AI-Guide-Bot/1.0 (+https://github.com/free-guide/free-guide.github.io)"
 IST = timezone(timedelta(hours=5, minutes=30))
 TIMEOUT = 15
 

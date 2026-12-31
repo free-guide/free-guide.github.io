@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ITEMS_PATH = ROOT / "data" / "items.json"
 CANDIDATES_PATH = ROOT / "data" / "candidates.json"
 
-USER_AGENT = "Free-AI-Guide-Discover/1.0 (+https://github.com/vamsi4162/Free-AI-Guide)"
+USER_AGENT = "Free-AI-Guide-Discover/1.0 (+https://github.com/free-guide/free-guide.github.io)"
 WATCHLISTS = [
     ("awesome-free-llm-apis", "https://raw.githubusercontent.com/mnfst/awesome-free-llm-apis/main/README.md"),
     ("free-ai-apis", "https://raw.githubusercontent.com/OuterSpacee/free-ai-apis/main/README.md"),

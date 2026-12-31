@@ -2,7 +2,7 @@
 
 A clean, daily-verified directory of **free-tier AI API keys** and **free terminal / CLI AI tools** — organized by access type and modality (Text, Coding, Image, Audio STT/TTS, Indic & Translation, Search & Web, OCR & Docs, Embeddings/RAG, Video/Multimodal, and Local/Offline).
 
-- **Live Site:** https://vamsi4162.github.io/Free-AI-Guide/
+- **Live Site:** https://free-guide.github.io/
 - **Daily Check Schedule:** Every morning at **7:00 AM IST (`01:30 UTC`)** via GitHub Actions
 - **Policy:** No shared/leaked keys are ever published — every entry links directly to official signup consoles, pricing docs, or install commands.
 
@@ -15,7 +15,7 @@ A clean, daily-verified directory of **free-tier AI API keys** and **free termin
 ## Architecture
 
 ```text
-Free-AI-Guide/
+free-guide.github.io/
 ├── index.html                        # Static UI (loads data/*.json dynamically)
 ├── data/
 │   ├── items.json                    # Source of truth (APIs, CLI tools, retired warnings)
@@ -56,5 +56,5 @@ python3 -m http.server 8000
 
 ## Contributing
 
-- Found a new free AI API or terminal tool? Open a [Submit Resource issue](https://github.com/vamsi4162/Free-AI-Guide/issues/new?template=submit-resource.yml).
-- Noticed a quota cut or shutdown? Open a [Report Change issue](https://github.com/vamsi4162/Free-AI-Guide/issues/new?template=report-change.yml).
+- Found a new free AI API or terminal tool? Open a [Submit Resource issue](https://github.com/free-guide/free-guide.github.io/issues/new?template=submit-resource.yml).
+- Noticed a quota cut or shutdown? Open a [Report Change issue](https://github.com/free-guide/free-guide.github.io/issues/new?template=report-change.yml).
