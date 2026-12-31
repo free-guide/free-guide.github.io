@@ -20,30 +20,29 @@ free-guide.github.io/
 ├── data/
 │   ├── items.json                    # Source of truth (APIs, CLI tools, retired warnings)
 │   ├── status.json                   # Daily verification timestamps, hashes & live counts
-│   ├── changelog.json                # Notable tier changes & additions
-│   └── candidates.json               # Weekly discovery scan results pending review
+│   ├── changelog.json                # Notable tier changes, additions & auto-retirements
+│   ├── candidates.json               # Candidate discovery scan results pending review
+│   └── issue-triage.json             # Daily open-issue readiness report
 ├── scripts/
-│   ├── verify.py                     # Daily 3-tier checker (Python stdlib only)
-│   └── discover.py                   # Weekly awesome-list candidate scanner (stdlib only)
+│   ├── triage_issues.py              # Step 1: check open issues & auto-promote approved [Add] items
+│   ├── discover.py                   # Step 2: scan curated lists for brand-new candidates
+│   └── verify.py                     # Step 3: verify all entries & auto-retire persistent 404/410s
 └── .github/
     ├── workflows/
-    │   ├── daily-check.yml           # Runs 01:30 UTC daily -> updates JSON -> deploys Pages
-    │   ├── deploy-pages.yml          # Deploys Pages on push to main
-    │   └── weekly-discover.yml       # Scans curated lists weekly -> opens candidate Issue
+    │   └── free-ai-guide.yml         # Single daily 01:30 UTC pipeline (triage -> discover -> verify -> deploy)
     └── ISSUE_TEMPLATE/
         ├── submit-resource.yml
         └── report-change.yml
 ```
 
-## How Automation Works
+## How Automation Works (1 Single Workflow)
 
-1. **Checking existing entries (`scripts/verify.py`):**
-   - Queries OpenRouter's public `/api/v1/models` to verify live `:free` models and counts.
-   - Checks npm registry & GitHub Releases for latest CLI tool versions.
-   - Computes normalized text hashes of official pricing/docs pages and opens a `needs-review` GitHub Issue when a tracked page changes or fails two consecutive runs (never falsely flips active badges on a single 403/timeout).
-2. **Discovering new free APIs/tools (`scripts/discover.py`):**
-   - Weekly scan compares curated community lists (`awesome-free-llm-apis`, `free-ai-apis`, `awesome-cli-coding-agents`) against `data/items.json`.
-   - Opens a `new-candidate` Issue for quick human review instead of blindly auto-publishing unverified URLs.
+Every morning at **7:00 AM IST (`01:30 UTC`)**, [`.github/workflows/free-ai-guide.yml`](.github/workflows/free-ai-guide.yml) runs four sequential stages (pushes to `main` skip straight to Stage 4 for fast deploys):
+
+1. **Triage open issues (`scripts/triage_issues.py`):** Evaluates open candidate/`[Add]` issues and automatically promotes any structured `[Add]` submission labeled **`approved`** into `data/items.json` + `data/changelog.json`.
+2. **Discover new resources (`scripts/discover.py`):** Scans curated free-AI lists (`awesome-free-llm-apis`, `free-ai-apis`, `awesome-cli-coding-agents`) and opens/updates a single `new-candidate` review issue only when new domains appear.
+3. **Verify & handle expired entries (`scripts/verify.py`):** Queries OpenRouter's live `:free` catalog, npm/GitHub Releases, and official docs hashes. Entries returning hard `HTTP 404`/`410` for **5 consecutive days** are safely auto-moved to **Changed & Retired** (never on transient `403`/`429`/`503`).
+4. **Deploy to GitHub Pages:** Publishes the refreshed site live to https://free-guide.github.io/.
 
 ## Local Preview
 

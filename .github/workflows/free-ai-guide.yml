@@ -1,0 +1,198 @@
+name: Free AI Guide Pipeline
+
+on:
+  schedule:
+    # Single daily morning run: 01:30 UTC == 07:00 AM IST
+    - cron: "30 1 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "data/**"
+      - ".nojekyll"
+      - ".github/workflows/free-ai-guide.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: free-ai-guide-pipeline
+  cancel-in-progress: false
+
+jobs:
+  # 1. Look at open issues first & auto-promote any [Add] issue labeled "approved"
+  triage-issues:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ensure labels exist
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create "approved" --color "16a34a" --description "Approved [Add] submission — auto-promote on next daily run" --force || true
+          gh label create "new-candidate" --color "0f766e" --description "Potential new free AI API or CLI tool" --force || true
+          gh label create "needs-review" --color "d97706" --description "Daily check detected a free-tier change" --force || true
+
+      - name: Check open issues & promote approved entries
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 scripts/triage_issues.py --post-comments --report triage-report.md
+
+      - name: Commit promoted entries & triage report if changed
+        run: |
+          git config user.name "free-ai-guide-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/items.json data/changelog.json data/issue-triage.json
+          if git diff --cached --quiet; then
+            echo "No issue promotions or triage updates."
+          else
+            git commit -m "chore(triage): daily issue check $(date -u +'%Y-%m-%d')"
+            git pull --rebase --autostash origin main
+            git push
+          fi
+
+  # 2. Scan curated community lists for brand-new free AI APIs & CLI tools
+  discover-new:
+    if: github.event_name != 'push'
+    needs: triage-issues
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scan curated lists for new candidates
+        run: python3 scripts/discover.py --report discover-report.md
+
+      - name: Commit candidates & update review issue only if changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "free-ai-guide-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Compare only candidate domains (ignore timestamp line) so unchanged lists do not spam issues
+          NEW_HASH=$(python3 -c 'import json,hashlib; d=json.load(open("data/candidates.json")); print(hashlib.sha256(json.dumps([c["domain"] for c in d.get("candidates",[])]).encode()).hexdigest()[:12])')
+          OLD_HASH=$(git show HEAD:data/candidates.json 2>/dev/null | python3 -c 'import sys,json,hashlib; d=json.load(sys.stdin); print(hashlib.sha256(json.dumps([c["domain"] for c in d.get("candidates",[])]).encode()).hexdigest()[:12])' || echo "none")
+          echo "Candidates hash: old=$OLD_HASH new=$NEW_HASH"
+
+          if [ "$NEW_HASH" != "$OLD_HASH" ]; then
+            git add data/candidates.json
+            git commit -m "chore(discover): update candidates $(date -u +'%Y-%m-%d')"
+            git pull --rebase --autostash origin main
+            git push
+
+            COUNT=$(python3 -c 'import json; print(json.load(open("data/candidates.json")).get("count", 0))')
+            if [ "$COUNT" -gt 0 ]; then
+              EXISTING=$(gh issue list --state open --label "new-candidate" --search "Daily candidate scan in:title" --json number --jq '.[0].number // empty')
+              if [ -n "$EXISTING" ]; then
+                gh issue edit "$EXISTING" --title "Daily candidate scan: $COUNT domains ($(date -u +'%Y-%m-%d'))" --body-file discover-report.md
+              else
+                gh issue create --title "Daily candidate scan: $COUNT domains ($(date -u +'%Y-%m-%d'))" --label "new-candidate" --body-file discover-report.md
+              fi
+            fi
+          else
+            echo "Candidate list unchanged — skipping commit and issue alert."
+          fi
+
+  # 3. Verify all listed APIs/CLIs, auto-retire persistent 404/410s, and flag changes
+  verify-and-update:
+    if: github.event_name != 'push'
+    needs: discover-new
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run verification & safe auto-retirement
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/verify.py --report verify-report.md
+
+      - name: Commit updated data files if changed
+        run: |
+          git config user.name "free-ai-guide-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/items.json data/status.json data/changelog.json
+          if git diff --cached --quiet; then
+            echo "No verification updates to commit."
+          else
+            git commit -m "chore(data): daily verification $(date -u +'%Y-%m-%d')"
+            git pull --rebase --autostash origin main
+            git push
+          fi
+
+      - name: Open or update review issue if changes were flagged
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          COUNT=$(python3 -c 'import json; print(len(json.load(open("data/status.json")).get("flaggedChanges", [])))')
+          if [ "$COUNT" -gt 0 ]; then
+            EXISTING=$(gh issue list --state open --label "needs-review" --search "Review flagged free-tier changes in:title" --json number --jq '.[0].number // empty')
+            if [ -n "$EXISTING" ]; then
+              gh issue comment "$EXISTING" --body-file verify-report.md
+            else
+              gh issue create --title "Review flagged free-tier changes ($(date -u +'%Y-%m-%d'))" --label "needs-review" --body-file verify-report.md
+            fi
+          else
+            echo "No flagged changes today."
+          fi
+
+  # 4. Deploy latest site to GitHub Pages (runs after morning checks OR fast-path on push to main)
+  deploy-pages:
+    if: >-
+      !cancelled() &&
+      (github.event_name == 'push' || needs.verify-and-update.result == 'success')
+    needs: [triage-issues, discover-new, verify-and-update]
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Prepare static site bundle
+        run: |
+          mkdir -p _site/data
+          cp index.html .nojekyll _site/
+          cp data/*.json _site/data/
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

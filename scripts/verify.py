@@ -253,7 +253,24 @@ def main() -> int:
             else:
                 item["consecutiveFailures"] = int(item.get("consecutiveFailures", 0)) + 1
                 record["note"] = (record["note"] + f" | Docs HTTP {code}").strip(" |")
-                if item["consecutiveFailures"] >= 2 and item["status"] != "off":
+                if code in {404, 410} and item["consecutiveFailures"] >= 5 and item["status"] != "off":
+                    item["status"] = "off"
+                    item["badges"] = ["Auto-Retired (404)"]
+                    record["note"] = (record["note"] + " | Auto-moved to Changed & Retired").strip(" |")
+                    changelog_entries = json.loads(CHANGELOG_PATH.read_text(encoding="utf-8")) if CHANGELOG_PATH.exists() else []
+                    changelog_entries.insert(0, {
+                        "date": today_iso,
+                        "title": f"Auto-retired {item['name']} (HTTP {code} × 5 days)",
+                        "detail": f"Official docs URL ({docs_url}) returned HTTP {code} for 5 consecutive daily checks. Moved to Changed & Retired automatically.",
+                    })
+                    CHANGELOG_PATH.write_text(json.dumps(changelog_entries, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+                    flagged.append({
+                        "id": item_id,
+                        "name": item["name"],
+                        "reason": f"Auto-moved to Changed & Retired after {item['consecutiveFailures']} consecutive HTTP {code} checks",
+                        "url": docs_url,
+                    })
+                elif item["consecutiveFailures"] >= 2 and item["status"] != "off":
                     flagged.append({
                         "id": item_id,
                         "name": item["name"],
