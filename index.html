@@ -1142,11 +1142,42 @@
       </div>
     </section>
 
+    <!-- PANEL: Non-AI Category Directory (Hosting, Database, API, Alerting, Converters) -->
+    <section id="panel-resources" class="panel" role="tabpanel" hidden>
+      <div class="res-subspaces" id="res-subspaces" role="tablist" aria-label="Filter by subcategory"></div>
+
+      <div class="controls">
+        <div class="search-wrap">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="res-search" class="search-input" type="search" placeholder="Search hosting, databases, Telegram, email, converters..." aria-label="Search resources" />
+          <button id="res-search-clear" class="search-clear" type="button" aria-label="Clear search">✕</button>
+        </div>
+
+        <div class="filter-row">
+          <button class="chip-toggle res-flag" type="button" data-res-flag="noCard" aria-pressed="false">No Card</button>
+          <button class="chip-toggle res-flag" type="button" data-res-flag="cardRequired" aria-pressed="false">Card Required</button>
+          <button class="chip-toggle res-flag" type="button" data-res-flag="openSource" aria-pressed="false">Open Source</button>
+          <button class="chip-toggle res-flag" type="button" data-res-flag="selfHost" aria-pressed="false">Self-Host</button>
+        </div>
+      </div>
+
+      <div class="results-meta">
+        <span id="res-count">Showing 0 items</span>
+        <button class="reset-link" id="res-reset" type="button" hidden>Reset filters</button>
+      </div>
+
+      <div class="res-grid" id="res-grid"></div>
+      <div id="res-empty" class="empty-state" hidden>
+        <h3>No matching resources</h3>
+        <p>Try clearing a filter or switching subcategories above.</p>
+      </div>
+    </section>
+
     <!-- PANEL 2: Changelog -->
     <section id="panel-changelog" class="panel" role="tabpanel" aria-labelledby="tab-changelog" hidden>
       <div class="section-card">
         <h2>Recent Additions &amp; Tier Changes</h2>
-        <p>Tracks newly added free AI APIs, terminal tools, quota changes, and retired tiers — updated automatically as the directory changes.</p>
+        <p>Tracks newly added free resources, quota changes, and retired tiers — updated automatically as the directory changes.</p>
         <div id="changelog-list"></div>
       </div>
     </section>
