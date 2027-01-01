@@ -992,6 +992,7 @@
         <button class="nav-tab" role="tab" id="tab-database" aria-selected="false" data-panel="panel-resources" data-category="database">Database</button>
         <button class="nav-tab" role="tab" id="tab-api" aria-selected="false" data-panel="panel-resources" data-category="api">API</button>
         <button class="nav-tab" role="tab" id="tab-alerting" aria-selected="false" data-panel="panel-resources" data-category="alerting">Alerting</button>
+        <button class="nav-tab" role="tab" id="tab-converters" aria-selected="false" data-panel="panel-resources" data-category="converters">Converters</button>
         <button class="nav-tab" role="tab" id="tab-changelog" aria-selected="false" data-panel="panel-changelog">Changelog</button>
         <button class="nav-tab" role="tab" id="tab-submit" aria-selected="false" data-panel="panel-submit">Submit Guide</button>
       </nav>
@@ -1013,7 +1014,7 @@
       <div class="hero-top">
         <div class="hero-copy">
           <h1>Free Guide</h1>
-          <p>Daily-verified directory of free developer resources. Currently featuring <strong>AI</strong> — <strong>Free APIs</strong> you call from code and <strong>Terminal &amp; CLI Tools</strong> you run locally — with more category tabs coming soon.</p>
+          <p>Daily-verified directory of free developer resources. Currently featuring <strong>AI</strong> — <strong>Free APIs</strong> you call from code and <strong>Terminal &amp; CLI Tools</strong> you run locally — with <strong>Hosting</strong>, <strong>Database</strong>, <strong>API</strong>, <strong>Alerting</strong>, and <strong>Converters</strong> tabs live above.</p>
           <div class="meta-strip">
             <span class="meta-pill">Last verified: <strong id="meta-last-run">Loading…</strong></span>
             <span class="meta-pill">Daily check: <code>01:30 UTC</code> (7:00 AM IST)</span>
@@ -1730,6 +1731,16 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
           { id: 'monitoring', label: 'Uptime & Errors', sub: 'Monitors, cron & stack traces' },
         ],
       },
+      converters: {
+        title: 'Converters & Encoders',
+        desc: 'Free, privacy-friendly tools to convert <strong>PDF &amp; docs</strong>, <strong>images, audio &amp; video</strong>, and <strong>Base64, JSON, YAML &amp; code</strong> — mostly client-side or offline CLI.',
+        subspaces: [
+          { id: 'all', label: 'All Converters', sub: 'PDF, media, Base64 & data' },
+          { id: 'pdf', label: 'PDF & Docs', sub: 'Merge, split, MD ↔ DOCX/PDF' },
+          { id: 'media', label: 'Image & Media', sub: 'WebP, SVG, MP3, MP4, GIF' },
+          { id: 'data', label: 'Base64 & Data', sub: 'Base64, JSON, YAML, types' },
+        ],
+      },
     };
     const resState = {
       category: 'hosting',
@@ -1755,7 +1766,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
         spacesGrid.hidden = true;
       } else {
         h1.textContent = 'Free Guide';
-        hp.innerHTML = 'Daily-verified directory of free developer resources. Currently featuring <strong>AI</strong> — <strong>Free APIs</strong> you call from code and <strong>Terminal &amp; CLI Tools</strong> you run locally — with <strong>Hosting</strong>, <strong>Database</strong>, <strong>API</strong>, and <strong>Alerting</strong> tabs live above.';
+        hp.innerHTML = 'Daily-verified directory of free developer resources. Currently featuring <strong>AI</strong> — <strong>Free APIs</strong> you call from code and <strong>Terminal &amp; CLI Tools</strong> you run locally — with <strong>Hosting</strong>, <strong>Database</strong>, <strong>API</strong>, <strong>Alerting</strong>, and <strong>Converters</strong> tabs live above.';
         spacesGrid.hidden = tab.id !== 'tab-directory';
       }
     }

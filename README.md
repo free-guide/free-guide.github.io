@@ -1,6 +1,6 @@
 # Free Guide
 
-A daily-verified directory of free developer resources organized into tabs: **AI**, **Hosting**, **Database**, **API**, and **Alerting**.
+A daily-verified directory of free developer resources organized into tabs: **AI**, **Hosting**, **Database**, **API**, **Alerting**, and **Converters**.
 
 - **Live Site:** https://free-guide.github.io/
 - **Daily Check:** **7:00 AM IST (`01:30 UTC`)** via GitHub Actions
@@ -15,6 +15,7 @@ Live counts are displayed dynamically on https://free-guide.github.io/ from `dat
 - **Database** — SQL / Postgres, NoSQL & Redis caches, and Object Storage / BaaS
 - **API** — API clients, localhost tunnels & webhooks, and quick dev utilities
 - **Alerting** — Transactional Email APIs, Telegram / Discord / ntfy bots, and uptime / error monitoring
+- **Converters** — PDF & docs, image/audio/video tools, and Base64 / JSON / YAML / code encoders
 
 ## How Automation Works
 
