@@ -990,7 +990,7 @@
     .home-section-head { margin-bottom: 14px; }
     .home-section-head h2 { margin: 0 0 4px; font-size: 20px; letter-spacing: -0.02em; }
     .home-section-head p { margin: 0; font-size: 13.5px; color: var(--text-muted); }
-    .cat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+    .cat-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
     .cat-card {
       border: 1px solid var(--border);
       border-radius: var(--radius);
@@ -1125,6 +1125,7 @@
         <button class="nav-tab" role="tab" id="tab-converters" aria-selected="false" data-panel="panel-resources" data-category="converters">Converters</button>
         <button class="nav-tab" role="tab" id="tab-design" aria-selected="false" data-panel="panel-resources" data-category="design">Design</button>
         <button class="nav-tab" role="tab" id="tab-network" aria-selected="false" data-panel="panel-resources" data-category="network">Network</button>
+        <button class="nav-tab" role="tab" id="tab-mcp" aria-selected="false" data-panel="panel-resources" data-category="mcp">MCP</button>
       </nav>
 
       <div class="topbar-actions">
@@ -1266,6 +1267,14 @@
             </div>
             <p>Globalping, multi-region ping/MTR, DNS propagation, MX/SPF/DMARC checks, SSL Labs, and HTTP echo tools.</p>
             <span class="cat-cta">Explore Network →</span>
+          </button>
+          <button type="button" class="cat-card" data-jump-tab="tab-mcp">
+            <div class="cat-card-top">
+              <span class="cat-card-title">MCP Tools</span>
+              <span class="cat-count" id="home-cnt-mcp">Active</span>
+            </div>
+            <p>Free Model Context Protocol servers: GitHub, Playwright, Chrome DevTools, Context7, Filesystem, DBHub, and FastMCP.</p>
+            <span class="cat-cta">Explore MCP →</span>
           </button>
         </div>
       </div>
@@ -1634,6 +1643,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
             <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-converters">Converters</button></li>
             <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-design">Design &amp; Assets</button></li>
             <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-network">Network &amp; Diagnostics</button></li>
+            <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-mcp">MCP Servers &amp; Tools</button></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -2093,6 +2103,16 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
           { id: 'ssl', label: 'SSL & HTTP', sub: 'SSL Labs, headers, httpbin' },
         ],
       },
+      mcp: {
+        title: 'MCP Servers & Tools',
+        desc: 'Free, open-source <strong>Model Context Protocol (MCP)</strong> servers, debuggers, and frameworks — plug directly into Claude, Cursor, OpenCode, and other AI coding agents.',
+        subspaces: [
+          { id: 'all', label: 'All MCP', sub: 'Servers, web tools & SDKs' },
+          { id: 'dev', label: 'Official & Dev', sub: 'Reference, GitHub, Context7, Inspector' },
+          { id: 'web', label: 'Browser & Web', sub: 'Playwright, Chrome DevTools, Fetch' },
+          { id: 'local', label: 'Local & Data', sub: 'Filesystem, DBHub, Supabase, FastMCP' },
+        ],
+      },
     };
     const resState = {
       category: 'hosting',
@@ -2110,7 +2130,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
     function updateHomeCounts() {
       const aiActive = ITEMS.filter(x => x.status !== 'off').length;
       if ($('home-cnt-ai') && aiActive) $('home-cnt-ai').textContent = `${aiActive} tools`;
-      ['hosting', 'database', 'api', 'alerting', 'converters', 'design', 'network'].forEach(cat => {
+      ['hosting', 'database', 'api', 'alerting', 'converters', 'design', 'network', 'mcp'].forEach(cat => {
         const el = $(`home-cnt-${cat}`);
         if (!el) return;
         const cnt = RESOURCES.filter(x => x.category === cat).length;

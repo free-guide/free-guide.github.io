@@ -1,6 +1,6 @@
 # Free Guide
 
-A daily-verified directory of free developer resources organized into tabs: **AI**, **Hosting**, **Database**, **API**, **Alerting**, **Converters**, **Design & Assets**, and **Network**.
+A daily-verified directory of free developer resources organized into tabs: **AI**, **Hosting**, **Database**, **API**, **Alerting**, **Converters**, **Design & Assets**, **Network**, and **MCP**.
 
 - **Live Site:** https://free-guide.github.io/
 - **Daily Check:** Automatically checked every morning at **7:00 AM IST (`01:30 UTC`)**
@@ -20,6 +20,7 @@ Live counts are displayed dynamically on https://free-guide.github.io/ from `dat
 - **Converters** — PDF & docs, image/audio/video tools, and Base64 / JSON / YAML / code encoders
 - **Design & Assets** — Open-source icons, free fonts, color palettes, diagrams, and stock media
 - **Network** — Globalping, multi-region ping/MTR, DNS propagation, MX/SPF/DMARC, SSL Labs, and HTTP echo tools
+- **MCP** — Official reference servers, GitHub/Playwright/Chrome DevTools MCP, Context7, DBHub, Supabase, and FastMCP
 
 ## How Automation Works
 
