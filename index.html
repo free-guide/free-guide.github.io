@@ -984,6 +984,125 @@
       .res-subspaces { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .res-grid { grid-template-columns: minmax(0, 1fr); }
     }
+    /* Home Marketing Landing Page */
+    .home-hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .home-section { padding: 28px 0 6px; }
+    .home-section-head { margin-bottom: 14px; }
+    .home-section-head h2 { margin: 0 0 4px; font-size: 20px; letter-spacing: -0.02em; }
+    .home-section-head p { margin: 0; font-size: 13.5px; color: var(--text-muted); }
+    .cat-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .cat-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      padding: 18px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: var(--text);
+      font: inherit;
+      transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .cat-card:hover {
+      border-color: var(--accent-border);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+    .cat-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; }
+    .cat-card-title { font-size: 16px; font-weight: 700; letter-spacing: -0.015em; }
+    .cat-count {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+      white-space: nowrap;
+    }
+    .cat-card p { margin: 0; font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+    .cat-cta { margin-top: auto; padding-top: 6px; font-size: 12.5px; font-weight: 600; color: var(--accent); }
+    .how-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .how-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      padding: 16px;
+    }
+    .how-num {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .how-card h3 { margin: 0 0 6px; font-size: 14.5px; }
+    .how-card p { margin: 0; font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+    .help-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    .help-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .help-card h3 { margin: 0; font-size: 14px; }
+    .help-card p { margin: 0; font-size: 12.5px; color: var(--text-muted); line-height: 1.45; }
+    .help-card a, .help-link-btn {
+      margin-top: auto;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+    }
+    .help-card a:hover, .help-link-btn:hover { text-decoration: underline; }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr 1fr;
+      gap: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+    .footer-col h4 {
+      margin: 0 0 10px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text);
+    }
+    .footer-col ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 7px; }
+    .footer-col a, .footer-nav-btn {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 12.5px;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: left;
+    }
+    .footer-col a:hover, .footer-nav-btn:hover { color: var(--text); text-decoration: underline; }
+    .footer-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 12px; color: var(--text-subtle); }
+    @media (max-width: 960px) {
+      .cat-grid, .how-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .help-grid, .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .cat-grid, .how-grid, .help-grid, .footer-grid { grid-template-columns: minmax(0, 1fr); }
+    }
   </style>
 </head>
 <body>
@@ -991,26 +1110,25 @@
   <!-- Header -->
   <header class="topbar">
     <div class="container topbar-inner">
-      <a href="#top" class="brand">
+      <a href="#top" class="brand" id="brand-home">
         <span class="brand-mark" aria-hidden="true">{}</span>
         <span>Free Guide</span>
       </a>
 
-      <nav class="nav-tabs" role="tablist" aria-label="Main sections">
-        <button class="nav-tab" role="tab" id="tab-directory" aria-selected="true" data-panel="panel-directory">AI</button>
+      <nav class="nav-tabs" role="tablist" aria-label="Resource categories">
+        <button class="nav-tab" role="tab" id="tab-home" aria-selected="true" data-panel="panel-home">Home</button>
+        <button class="nav-tab" role="tab" id="tab-directory" aria-selected="false" data-panel="panel-directory">AI</button>
         <button class="nav-tab" role="tab" id="tab-hosting" aria-selected="false" data-panel="panel-resources" data-category="hosting">Hosting</button>
         <button class="nav-tab" role="tab" id="tab-database" aria-selected="false" data-panel="panel-resources" data-category="database">Database</button>
         <button class="nav-tab" role="tab" id="tab-api" aria-selected="false" data-panel="panel-resources" data-category="api">API</button>
         <button class="nav-tab" role="tab" id="tab-alerting" aria-selected="false" data-panel="panel-resources" data-category="alerting">Alerting</button>
         <button class="nav-tab" role="tab" id="tab-converters" aria-selected="false" data-panel="panel-resources" data-category="converters">Converters</button>
-        <button class="nav-tab" role="tab" id="tab-changelog" aria-selected="false" data-panel="panel-changelog">Changelog</button>
-        <button class="nav-tab" role="tab" id="tab-submit" aria-selected="false" data-panel="panel-submit">Submit Guide</button>
       </nav>
 
       <div class="topbar-actions">
-        <a class="btn-ghost" href="https://github.com/free-guide/free-guide.github.io/issues/new?template=submit-resource.yml" target="_blank" rel="noopener noreferrer">
-          <span>+ <span class="hide-sm">Submit Resource</span></span>
-        </a>
+        <button class="btn-ghost" type="button" id="top-submit-btn">
+          <span>+ <span class="hide-sm">Submit Tool</span></span>
+        </button>
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode">
           <svg id="theme-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"></svg>
         </button>
@@ -1018,24 +1136,28 @@
     </div>
   </header>
 
-  <!-- Hero + Level 1 Space Switcher -->
+  <!-- Hero + Level 1 Space Switcher (AI only) -->
   <section class="hero" id="top">
     <div class="container">
       <div class="hero-top">
         <div class="hero-copy">
-          <h1>Free Guide</h1>
-          <p>Daily-verified directory of free developer resources. Currently featuring <strong>AI</strong> — <strong>Free APIs</strong> you call from code and <strong>Terminal &amp; CLI Tools</strong> you run locally — with <strong>Hosting</strong>, <strong>Database</strong>, <strong>API</strong>, <strong>Alerting</strong>, and <strong>Converters</strong> tabs live above.</p>
+          <h1>Free Developer Tools, Verified Daily.</h1>
+          <p>Skip dead links, surprise credit-card gates, and expired free tiers. Free Guide is an open-source, daily-verified directory of free resources for developers — official links and install commands only.</p>
+          <div class="home-hero-actions" id="home-hero-actions">
+            <a href="#home-categories" class="btn-primary" style="text-decoration:none;height:38px;padding:0 16px;">Explore Free Tools →</a>
+            <button type="button" class="btn-ghost" id="hero-submit-btn" style="height:38px;padding:0 15px;">Submit a Free Resource</button>
+          </div>
           <div class="meta-strip">
             <span class="meta-pill">Last verified: <strong id="meta-last-run">Loading…</strong></span>
             <span class="meta-pill">Daily check: <code>01:30 UTC</code> (7:00 AM IST)</span>
             <span class="meta-pill" id="meta-openrouter-free" hidden></span>
-            <span class="meta-pill">Official links &amp; install commands only</span>
+            <span class="meta-pill">Official links only · MIT Open Source</span>
           </div>
         </div>
       </div>
 
-      <!-- Level 1: Primary Access Spaces -->
-      <div class="spaces-grid" id="spaces-grid" role="tablist" aria-label="Browse by access type">
+      <!-- Level 1: Primary Access Spaces (shown only on AI tab) -->
+      <div class="spaces-grid" id="spaces-grid" role="tablist" aria-label="Browse by access type" hidden>
         <button type="button" class="space-card active" data-space="all" role="tab" aria-selected="true">
           <div class="space-card-top">
             <span class="space-title">All Active</span>
@@ -1070,8 +1192,129 @@
 
   <main class="container">
 
-    <!-- PANEL 1: Directory -->
-    <section id="panel-directory" class="panel" role="tabpanel" aria-labelledby="tab-directory">
+    <!-- PANEL 0: Home Marketing Landing Page (Default) -->
+    <section id="panel-home" class="panel" role="tabpanel" aria-labelledby="tab-home">
+      <div class="home-section" id="home-categories">
+        <div class="home-section-head">
+          <h2>Browse by Category</h2>
+          <p>Jump straight into the free stack you need today — live counts update automatically from our data files.</p>
+        </div>
+        <div class="cat-grid">
+          <button type="button" class="cat-card" data-jump-tab="tab-directory">
+            <div class="cat-card-top">
+              <span class="cat-card-title">AI</span>
+              <span class="cat-count" id="home-cnt-ai">Active</span>
+            </div>
+            <p>Free AI APIs, coding CLI agents, offline local models, Indic/speech tools, and retired-tier warnings.</p>
+            <span class="cat-cta">Explore AI →</span>
+          </button>
+          <button type="button" class="cat-card" data-jump-tab="tab-hosting">
+            <div class="cat-card-top">
+              <span class="cat-card-title">Hosting &amp; Cloud</span>
+              <span class="cat-count" id="home-cnt-hosting">Active</span>
+            </div>
+            <p>Static &amp; frontend hosts, backend PaaS containers, and Always Free cloud VMs with card requirements flagged.</p>
+            <span class="cat-cta">Explore Hosting →</span>
+          </button>
+          <button type="button" class="cat-card" data-jump-tab="tab-database">
+            <div class="cat-card-top">
+              <span class="cat-card-title">Database</span>
+              <span class="cat-count" id="home-cnt-database">Active</span>
+            </div>
+            <p>Serverless Postgres, edge SQLite, NoSQL clusters, Redis caches, object storage, and self-hostable BaaS.</p>
+            <span class="cat-cta">Explore Database →</span>
+          </button>
+          <button type="button" class="cat-card" data-jump-tab="tab-api">
+            <div class="cat-card-top">
+              <span class="cat-card-title">API &amp; Dev Utilities</span>
+              <span class="cat-count" id="home-cnt-api">Active</span>
+            </div>
+            <p>Open-source API clients, localhost tunnels, webhook inspectors, drop-in auth, regex, JWT, and cron tools.</p>
+            <span class="cat-cta">Explore API →</span>
+          </button>
+          <button type="button" class="cat-card" data-jump-tab="tab-alerting">
+            <div class="cat-card-top">
+              <span class="cat-card-title">Alerting &amp; Bots</span>
+              <span class="cat-count" id="home-cnt-alerting">Active</span>
+            </div>
+            <p>Transactional email APIs, Telegram Bot API, ntfy.sh, Discord webhooks, uptime checks, and error tracking.</p>
+            <span class="cat-cta">Explore Alerting →</span>
+          </button>
+          <button type="button" class="cat-card" data-jump-tab="tab-converters">
+            <div class="cat-card-top">
+              <span class="cat-card-title">Converters</span>
+              <span class="cat-count" id="home-cnt-converters">Active</span>
+            </div>
+            <p>Free PDF, image, audio/video, Base64, JSON/YAML, and code converters — mostly client-side or offline CLI.</p>
+            <span class="cat-cta">Explore Converters →</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="home-section">
+        <div class="home-section-head">
+          <h2>How Free Guide Works</h2>
+          <p>Built to stay trustworthy instead of turning into a stale list of broken links.</p>
+        </div>
+        <div class="how-grid">
+          <div class="how-card">
+            <div class="how-num">01 · TRUST</div>
+            <h3>Official Links Only</h3>
+            <p>Every card links straight to the provider's signup console, pricing docs, or open-source repo. No leaked or shared keys.</p>
+          </div>
+          <div class="how-card">
+            <div class="how-num">02 · AUTOMATION</div>
+            <h3>Verified Every Morning</h3>
+            <p>A single GitHub Actions pipeline checks links, versions, and OpenRouter <code>:free</code> models daily at <strong>7:00 AM IST</strong>.</p>
+          </div>
+          <div class="how-card">
+            <div class="how-num">03 · OPEN SOURCE</div>
+            <h3>MIT Licensed &amp; Community Driven</h3>
+            <p>Add new tools or flag quota cuts with our copy-ready issue format — approved submissions publish automatically.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-section" id="home-changelog">
+        <div class="section-card">
+          <h2>Recent Changelog</h2>
+          <p>Latest additions, tier changes, and retired free APIs — updated automatically as the directory evolves.</p>
+          <div id="changelog-list"></div>
+        </div>
+      </div>
+
+      <div class="home-section" id="home-help">
+        <div class="home-section-head">
+          <h2>Help, Contribute &amp; Raise a Concern</h2>
+          <p>Everything you need to add a tool, fix an outdated limit, or contact us about a listing.</p>
+        </div>
+        <div class="help-grid">
+          <div class="help-card">
+            <h3>Submit a Free Tool</h3>
+            <p>Use our interactive builder or copy-ready <code>[Add]</code> format so our daily bot can process it automatically.</p>
+            <button type="button" class="help-link-btn" data-jump-panel="panel-submit">Open Submit Guide →</button>
+          </div>
+          <div class="help-card">
+            <h3>How to Contribute</h3>
+            <p>Read our MIT contribution guidelines and exact issue format before opening a submission or PR.</p>
+            <a href="https://github.com/free-guide/free-guide.github.io/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Read CONTRIBUTING.md ↗</a>
+          </div>
+          <div class="help-card">
+            <h3>Report a Change</h3>
+            <p>Spotted a quota cut, sudden credit-card gate, or shut-down free tier? Flag it for quick review.</p>
+            <a href="https://github.com/free-guide/free-guide.github.io/issues/new?template=report-change.yml" target="_blank" rel="noopener noreferrer">Open [Change] Issue ↗</a>
+          </div>
+          <div class="help-card">
+            <h3>Raise a Concern / Takedown</h3>
+            <p>Have a licensing question, attribution update, or removal request? Open an issue anytime.</p>
+            <a href="https://github.com/free-guide/free-guide.github.io/issues/new" target="_blank" rel="noopener noreferrer">Raise an Issue ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 1: AI Directory -->
+    <section id="panel-directory" class="panel" role="tabpanel" aria-labelledby="tab-directory" hidden>
 
       <!-- Level 2: Dynamic Modality / Capability Tabs -->
       <div class="modality-section" id="modality-section">
@@ -1173,17 +1416,8 @@
       </div>
     </section>
 
-    <!-- PANEL 2: Changelog -->
-    <section id="panel-changelog" class="panel" role="tabpanel" aria-labelledby="tab-changelog" hidden>
-      <div class="section-card">
-        <h2>Recent Additions &amp; Tier Changes</h2>
-        <p>Tracks newly added free resources, quota changes, and retired tiers — updated automatically as the directory changes.</p>
-        <div id="changelog-list"></div>
-      </div>
-    </section>
-
     <!-- PANEL 3: Submit Guide -->
-    <section id="panel-submit" class="panel" role="tabpanel" aria-labelledby="tab-submit" hidden>
+    <section id="panel-submit" class="panel" role="tabpanel" hidden>
       <div class="section-card">
         <h2>How to Open an Issue or Add a Tool</h2>
         <p>Use the exact format below so our daily pipeline (<code>scripts/triage_issues.py</code>) can automatically check, approve, and publish additions to this site at <strong>7:00 AM IST</strong>.</p>
@@ -1362,13 +1596,49 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
   </div>
 
   <footer>
-    <div class="container footer-inner">
-      <div>Free Guide — Official links &amp; install commands only. Not affiliated with listed providers; all trademarks belong to their respective owners. Verify current limits &amp; Terms of Service in each console.</div>
-      <div class="footer-links">
-        <a href="https://github.com/free-guide/free-guide.github.io/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>
-        <a href="https://github.com/free-guide/free-guide.github.io/blob/main/NOTICE.md" target="_blank" rel="noopener noreferrer">Attribution &amp; Notice</a>
-        <a href="https://github.com/free-guide/free-guide.github.io" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
-        <a href="https://github.com/free-guide/free-guide.github.io/issues/new" target="_blank" rel="noopener noreferrer">Submit / Takedown</a>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Free Guide</h4>
+          <p style="margin:0;font-size:12.5px;color:var(--text-muted);line-height:1.5;">
+            Daily-verified directory of free developer tools — official links &amp; install commands only. Not affiliated with listed providers; all trademarks belong to their respective owners.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-directory">AI (APIs &amp; CLI)</button></li>
+            <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-hosting">Hosting &amp; Cloud</button></li>
+            <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-database">Database &amp; Storage</button></li>
+            <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-api">API &amp; Dev Utilities</button></li>
+            <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-alerting">Alerting &amp; Bots</button></li>
+            <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-converters">Converters</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Help &amp; Contribute</h4>
+          <ul>
+            <li><button type="button" class="footer-nav-btn" data-jump-panel="panel-submit">Submit Guide (Builder)</button></li>
+            <li><a href="https://github.com/free-guide/free-guide.github.io/blob/main/ISSUE_GUIDE.md" target="_blank" rel="noopener noreferrer">How to Open an Issue ↗</a></li>
+            <li><a href="https://github.com/free-guide/free-guide.github.io/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">How to Contribute ↗</a></li>
+            <li><a href="https://github.com/free-guide/free-guide.github.io/issues/new?template=submit-resource.yml" target="_blank" rel="noopener noreferrer">Submit a Tool ([Add]) ↗</a></li>
+            <li><a href="https://github.com/free-guide/free-guide.github.io/issues/new?template=report-change.yml" target="_blank" rel="noopener noreferrer">Report a Change ([Change]) ↗</a></li>
+            <li><a href="https://github.com/free-guide/free-guide.github.io/issues/new" target="_blank" rel="noopener noreferrer">Raise a Concern / Takedown ↗</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Project &amp; Legal</h4>
+          <ul>
+            <li><button type="button" class="footer-nav-btn" id="footer-changelog-btn">Recent Changelog</button></li>
+            <li><a href="https://github.com/free-guide/free-guide.github.io" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a></li>
+            <li><a href="https://github.com/free-guide/free-guide.github.io/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License ↗</a></li>
+            <li><a href="https://github.com/free-guide/free-guide.github.io/blob/main/NOTICE.md" target="_blank" rel="noopener noreferrer">Attribution &amp; Notice ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Free Guide · Licensed under MIT</span>
+        <span>Always verify current limits &amp; Terms of Service directly in each provider's console.</span>
       </div>
     </div>
   </footer>
@@ -1796,20 +2066,51 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
       }[ch]));
     }
 
+    function updateHomeCounts() {
+      const aiActive = ITEMS.filter(x => x.status !== 'off').length;
+      if ($('home-cnt-ai') && aiActive) $('home-cnt-ai').textContent = `${aiActive} tools`;
+      ['hosting', 'database', 'api', 'alerting', 'converters'].forEach(cat => {
+        const el = $(`home-cnt-${cat}`);
+        if (!el) return;
+        const cnt = RESOURCES.filter(x => x.category === cat).length;
+        if (cnt) el.textContent = `${cnt} tools`;
+      });
+    }
+
     function setHeroForTab(tab) {
       const h1 = document.querySelector('.hero h1');
       const hp = document.querySelector('.hero-copy p');
       const spacesGrid = $('spaces-grid');
-      if (tab.dataset.category && CATEGORY_META[tab.dataset.category]) {
+      const heroActions = $('home-hero-actions');
+      if (tab && tab.dataset && tab.dataset.category && CATEGORY_META[tab.dataset.category]) {
         const meta = CATEGORY_META[tab.dataset.category];
         h1.textContent = meta.title;
         hp.innerHTML = meta.desc;
         spacesGrid.hidden = true;
+        heroActions.hidden = true;
+      } else if (tab && tab.id === 'tab-directory') {
+        h1.textContent = 'AI APIs & Terminal Tools';
+        hp.innerHTML = 'Daily-verified <strong>Free APIs</strong> you call from code, <strong>Terminal &amp; CLI Tools</strong> you run locally, and <strong>Changed &amp; Retired</strong> warnings.';
+        spacesGrid.hidden = false;
+        heroActions.hidden = true;
+      } else if (tab && tab.id === 'submit-panel-virtual') {
+        h1.textContent = 'Submit a Resource';
+        hp.innerHTML = 'Use the exact auto-parseable format below so our daily pipeline can check and publish approved additions automatically.';
+        spacesGrid.hidden = true;
+        heroActions.hidden = true;
       } else {
-        h1.textContent = 'Free Guide';
-        hp.innerHTML = 'Daily-verified directory of free developer resources. Currently featuring <strong>AI</strong> — <strong>Free APIs</strong> you call from code and <strong>Terminal &amp; CLI Tools</strong> you run locally — with <strong>Hosting</strong>, <strong>Database</strong>, <strong>API</strong>, <strong>Alerting</strong>, and <strong>Converters</strong> tabs live above.';
-        spacesGrid.hidden = tab.id !== 'tab-directory';
+        h1.textContent = 'Free Developer Tools, Verified Daily.';
+        hp.innerHTML = 'Skip dead links, surprise credit-card gates, and expired free tiers. Free Guide is an open-source, daily-verified directory of free resources for developers — official links and install commands only.';
+        spacesGrid.hidden = true;
+        heroActions.hidden = false;
       }
+    }
+
+    function openStandalonePanel(panelId) {
+      document.querySelectorAll('.nav-tab').forEach(t => t.setAttribute('aria-selected', 'false'));
+      document.querySelectorAll('.panel').forEach(p => p.hidden = p.id !== panelId);
+      setHeroForTab(panelId === 'panel-submit' ? { id: 'submit-panel-virtual' } : null);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function renderResources() {
@@ -1941,6 +2242,34 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
           renderResources();
         }
       };
+    });
+
+    /* Home / Footer navigation shortcuts */
+    $('brand-home').onclick = e => {
+      e.preventDefault();
+      $('tab-home').click();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+    $('top-submit-btn').onclick = () => openStandalonePanel('panel-submit');
+    $('hero-submit-btn').onclick = () => openStandalonePanel('panel-submit');
+    $('footer-changelog-btn').onclick = () => {
+      $('tab-home').click();
+      setTimeout(() => {
+        const el = $('home-changelog');
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 30);
+    };
+    document.querySelectorAll('[data-jump-tab]').forEach(btn => {
+      btn.onclick = () => {
+        const target = $(btn.dataset.jumpTab);
+        if (target) {
+          target.click();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      };
+    });
+    document.querySelectorAll('[data-jump-panel]').forEach(btn => {
+      btn.onclick = () => openStandalonePanel(btn.dataset.jumpPanel);
     });
 
     document.querySelectorAll('.space-card').forEach(card => {
@@ -2124,6 +2453,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
 
     function renderAiDirectory() {
       updateSpaceCounts();
+      updateHomeCounts();
       renderModalityBar();
       renderResults();
     }
@@ -2144,6 +2474,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
       if (resJson) {
         RESOURCES = resJson;
         safeWriteCache('fg-resources-v1', resJson);
+        updateHomeCounts();
         if (!$('panel-resources').hidden) renderResources();
       }
       if (logJson) {
@@ -2157,12 +2488,14 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
       const cachedItems = safeReadCache('fg-items-v1');
       const cachedStatus = safeReadCache('fg-status-v1');
       const cachedResources = safeReadCache('fg-resources-v1');
+      if (Array.isArray(cachedResources) && cachedResources.length) RESOURCES = cachedResources;
       if (Array.isArray(cachedItems) && cachedItems.length) {
         ITEMS = cachedItems;
         renderAiDirectory();
+      } else {
+        updateHomeCounts();
       }
       if (cachedStatus) applyStatusData(cachedStatus);
-      if (Array.isArray(cachedResources) && cachedResources.length) RESOURCES = cachedResources;
 
       try {
         const itemsRes = await fetch('./data/items.json');
