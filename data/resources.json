@@ -4,7 +4,10 @@
     "category": "hosting",
     "subspace": "static",
     "name": "Cloudflare Pages",
-    "badges": ["Unlimited Bandwidth", "Free SSL"],
+    "badges": [
+      "Unlimited Bandwidth",
+      "Free SSL"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -20,7 +23,10 @@
     "category": "hosting",
     "subspace": "static",
     "name": "GitHub Pages",
-    "badges": ["Custom Domain", "Free SSL"],
+    "badges": [
+      "Custom Domain",
+      "Free SSL"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -36,7 +42,10 @@
     "category": "hosting",
     "subspace": "static",
     "name": "Vercel (Hobby)",
-    "badges": ["Next.js / Vite", "Edge Network"],
+    "badges": [
+      "Next.js / Vite",
+      "Edge Network"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -52,7 +61,10 @@
     "category": "hosting",
     "subspace": "static",
     "name": "Netlify (Starter)",
-    "badges": ["Git Deploys", "Forms & Edge"],
+    "badges": [
+      "Git Deploys",
+      "Forms & Edge"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -68,7 +80,10 @@
     "category": "hosting",
     "subspace": "static",
     "name": "Surge.sh",
-    "badges": ["CLI Deploy", "Fast Static"],
+    "badges": [
+      "CLI Deploy",
+      "Fast Static"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -84,7 +99,10 @@
     "category": "hosting",
     "subspace": "paas",
     "name": "Render (Free)",
-    "badges": ["Web Services", "Docker"],
+    "badges": [
+      "Web Services",
+      "Docker"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -100,7 +118,10 @@
     "category": "hosting",
     "subspace": "paas",
     "name": "Koyeb (Hobby)",
-    "badges": ["Containers", "Scale-to-Zero"],
+    "badges": [
+      "Containers",
+      "Scale-to-Zero"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -116,7 +137,10 @@
     "category": "hosting",
     "subspace": "paas",
     "name": "Back4App (Containers)",
-    "badges": ["Docker PaaS", "Parse BaaS"],
+    "badges": [
+      "Docker PaaS",
+      "Parse BaaS"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -132,7 +156,10 @@
     "category": "hosting",
     "subspace": "cloud",
     "name": "Oracle Cloud Always Free",
-    "badges": ["4 OCPU ARM", "24 GB RAM"],
+    "badges": [
+      "4 OCPU ARM",
+      "24 GB RAM"
+    ],
     "noCard": false,
     "recurring": true,
     "openSource": false,
@@ -148,7 +175,10 @@
     "category": "hosting",
     "subspace": "cloud",
     "name": "Google Cloud Always Free",
-    "badges": ["Cloud Run", "e2-micro VM"],
+    "badges": [
+      "Cloud Run",
+      "e2-micro VM"
+    ],
     "noCard": false,
     "recurring": true,
     "openSource": false,
@@ -164,7 +194,10 @@
     "category": "hosting",
     "subspace": "cloud",
     "name": "AWS Free Tier (Lambda / S3)",
-    "badges": ["Always Free", "1M Lambda"],
+    "badges": [
+      "Always Free",
+      "1M Lambda"
+    ],
     "noCard": false,
     "recurring": true,
     "openSource": false,
@@ -180,7 +213,10 @@
     "category": "hosting",
     "subspace": "cloud",
     "name": "Microsoft Azure Free",
-    "badges": ["Container Apps", "Static Web Apps"],
+    "badges": [
+      "Container Apps",
+      "Static Web Apps"
+    ],
     "noCard": false,
     "recurring": true,
     "openSource": false,
@@ -191,13 +227,15 @@
     "url": "https://azure.microsoft.com/en-us/pricing/free-services/",
     "docsUrl": "https://learn.microsoft.com/en-us/azure/"
   },
-
   {
     "id": "supabase",
     "category": "database",
     "subspace": "sql",
     "name": "Supabase",
-    "badges": ["Postgres", "Auth + Storage"],
+    "badges": [
+      "Postgres",
+      "Auth + Storage"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -213,7 +251,10 @@
     "category": "database",
     "subspace": "sql",
     "name": "Neon",
-    "badges": ["Serverless Postgres", "DB Branching"],
+    "badges": [
+      "Serverless Postgres",
+      "DB Branching"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -229,7 +270,10 @@
     "category": "database",
     "subspace": "sql",
     "name": "Turso",
-    "badges": ["Edge SQLite", "libSQL"],
+    "badges": [
+      "Edge SQLite",
+      "libSQL"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -245,7 +289,10 @@
     "category": "database",
     "subspace": "sql",
     "name": "Cloudflare D1",
-    "badges": ["Edge SQLite", "Workers Native"],
+    "badges": [
+      "Edge SQLite",
+      "Workers Native"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -261,7 +308,10 @@
     "category": "database",
     "subspace": "nosql",
     "name": "MongoDB Atlas (M0)",
-    "badges": ["Document DB", "No Card"],
+    "badges": [
+      "Document DB",
+      "No Card"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -277,7 +327,10 @@
     "category": "database",
     "subspace": "nosql",
     "name": "Upstash Redis",
-    "badges": ["Serverless Redis", "HTTP REST"],
+    "badges": [
+      "Serverless Redis",
+      "HTTP REST"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -293,7 +346,10 @@
     "category": "database",
     "subspace": "nosql",
     "name": "Cloudflare Workers KV",
-    "badges": ["Key-Value", "Global Edge"],
+    "badges": [
+      "Key-Value",
+      "Global Edge"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -309,7 +365,10 @@
     "category": "database",
     "subspace": "nosql",
     "name": "Firebase Firestore (Spark)",
-    "badges": ["NoSQL + Auth", "Realtime"],
+    "badges": [
+      "NoSQL + Auth",
+      "Realtime"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -325,7 +384,10 @@
     "category": "database",
     "subspace": "storage",
     "name": "Cloudflare R2",
-    "badges": ["S3-Compatible", "Zero Egress"],
+    "badges": [
+      "S3-Compatible",
+      "Zero Egress"
+    ],
     "noCard": false,
     "recurring": true,
     "openSource": false,
@@ -341,7 +403,10 @@
     "category": "database",
     "subspace": "storage",
     "name": "Appwrite",
-    "badges": ["Open Source BaaS", "Self-Host"],
+    "badges": [
+      "Open Source BaaS",
+      "Self-Host"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -357,7 +422,10 @@
     "category": "database",
     "subspace": "storage",
     "name": "PocketBase",
-    "badges": ["Single Binary", "SQLite + Auth"],
+    "badges": [
+      "Single Binary",
+      "SQLite + Auth"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -368,13 +436,15 @@
     "url": "https://pocketbase.io/",
     "docsUrl": "https://pocketbase.io/docs/"
   },
-
   {
     "id": "hoppscotch",
     "category": "api",
     "subspace": "clients",
     "name": "Hoppscotch",
-    "badges": ["Open Source", "Web & Desktop"],
+    "badges": [
+      "Open Source",
+      "Web & Desktop"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -390,7 +460,10 @@
     "category": "api",
     "subspace": "clients",
     "name": "Bruno",
-    "badges": ["Git-Friendly", "Offline First"],
+    "badges": [
+      "Git-Friendly",
+      "Offline First"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -406,7 +479,10 @@
     "category": "api",
     "subspace": "tunnels",
     "name": "Cloudflare Tunnel (cloudflared)",
-    "badges": ["Zero Config", "Free HTTPS"],
+    "badges": [
+      "Zero Config",
+      "Free HTTPS"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -422,7 +498,10 @@
     "category": "api",
     "subspace": "tunnels",
     "name": "ngrok (Free Tier)",
-    "badges": ["Static Domain", "Inspector"],
+    "badges": [
+      "Static Domain",
+      "Inspector"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -438,7 +517,10 @@
     "category": "api",
     "subspace": "tunnels",
     "name": "webhook.site",
-    "badges": ["Instant URL", "No Signup"],
+    "badges": [
+      "Instant URL",
+      "No Signup"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -454,7 +536,10 @@
     "category": "api",
     "subspace": "tunnels",
     "name": "Beeceptor",
-    "badges": ["Mock API", "Webhook Spy"],
+    "badges": [
+      "Mock API",
+      "Webhook Spy"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -470,7 +555,10 @@
     "category": "api",
     "subspace": "utilities",
     "name": "Clerk (Free Tier)",
-    "badges": ["Drop-in Auth", "10k MAU"],
+    "badges": [
+      "Drop-in Auth",
+      "10k MAU"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -486,7 +574,10 @@
     "category": "api",
     "subspace": "utilities",
     "name": "Regex101",
-    "badges": ["Debugger", "No Signup"],
+    "badges": [
+      "Debugger",
+      "No Signup"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -502,7 +593,10 @@
     "category": "api",
     "subspace": "utilities",
     "name": "JWT.io",
-    "badges": ["Token Decoder", "Client-Side"],
+    "badges": [
+      "Token Decoder",
+      "Client-Side"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -518,7 +612,10 @@
     "category": "api",
     "subspace": "utilities",
     "name": "Crontab.guru",
-    "badges": ["Cron Editor", "No Signup"],
+    "badges": [
+      "Cron Editor",
+      "No Signup"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -529,13 +626,15 @@
     "url": "https://crontab.guru/",
     "docsUrl": "https://crontab.guru/examples.html"
   },
-
   {
     "id": "resend",
     "category": "alerting",
     "subspace": "email",
     "name": "Resend",
-    "badges": ["Email API", "3k/month"],
+    "badges": [
+      "Email API",
+      "3k/month"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -553,7 +652,10 @@
     "category": "alerting",
     "subspace": "email",
     "name": "Brevo (SMTP & API)",
-    "badges": ["300/day", "SMTP Free"],
+    "badges": [
+      "300/day",
+      "SMTP Free"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -569,7 +671,10 @@
     "category": "alerting",
     "subspace": "email",
     "name": "Mailtrap (Email Sandbox)",
-    "badges": ["SMTP Testing", "1k/month"],
+    "badges": [
+      "SMTP Testing",
+      "1k/month"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -585,7 +690,10 @@
     "category": "alerting",
     "subspace": "bots",
     "name": "Telegram Bot API",
-    "badges": ["Zero Cost", "Instant Push"],
+    "badges": [
+      "Zero Cost",
+      "Instant Push"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -603,7 +711,10 @@
     "category": "alerting",
     "subspace": "bots",
     "name": "ntfy.sh",
-    "badges": ["No Signup", "Mobile Push"],
+    "badges": [
+      "No Signup",
+      "Mobile Push"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -621,7 +732,10 @@
     "category": "alerting",
     "subspace": "bots",
     "name": "Discord Webhooks",
-    "badges": ["No Bot Code", "JSON Embeds"],
+    "badges": [
+      "No Bot Code",
+      "JSON Embeds"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -639,7 +753,10 @@
     "category": "alerting",
     "subspace": "bots",
     "name": "Gotify",
-    "badges": ["Self-Hosted", "Open Source"],
+    "badges": [
+      "Self-Hosted",
+      "Open Source"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -655,7 +772,10 @@
     "category": "alerting",
     "subspace": "monitoring",
     "name": "UptimeRobot",
-    "badges": ["50 Monitors", "5-Min Check"],
+    "badges": [
+      "50 Monitors",
+      "5-Min Check"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -671,7 +791,10 @@
     "category": "alerting",
     "subspace": "monitoring",
     "name": "Better Stack (Uptime)",
-    "badges": ["Status Page", "10 Monitors"],
+    "badges": [
+      "Status Page",
+      "10 Monitors"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -687,7 +810,10 @@
     "category": "alerting",
     "subspace": "monitoring",
     "name": "Sentry (Developer)",
-    "badges": ["Error Tracking", "5k Events/mo"],
+    "badges": [
+      "Error Tracking",
+      "5k Events/mo"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -703,7 +829,10 @@
     "category": "alerting",
     "subspace": "monitoring",
     "name": "Healthchecks.io",
-    "badges": ["Cron Monitor", "20 Checks"],
+    "badges": [
+      "Cron Monitor",
+      "20 Checks"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -714,13 +843,15 @@
     "url": "https://healthchecks.io/pricing/",
     "docsUrl": "https://healthchecks.io/docs/"
   },
-
   {
     "id": "stirling-pdf",
     "category": "converters",
     "subspace": "pdf",
     "name": "Stirling-PDF",
-    "badges": ["Open Source", "50+ PDF Tools"],
+    "badges": [
+      "Open Source",
+      "50+ PDF Tools"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -736,7 +867,10 @@
     "category": "converters",
     "subspace": "pdf",
     "name": "PDF24 Tools",
-    "badges": ["No Watermark", "Offline App"],
+    "badges": [
+      "No Watermark",
+      "Offline App"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -752,7 +886,10 @@
     "category": "converters",
     "subspace": "pdf",
     "name": "Pandoc",
-    "badges": ["Universal CLI", "MD ↔ DOCX/PDF"],
+    "badges": [
+      "Universal CLI",
+      "MD ↔ DOCX/PDF"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -770,7 +907,10 @@
     "category": "converters",
     "subspace": "pdf",
     "name": "LibreOffice (Headless CLI)",
-    "badges": ["Offline", "Office → PDF"],
+    "badges": [
+      "Offline",
+      "Office → PDF"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -788,7 +928,10 @@
     "category": "converters",
     "subspace": "media",
     "name": "Squoosh",
-    "badges": ["WebP / AVIF", "Client-Side"],
+    "badges": [
+      "WebP / AVIF",
+      "Client-Side"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -804,7 +947,10 @@
     "category": "converters",
     "subspace": "media",
     "name": "SVGOMG",
-    "badges": ["SVG Optimizer", "Client-Side"],
+    "badges": [
+      "SVG Optimizer",
+      "Client-Side"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -820,7 +966,10 @@
     "category": "converters",
     "subspace": "media",
     "name": "ImageMagick",
-    "badges": ["Batch CLI", "200+ Formats"],
+    "badges": [
+      "Batch CLI",
+      "200+ Formats"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -838,7 +987,10 @@
     "category": "converters",
     "subspace": "media",
     "name": "FFmpeg",
-    "badges": ["Audio & Video", "Offline CLI"],
+    "badges": [
+      "Audio & Video",
+      "Offline CLI"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -856,7 +1008,10 @@
     "category": "converters",
     "subspace": "media",
     "name": "HandBrake",
-    "badges": ["Video GUI/CLI", "Presets"],
+    "badges": [
+      "Video GUI/CLI",
+      "Presets"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -872,7 +1027,10 @@
     "category": "converters",
     "subspace": "data",
     "name": "CyberChef",
-    "badges": ["Base64 / Hex", "Client-Side"],
+    "badges": [
+      "Base64 / Hex",
+      "Client-Side"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -888,7 +1046,10 @@
     "category": "converters",
     "subspace": "data",
     "name": "IT-Tools",
-    "badges": ["Base64 / YAML", "No Signup"],
+    "badges": [
+      "Base64 / YAML",
+      "No Signup"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -904,7 +1065,10 @@
     "category": "converters",
     "subspace": "data",
     "name": "Transform.tools",
-    "badges": ["Code & JSON", "Client-Side"],
+    "badges": [
+      "Code & JSON",
+      "Client-Side"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -915,13 +1079,15 @@
     "url": "https://transform.tools/",
     "docsUrl": "https://github.com/ritz078/transform"
   },
-
   {
     "id": "lucide-icons",
     "category": "design",
     "subspace": "icons",
     "name": "Lucide Icons",
-    "badges": ["ISC License", "1,500+ Icons"],
+    "badges": [
+      "ISC License",
+      "1,500+ Icons"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -937,7 +1103,10 @@
     "category": "design",
     "subspace": "icons",
     "name": "Tabler Icons",
-    "badges": ["MIT License", "5,000+ SVGs"],
+    "badges": [
+      "MIT License",
+      "5,000+ SVGs"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -953,7 +1122,10 @@
     "category": "design",
     "subspace": "icons",
     "name": "Heroicons",
-    "badges": ["MIT License", "Outline & Solid"],
+    "badges": [
+      "MIT License",
+      "Outline & Solid"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -969,7 +1141,10 @@
     "category": "design",
     "subspace": "icons",
     "name": "unDraw",
-    "badges": ["SVG Illustrations", "No Attribution"],
+    "badges": [
+      "SVG Illustrations",
+      "No Attribution"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -985,7 +1160,10 @@
     "category": "design",
     "subspace": "fonts",
     "name": "Google Fonts",
-    "badges": ["OFL / Open Source", "1,600+ Fonts"],
+    "badges": [
+      "OFL / Open Source",
+      "1,600+ Fonts"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1001,7 +1179,10 @@
     "category": "design",
     "subspace": "fonts",
     "name": "Fontshare",
-    "badges": ["Free Fonts", "Commercial OK"],
+    "badges": [
+      "Free Fonts",
+      "Commercial OK"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -1017,7 +1198,10 @@
     "category": "design",
     "subspace": "fonts",
     "name": "Coolors",
-    "badges": ["Palette Generator", "Contrast Check"],
+    "badges": [
+      "Palette Generator",
+      "Contrast Check"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -1033,7 +1217,10 @@
     "category": "design",
     "subspace": "fonts",
     "name": "Realtime Colors",
-    "badges": ["Live Preview", "Open Source"],
+    "badges": [
+      "Live Preview",
+      "Open Source"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1049,7 +1236,10 @@
     "category": "design",
     "subspace": "stock",
     "name": "Excalidraw",
-    "badges": ["MIT License", "Wireframes"],
+    "badges": [
+      "MIT License",
+      "Wireframes"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1065,7 +1255,10 @@
     "category": "design",
     "subspace": "stock",
     "name": "Mermaid Live Editor",
-    "badges": ["Diagrams as Code", "MIT"],
+    "badges": [
+      "Diagrams as Code",
+      "MIT"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1081,7 +1274,10 @@
     "category": "design",
     "subspace": "stock",
     "name": "Unsplash",
-    "badges": ["Stock Photos", "Free License"],
+    "badges": [
+      "Stock Photos",
+      "Free License"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -1097,7 +1293,10 @@
     "category": "design",
     "subspace": "stock",
     "name": "Pexels",
-    "badges": ["Photos & Video", "No Attribution"],
+    "badges": [
+      "Photos & Video",
+      "No Attribution"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -1108,13 +1307,15 @@
     "url": "https://www.pexels.com/",
     "docsUrl": "https://www.pexels.com/license/"
   },
-
   {
     "id": "globalping",
     "category": "network",
     "subspace": "ping",
     "name": "Globalping",
-    "badges": ["Open Source", "CLI + API"],
+    "badges": [
+      "Open Source",
+      "CLI + API"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1132,7 +1333,10 @@
     "category": "network",
     "subspace": "ping",
     "name": "Ping.pe",
-    "badges": ["No Signup", "Multi-Region"],
+    "badges": [
+      "No Signup",
+      "Multi-Region"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -1148,7 +1352,10 @@
     "category": "network",
     "subspace": "ping",
     "name": "Test-IPv6",
-    "badges": ["IPv6 Ready", "No Signup"],
+    "badges": [
+      "IPv6 Ready",
+      "No Signup"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -1164,7 +1371,10 @@
     "category": "network",
     "subspace": "ping",
     "name": "Fast.com",
-    "badges": ["Ad-Free", "Speed Test"],
+    "badges": [
+      "Ad-Free",
+      "Speed Test"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -1180,7 +1390,10 @@
     "category": "network",
     "subspace": "dns",
     "name": "DNSChecker.org",
-    "badges": ["Propagation", "20+ Locations"],
+    "badges": [
+      "Propagation",
+      "20+ Locations"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -1196,7 +1409,10 @@
     "category": "network",
     "subspace": "dns",
     "name": "MXToolbox",
-    "badges": ["MX / SPF / DMARC", "Blacklists"],
+    "badges": [
+      "MX / SPF / DMARC",
+      "Blacklists"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -1212,7 +1428,10 @@
     "category": "network",
     "subspace": "dns",
     "name": "whatsmydns.net",
-    "badges": ["Global Map", "No Signup"],
+    "badges": [
+      "Global Map",
+      "No Signup"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -1228,7 +1447,10 @@
     "category": "network",
     "subspace": "dns",
     "name": "Hurricane Electric BGP Toolkit",
-    "badges": ["ASN / IP / WHOIS", "No Signup"],
+    "badges": [
+      "ASN / IP / WHOIS",
+      "No Signup"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -1244,7 +1466,10 @@
     "category": "network",
     "subspace": "ssl",
     "name": "SSL Labs Server Test",
-    "badges": ["TLS Grading", "No Signup"],
+    "badges": [
+      "TLS Grading",
+      "No Signup"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -1260,7 +1485,10 @@
     "category": "network",
     "subspace": "ssl",
     "name": "SecurityHeaders.com",
-    "badges": ["HTTP Headers", "Grade A–F"],
+    "badges": [
+      "HTTP Headers",
+      "Grade A–F"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": false,
@@ -1276,7 +1504,10 @@
     "category": "network",
     "subspace": "ssl",
     "name": "httpbin.org",
-    "badges": ["Open Source", "HTTP Testing"],
+    "badges": [
+      "Open Source",
+      "HTTP Testing"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1294,7 +1525,10 @@
     "category": "network",
     "subspace": "ssl",
     "name": "crt.sh (CT Logs)",
-    "badges": ["SSL Audit", "Subdomains"],
+    "badges": [
+      "SSL Audit",
+      "Subdomains"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1305,13 +1539,15 @@
     "url": "https://crt.sh/",
     "docsUrl": "https://crt.sh/"
   },
-
   {
     "id": "mcp-servers",
     "category": "mcp",
     "subspace": "dev",
     "name": "MCP Reference Servers",
-    "badges": ["Official", "Open Source"],
+    "badges": [
+      "Official",
+      "Open Source"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1327,7 +1563,10 @@
     "category": "mcp",
     "subspace": "dev",
     "name": "GitHub MCP Server",
-    "badges": ["Official", "PRs & Issues"],
+    "badges": [
+      "Official",
+      "PRs & Issues"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1343,7 +1582,10 @@
     "category": "mcp",
     "subspace": "dev",
     "name": "Context7 MCP",
-    "badges": ["Live Docs", "Open Source"],
+    "badges": [
+      "Live Docs",
+      "Open Source"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1361,7 +1603,10 @@
     "category": "mcp",
     "subspace": "dev",
     "name": "MCP Inspector",
-    "badges": ["Debugger", "Official"],
+    "badges": [
+      "Debugger",
+      "Official"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1379,7 +1624,10 @@
     "category": "mcp",
     "subspace": "web",
     "name": "Playwright MCP",
-    "badges": ["Microsoft", "Browser Auto"],
+    "badges": [
+      "Microsoft",
+      "Browser Auto"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1397,7 +1645,10 @@
     "category": "mcp",
     "subspace": "web",
     "name": "Chrome DevTools MCP",
-    "badges": ["Official", "Performance"],
+    "badges": [
+      "Official",
+      "Performance"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1413,7 +1664,10 @@
     "category": "mcp",
     "subspace": "web",
     "name": "Fetch MCP Server",
-    "badges": ["Web → Markdown", "No Key"],
+    "badges": [
+      "Web → Markdown",
+      "No Key"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1431,7 +1685,10 @@
     "category": "mcp",
     "subspace": "web",
     "name": "Exa MCP Server",
-    "badges": ["Web Search", "Free Credits"],
+    "badges": [
+      "Web Search",
+      "Free Credits"
+    ],
     "noCard": true,
     "recurring": false,
     "openSource": true,
@@ -1447,7 +1704,10 @@
     "category": "mcp",
     "subspace": "local",
     "name": "Filesystem MCP",
-    "badges": ["Local Files", "No Key"],
+    "badges": [
+      "Local Files",
+      "No Key"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1465,7 +1725,10 @@
     "category": "mcp",
     "subspace": "local",
     "name": "DBHub (Universal DB MCP)",
-    "badges": ["SQL / Postgres", "Open Source"],
+    "badges": [
+      "SQL / Postgres",
+      "Open Source"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1481,7 +1744,10 @@
     "category": "mcp",
     "subspace": "local",
     "name": "Supabase MCP Server",
-    "badges": ["Official", "Postgres + Auth"],
+    "badges": [
+      "Official",
+      "Postgres + Auth"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1497,7 +1763,10 @@
     "category": "mcp",
     "subspace": "local",
     "name": "FastMCP (Python)",
-    "badges": ["Build Servers", "MIT License"],
+    "badges": [
+      "Build Servers",
+      "MIT License"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1515,7 +1784,10 @@
     "category": "mcp",
     "subspace": "dev",
     "name": "punkpeye/awesome-mcp-servers",
-    "badges": ["MIT License", "Top Starred"],
+    "badges": [
+      "MIT License",
+      "Top Starred"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1531,7 +1803,10 @@
     "category": "mcp",
     "subspace": "dev",
     "name": "wong2/awesome-mcp-servers",
-    "badges": ["MIT License", "Curated List"],
+    "badges": [
+      "MIT License",
+      "Curated List"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1547,7 +1822,10 @@
     "category": "mcp",
     "subspace": "local",
     "name": "MCP Python SDK (Official)",
-    "badges": ["Official", "MIT License"],
+    "badges": [
+      "Official",
+      "MIT License"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1565,7 +1843,10 @@
     "category": "mcp",
     "subspace": "local",
     "name": "MCP TypeScript SDK (Official)",
-    "badges": ["Official", "Node / TS"],
+    "badges": [
+      "Official",
+      "Node / TS"
+    ],
     "noCard": true,
     "recurring": true,
     "openSource": true,
@@ -1577,5 +1858,537 @@
     "docsUrl": "https://modelcontextprotocol.io/docs/sdk",
     "snippetLabel": "npm",
     "snippet": "npm install @modelcontextprotocol/sdk zod"
+  },
+  {
+    "id": "serena-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Serena (oraios/serena)",
+    "badges": [
+      "Coding Toolkit",
+      "32k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source MCP coding toolkit adding semantic code retrieval and editing capabilities for AI coding agents.",
+    "freeLimit": "100% free & open source (run locally)",
+    "catch": "Check repository LICENSE file before commercial bundling.",
+    "url": "https://github.com/oraios/serena",
+    "docsUrl": "https://github.com/oraios/serena"
+  },
+  {
+    "id": "n8n-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "n8n MCP",
+    "badges": [
+      "MIT License",
+      "Workflows"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source MCP server enabling AI assistants to build, debug, validate, and test workflows on any n8n instance.",
+    "freeLimit": "100% free & MIT open source (self-host n8n)",
+    "catch": "Requires an n8n instance (self-hosted free or cloud).",
+    "url": "https://github.com/czlonkowski/n8n-mcp",
+    "docsUrl": "https://github.com/czlonkowski/n8n-mcp"
+  },
+  {
+    "id": "figma-context-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Figma Context MCP",
+    "badges": [
+      "MIT License",
+      "UI → Code"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Feeds structured Figma layout metadata directly into AI coding agents so generated UI matches designs accurately.",
+    "freeLimit": "100% free & MIT open source (uses Figma API token)",
+    "catch": "Subject to Figma's personal access token rate limits.",
+    "url": "https://github.com/GLips/Figma-Context-MCP",
+    "docsUrl": "https://github.com/GLips/Figma-Context-MCP"
+  },
+  {
+    "id": "awslabs-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "AWS MCP Servers (awslabs)",
+    "badges": [
+      "Apache-2.0",
+      "Official"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official open-source AWS collection of MCP servers for AWS docs, IaC, Lambda, CDK, and cloud architecture helpers.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Some servers interact with your AWS account (billing/IAM apply).",
+    "url": "https://github.com/awslabs/mcp",
+    "docsUrl": "https://github.com/awslabs/mcp"
+  },
+  {
+    "id": "mcp-atlassian",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Atlassian MCP (Jira & Confluence)",
+    "badges": [
+      "MIT License",
+      "Team Docs"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source MCP server to search, read, and manage Confluence pages and Jira issues from AI assistants.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Requires an Atlassian account/API token; Free tier available for small teams.",
+    "url": "https://github.com/sooperset/mcp-atlassian",
+    "docsUrl": "https://github.com/sooperset/mcp-atlassian"
+  },
+  {
+    "id": "notion-mcp-server",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Notion MCP Server (Official)",
+    "badges": [
+      "MIT License",
+      "Official"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official Notion MCP server for searching, reading, and updating pages and databases with AI assistants.",
+    "freeLimit": "100% free & MIT open source (works with Notion Free)",
+    "catch": "Requires creating a Notion integration token with scoped page access.",
+    "url": "https://github.com/makenotion/notion-mcp-server",
+    "docsUrl": "https://github.com/makenotion/notion-mcp-server"
+  },
+  {
+    "id": "cloudflare-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Cloudflare MCP Servers (Official)",
+    "badges": [
+      "Apache-2.0",
+      "Official"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official product-specific Cloudflare MCP servers for Workers, KV, D1, R2, DNS, and documentation.",
+    "freeLimit": "100% free & Apache-2.0 (works with Cloudflare Free)",
+    "catch": "Scope API tokens carefully before allowing write operations.",
+    "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+    "docsUrl": "https://github.com/cloudflare/mcp-server-cloudflare"
+  },
+  {
+    "id": "fast-agent",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "fast-agent",
+    "badges": [
+      "Apache-2.0",
+      "MCP + Skills"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source framework to code, build, and evaluate AI agents with native MCP, Skills, ACP, and A2A support.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Bring your own local model (Ollama) or free API key.",
+    "url": "https://github.com/evalstate/fast-agent",
+    "docsUrl": "https://github.com/evalstate/fast-agent"
+  },
+  {
+    "id": "microsoft-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Microsoft MCP Catalog (Official)",
+    "badges": [
+      "MIT License",
+      "Official"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official catalog of Microsoft MCP server implementations for AI-powered developer workflows and data access.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Individual servers may require Microsoft/Azure accounts.",
+    "url": "https://github.com/microsoft/mcp",
+    "docsUrl": "https://github.com/microsoft/mcp"
+  },
+  {
+    "id": "grafana-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Grafana MCP Server (Official)",
+    "badges": [
+      "Apache-2.0",
+      "Observability"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official Grafana MCP server for querying dashboards, metrics, alerts, Loki logs, and Tempo traces.",
+    "freeLimit": "100% free & Apache-2.0 (works with Grafana OSS/Free)",
+    "catch": "Use read-only service accounts for production dashboards.",
+    "url": "https://github.com/grafana/mcp-grafana",
+    "docsUrl": "https://github.com/grafana/mcp-grafana"
+  },
+  {
+    "id": "mcphub",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "MCPHub (Self-Hosted Gateway)",
+    "badges": [
+      "Apache-2.0",
+      "Gateway"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Self-hosted MCP gateway and control plane for aggregating, securing, and managing multiple MCP servers.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Self-host via Docker on a local machine or free VPS.",
+    "url": "https://github.com/samanhappy/mcphub",
+    "docsUrl": "https://github.com/samanhappy/mcphub"
+  },
+  {
+    "id": "stripe-ai-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Stripe AI / MCP Toolkit (Official)",
+    "badges": [
+      "MIT License",
+      "Payments"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official Stripe agent toolkit and MCP integration for testing products, invoices, and payment APIs in test mode.",
+    "freeLimit": "100% free & MIT (test mode requires no card)",
+    "catch": "Keep in Stripe Test Mode when prototyping.",
+    "url": "https://github.com/stripe/ai",
+    "docsUrl": "https://github.com/stripe/ai"
+  },
+  {
+    "id": "kubernetes-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Kubernetes MCP Server",
+    "badges": [
+      "MIT License",
+      "DevOps"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source MCP server for inspecting and managing Kubernetes clusters, pods, logs, and manifests.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Restrict kubeconfig to dev/read-only namespaces.",
+    "url": "https://github.com/Flux159/mcp-server-kubernetes",
+    "docsUrl": "https://github.com/Flux159/mcp-server-kubernetes"
+  },
+  {
+    "id": "terraform-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Terraform MCP Server (Official)",
+    "badges": [
+      "MPL-2.0",
+      "IaC"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official HashiCorp Terraform MCP server for registry lookups, provider docs, and Infrastructure-as-Code workflows.",
+    "freeLimit": "100% free & MPL-2.0 open source",
+    "catch": "Works with local Terraform CLI and free provider registry.",
+    "url": "https://github.com/hashicorp/terraform-mcp-server",
+    "docsUrl": "https://github.com/hashicorp/terraform-mcp-server"
+  },
+  {
+    "id": "sentry-toolkit-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Sentry Agentic Toolkit (Official)",
+    "badges": [
+      "Official",
+      "Errors"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official Sentry agentic/MCP tooling for inspecting issues, stack traces, and debugging production errors.",
+    "freeLimit": "100% free open-source tooling (works with Sentry Free)",
+    "catch": "Check repository LICENSE file; requires Sentry auth token.",
+    "url": "https://github.com/getsentry/toolkit",
+    "docsUrl": "https://github.com/getsentry/toolkit"
+  },
+  {
+    "id": "firecrawl-mcp",
+    "category": "mcp",
+    "subspace": "web",
+    "name": "Firecrawl MCP Server (Official)",
+    "badges": [
+      "MIT License",
+      "Web Scrape"
+    ],
+    "noCard": true,
+    "recurring": false,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official Firecrawl MCP server for web search, scraping, crawling, and parsing pages cleanly for AI agents.",
+    "freeLimit": "500 free starter credits (no card) + MIT server",
+    "catch": "Hosted API uses one-time starter credits; self-host for unlimited.",
+    "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+    "docsUrl": "https://github.com/firecrawl/firecrawl-mcp-server"
+  },
+  {
+    "id": "tavily-mcp",
+    "category": "mcp",
+    "subspace": "web",
+    "name": "Tavily MCP Server (Official)",
+    "badges": [
+      "MIT License",
+      "Search"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official Tavily MCP server giving AI agents real-time web search, URL extraction, mapping, and crawling.",
+    "freeLimit": "1,000 free API credits/month (no card) + MIT server",
+    "catch": "Requires a free Tavily API key.",
+    "url": "https://github.com/tavily-ai/tavily-mcp",
+    "docsUrl": "https://github.com/tavily-ai/tavily-mcp"
+  },
+  {
+    "id": "google-mcp-toolbox",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "Google MCP Toolbox for Databases",
+    "badges": [
+      "Apache-2.0",
+      "Official"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Google's open-source MCP server for connecting AI agents safely to SQL and NoSQL databases with connection pooling.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Self-hosted locally or on Cloud Run Free Tier.",
+    "url": "https://github.com/googleapis/mcp-toolbox",
+    "docsUrl": "https://github.com/googleapis/mcp-toolbox"
+  },
+  {
+    "id": "mcp-go-mark3labs",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "mark3labs/mcp-go (Go SDK)",
+    "badges": [
+      "MIT License",
+      "Go SDK"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Popular community Go implementation of the Model Context Protocol for fast, single-binary MCP servers.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Great for lightweight self-contained CLI MCP tools.",
+    "url": "https://github.com/mark3labs/mcp-go",
+    "docsUrl": "https://github.com/mark3labs/mcp-go"
+  },
+  {
+    "id": "mcp-go-sdk",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "MCP Go SDK (Official)",
+    "badges": [
+      "Official",
+      "Go SDK"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official Go SDK for Model Context Protocol servers and clients, maintained in collaboration with Google.",
+    "freeLimit": "100% free & open source",
+    "catch": "Check repository LICENSE file for latest terms.",
+    "url": "https://github.com/modelcontextprotocol/go-sdk",
+    "docsUrl": "https://github.com/modelcontextprotocol/go-sdk"
+  },
+  {
+    "id": "mcp-csharp-sdk",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "MCP C# SDK (Official)",
+    "badges": [
+      "Official",
+      ".NET / C#"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official C# / .NET SDK for MCP servers and clients, maintained in collaboration with Microsoft.",
+    "freeLimit": "100% free & open source",
+    "catch": "Check repository LICENSE file for latest terms.",
+    "url": "https://github.com/modelcontextprotocol/csharp-sdk",
+    "docsUrl": "https://github.com/modelcontextprotocol/csharp-sdk"
+  },
+  {
+    "id": "mcp-rust-sdk",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "MCP Rust SDK (Official)",
+    "badges": [
+      "Official",
+      "Rust SDK"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official Rust SDK for building high-performance, memory-safe MCP servers and clients.",
+    "freeLimit": "100% free & open source",
+    "catch": "Check repository LICENSE file for latest terms.",
+    "url": "https://github.com/modelcontextprotocol/rust-sdk",
+    "docsUrl": "https://github.com/modelcontextprotocol/rust-sdk"
+  },
+  {
+    "id": "mcp-java-sdk",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "MCP Java SDK (Official)",
+    "badges": [
+      "MIT License",
+      "Java / Spring"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official Java SDK for MCP servers and clients, maintained in collaboration with Spring AI.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Pairs cleanly with Spring Boot / Spring AI apps.",
+    "url": "https://github.com/modelcontextprotocol/java-sdk",
+    "docsUrl": "https://github.com/modelcontextprotocol/java-sdk"
+  },
+  {
+    "id": "qdrant-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "Qdrant MCP Server (Official)",
+    "badges": [
+      "Apache-2.0",
+      "Vector DB"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official Qdrant MCP server giving AI assistants semantic memory and vector search over your stored data.",
+    "freeLimit": "100% free & Apache-2.0 (works with Qdrant Free/local)",
+    "catch": "Run Qdrant locally via Docker or use the free 1 GB cloud cluster.",
+    "url": "https://github.com/qdrant/mcp-server-qdrant",
+    "docsUrl": "https://github.com/qdrant/mcp-server-qdrant"
+  },
+  {
+    "id": "mongodb-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "MongoDB MCP Server (Official)",
+    "badges": [
+      "Apache-2.0",
+      "Atlas M0"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official MongoDB MCP server to inspect collections, run queries, and work with Atlas M0 free clusters or local DBs.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Use read-only connection strings on production clusters.",
+    "url": "https://github.com/mongodb-js/mongodb-mcp-server",
+    "docsUrl": "https://github.com/mongodb-js/mongodb-mcp-server"
+  },
+  {
+    "id": "neo4j-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "Neo4j MCP Servers (Official Labs)",
+    "badges": [
+      "MIT License",
+      "Graph DB"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Neo4j Labs open-source MCP servers for querying knowledge graphs and Cypher databases from AI agents.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Works with local Neo4j Community or AuraDB Free.",
+    "url": "https://github.com/neo4j-contrib/mcp-neo4j",
+    "docsUrl": "https://github.com/neo4j-contrib/mcp-neo4j"
+  },
+  {
+    "id": "redis-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "Redis MCP Server (Official)",
+    "badges": [
+      "MIT License",
+      "Cache / KV"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official Redis MCP server providing a natural-language interface to manage and search data inside Redis.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Works with local Redis or Upstash/Redis Free tiers.",
+    "url": "https://github.com/redis/mcp-redis",
+    "docsUrl": "https://github.com/redis/mcp-redis"
+  },
+  {
+    "id": "chroma-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "Chroma MCP Server (Official)",
+    "badges": [
+      "Apache-2.0",
+      "Vector DB"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official Chroma MCP server giving LLMs local embedded vector database storage and semantic retrieval.",
+    "freeLimit": "100% free & Apache-2.0 open source (runs locally)",
+    "catch": "Great for offline local RAG memory.",
+    "url": "https://github.com/chroma-core/chroma-mcp",
+    "docsUrl": "https://github.com/chroma-core/chroma-mcp"
   }
 ]
