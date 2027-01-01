@@ -2390,5 +2390,404 @@
     "catch": "Great for offline local RAG memory.",
     "url": "https://github.com/chroma-core/chroma-mcp",
     "docsUrl": "https://github.com/chroma-core/chroma-mcp"
+  },
+  {
+    "id": "git-mcp-ref",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "Git MCP Server (Official Ref)",
+    "badges": [
+      "Official",
+      "No Key"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official reference MCP server for reading, searching, diffing, and manipulating local Git repositories.",
+    "freeLimit": "100% free & open source (100% offline)",
+    "catch": "Scope strictly to trusted local repository paths.",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+    "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/git"
+  },
+  {
+    "id": "memory-mcp-ref",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "Memory MCP Server (Official Ref)",
+    "badges": [
+      "Official",
+      "Knowledge Graph"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official reference MCP server providing persistent local knowledge-graph memory across chat sessions.",
+    "freeLimit": "100% free & open source (100% local JSON)",
+    "catch": "Stored locally; back up or reset the memory file periodically.",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+    "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory"
+  },
+  {
+    "id": "sequentialthinking-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Sequential Thinking MCP (Official)",
+    "badges": [
+      "Official",
+      "Reasoning"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official MCP server for structured step-by-step reflective problem solving and dynamic thought branching.",
+    "freeLimit": "100% free & open source (no API key)",
+    "catch": "Great for complex debugging and architecture planning.",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+    "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking"
+  },
+  {
+    "id": "time-mcp-ref",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "Time MCP Server (Official Ref)",
+    "badges": [
+      "Official",
+      "Timezones"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official lightweight MCP server giving LLMs accurate current time and timezone conversion capabilities.",
+    "freeLimit": "100% free & open source (no API key)",
+    "catch": "Helpful for scheduling, cron debugging, and IST/UTC conversions.",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/time",
+    "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/time"
+  },
+  {
+    "id": "everything-mcp-ref",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Everything MCP Server (Test Ref)",
+    "badges": [
+      "Official",
+      "Testing"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Official test/reference MCP server exercising prompts, resources, tools, and sampling for MCP client testing.",
+    "freeLimit": "100% free & open source",
+    "catch": "Intended for testing MCP clients and debugging protocol behavior.",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything",
+    "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything"
+  },
+  {
+    "id": "mcp-registry",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "MCP Registry (Official)",
+    "badges": [
+      "Official",
+      "Directory"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": false,
+    "desc": "Official community-driven registry service from Model Context Protocol for discovering verified MCP servers.",
+    "freeLimit": "100% free open-source registry",
+    "catch": "Always verify individual server permissions before installing.",
+    "url": "https://github.com/modelcontextprotocol/registry",
+    "docsUrl": "https://github.com/modelcontextprotocol/registry"
+  },
+  {
+    "id": "gitmcp",
+    "category": "mcp",
+    "subspace": "web",
+    "name": "GitMCP (idosal/git-mcp)",
+    "badges": [
+      "Apache-2.0",
+      "No Signup"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Free, open-source remote MCP server that turns any public GitHub repository into up-to-date docs context for AI agents.",
+    "freeLimit": "100% free & Apache-2.0 (remote or self-host)",
+    "catch": "Eliminates hallucinations on fast-moving open-source libraries.",
+    "url": "https://github.com/idosal/git-mcp",
+    "docsUrl": "https://github.com/idosal/git-mcp"
+  },
+  {
+    "id": "browser-mcp",
+    "category": "mcp",
+    "subspace": "web",
+    "name": "Browser MCP",
+    "badges": [
+      "Apache-2.0",
+      "Chrome Ext"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source MCP server + browser extension letting AI apps automate and interact with your existing local browser session.",
+    "freeLimit": "100% free & Apache-2.0 (runs locally)",
+    "catch": "Use carefully when logged into sensitive accounts.",
+    "url": "https://github.com/BrowserMCP/mcp",
+    "docsUrl": "https://github.com/BrowserMCP/mcp"
+  },
+  {
+    "id": "mcp-chrome-hangwin",
+    "category": "mcp",
+    "subspace": "web",
+    "name": "Chrome MCP Server (mcp-chrome)",
+    "badges": [
+      "MIT License",
+      "12k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Chrome extension-based MCP server exposing browser tabs, history, content analysis, and semantic search to AI agents.",
+    "freeLimit": "100% free & MIT open source (runs locally)",
+    "catch": "Review requested browser permissions before enabling.",
+    "url": "https://github.com/hangwin/mcp-chrome",
+    "docsUrl": "https://github.com/hangwin/mcp-chrome"
+  },
+  {
+    "id": "desktop-commander-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "Desktop Commander MCP",
+    "badges": [
+      "MIT License",
+      "Terminal + Files"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Popular MIT MCP server giving AI assistants terminal command execution, filesystem search, and diff-based file editing.",
+    "freeLimit": "100% free & MIT open source (runs locally)",
+    "catch": "Powerful — approve commands carefully and avoid running unattended.",
+    "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+    "docsUrl": "https://github.com/wonderwhy-er/DesktopCommanderMCP"
+  },
+  {
+    "id": "windows-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "Windows-MCP (Computer Use)",
+    "badges": [
+      "MIT License",
+      "13k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source MCP server enabling AI agents to control and automate Windows desktop UI workflows locally.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Windows-only; supervise GUI automation steps.",
+    "url": "https://github.com/CursorTouch/Windows-MCP",
+    "docsUrl": "https://github.com/CursorTouch/Windows-MCP"
+  },
+  {
+    "id": "mobile-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Mobile MCP (iOS & Android)",
+    "badges": [
+      "Apache-2.0",
+      "11k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source MCP server letting AI coding agents drive iOS and Android simulators, emulators, and real devices.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Requires local Android/iOS emulator or connected device.",
+    "url": "https://github.com/mobile-next/mobile-mcp",
+    "docsUrl": "https://github.com/mobile-next/mobile-mcp"
+  },
+  {
+    "id": "mcp-use",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "mcp-use (Fullstack Framework)",
+    "badges": [
+      "MIT License",
+      "11k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source fullstack MCP framework for building interactive MCP Apps and connecting agents to MCP servers.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Works across Python/TypeScript MCP ecosystems.",
+    "url": "https://github.com/mcp-use/mcp-use",
+    "docsUrl": "https://github.com/mcp-use/mcp-use"
+  },
+  {
+    "id": "engram-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "Engram (Persistent Agent Memory)",
+    "badges": [
+      "MIT License",
+      "SQLite + FTS5"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Agent-agnostic single Go binary adding persistent SQLite + FTS5 memory via MCP server, CLI, TUI, and HTTP API.",
+    "freeLimit": "100% free & MIT open source (100% local)",
+    "catch": "Zero external database or API key required.",
+    "url": "https://github.com/Gentleman-Programming/engram",
+    "docsUrl": "https://github.com/Gentleman-Programming/engram"
+  },
+  {
+    "id": "ghidra-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "GhidraMCP (Reverse Engineering)",
+    "badges": [
+      "Apache-2.0",
+      "12k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source MCP server bridging Ghidra reverse-engineering workflows with AI assistants for binary analysis.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Requires local Ghidra installation.",
+    "url": "https://github.com/LaurieWired/GhidraMCP",
+    "docsUrl": "https://github.com/LaurieWired/GhidraMCP"
+  },
+  {
+    "id": "stitch-skills-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Google Stitch Skills MCP",
+    "badges": [
+      "Apache-2.0",
+      "19k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source library of Agent Skills designed to pair with Stitch MCP and coding agents like Gemini CLI & Cursor.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Follows the open Agent Skills standard.",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "docsUrl": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+    "id": "dashboard-icons-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Dashboard Icons MCP",
+    "badges": [
+      "Apache-2.0",
+      "3,400+ Icons"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Free CDN of 3,400+ curated dashboard/app icons and logos with a built-in MCP server for coding agents.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "SVG, PNG, and WEBP assets included.",
+    "url": "https://github.com/homarr-labs/dashboard-icons",
+    "docsUrl": "https://github.com/homarr-labs/dashboard-icons"
+  },
+  {
+    "id": "hexstrike-ai",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "HexStrike AI MCP (Security)",
+    "badges": [
+      "MIT License",
+      "Pentesting"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source security MCP server connecting AI agents to 150+ local cybersecurity and vulnerability assessment tools.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Use strictly on authorized systems and security labs.",
+    "url": "https://github.com/0x4m4/hexstrike-ai",
+    "docsUrl": "https://github.com/0x4m4/hexstrike-ai"
+  },
+  {
+    "id": "google-maps-scraper-mcp",
+    "category": "mcp",
+    "subspace": "web",
+    "name": "Google Maps Scraper MCP",
+    "badges": [
+      "MIT License",
+      "Local Scraper"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source local CLI, REST API, and MCP server to export public business listing data to CSV or JSONL.",
+    "freeLimit": "100% free & MIT open source (runs locally)",
+    "catch": "Respect rate limits and target site Terms of Service.",
+    "url": "https://github.com/gosom/google-maps-scraper",
+    "docsUrl": "https://github.com/gosom/google-maps-scraper"
+  },
+  {
+    "id": "pal-mcp-server",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "PAL MCP Server (Multi-Model)",
+    "badges": [
+      "Open Source",
+      "11k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source MCP bridge letting coding CLIs collaborate across Gemini, OpenRouter, Ollama, and other model backends.",
+    "freeLimit": "100% free open-source bridge",
+    "catch": "Bring your own free API keys or local Ollama models.",
+    "url": "https://github.com/BeehiveInnovations/pal-mcp-server",
+    "docsUrl": "https://github.com/BeehiveInnovations/pal-mcp-server"
+  },
+  {
+    "id": "nightingale-mcp",
+    "category": "mcp",
+    "subspace": "dev",
+    "name": "Nightingale Alerting + MCP",
+    "badges": [
+      "Apache-2.0",
+      "Observability"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source self-hosted alerting platform for metrics, logs, and databases with a built-in MCP server.",
+    "freeLimit": "100% free & Apache-2.0 (self-hosted)",
+    "catch": "Great alternative to paid monitoring stacks.",
+    "url": "https://github.com/ccfos/nightingale",
+    "docsUrl": "https://github.com/ccfos/nightingale"
   }
 ]
