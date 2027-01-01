@@ -29,6 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 ITEMS_PATH = DATA_DIR / "items.json"
+RESOURCES_PATH = DATA_DIR / "resources.json"
 STATUS_PATH = DATA_DIR / "status.json"
 CHANGELOG_PATH = DATA_DIR / "changelog.json"
 
@@ -282,6 +283,48 @@ def main() -> int:
 
         new_checks[item_id] = record
 
+    # 4. Lightweight availability check for non-AI tabs (data/resources.json)
+    resources_checked = 0
+    resources_ok = 0
+    if RESOURCES_PATH.exists():
+        resources = json.loads(RESOURCES_PATH.read_text(encoding="utf-8"))
+        prev_res_checks = prev_status.get("resourceChecks", {})
+        new_res_checks: dict[str, dict] = {}
+        for ritem in resources:
+            rid = ritem["id"]
+            rurl = ritem.get("url")
+            if not rurl:
+                continue
+            resources_checked += 1
+            prev_r = prev_res_checks.get(rid, {})
+            code, _ = http_get(rurl, accept="text/html,application/xhtml+xml")
+            fails = int(prev_r.get("consecutiveFailures", 0))
+            if code == 200:
+                resources_ok += 1
+                fails = 0
+                note = "OK"
+            elif code in {403, 429, 503}:
+                note = f"Bot-limited (HTTP {code})"
+            else:
+                fails += 1
+                note = f"HTTP {code}"
+                if code in {404, 410} and fails >= 3:
+                    flagged.append({
+                        "id": rid,
+                        "name": f"{ritem['name']} ({ritem.get('category', 'resource')})",
+                        "reason": f"Resource URL returned HTTP {code} for {fails} consecutive runs",
+                        "url": rurl,
+                    })
+            new_res_checks[rid] = {
+                "category": ritem.get("category"),
+                "httpStatus": code,
+                "ok": code == 200,
+                "consecutiveFailures": fails,
+                "note": note,
+            }
+    else:
+        new_res_checks = {}
+
     status_out = {
         "lastRunUtc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "lastRunIst": last_run_ist,
@@ -289,6 +332,8 @@ def main() -> int:
         "activeApis": sum(1 for x in items if x["kind"] == "api" and x["status"] != "off"),
         "activeCli": sum(1 for x in items if x["kind"] == "terminal" and x["status"] != "off"),
         "retiredCount": sum(1 for x in items if x["status"] == "off"),
+        "resourcesTotal": resources_checked,
+        "resourcesOk": resources_ok,
         "openrouterFreeCount": (
             openrouter_info["freeCount"]
             if openrouter_info["ok"]
@@ -301,6 +346,7 @@ def main() -> int:
         ),
         "flaggedChanges": flagged,
         "checks": new_checks,
+        "resourceChecks": new_res_checks,
     }
 
     ITEMS_PATH.write_text(json.dumps(items, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -313,6 +359,7 @@ def main() -> int:
         f"- **Active APIs:** {status_out['activeApis']}",
         f"- **Active Terminal / CLI Tools:** {status_out['activeCli']}",
         f"- **Changed / Retired Tracked:** {status_out['retiredCount']}",
+        f"- **Other Tabs (`data/resources.json`):** {resources_ok}/{resources_checked} HTTP 200",
         f"- **OpenRouter `:free` models live:** {status_out['openrouterFreeCount']}",
         f"- **Flagged for review:** {len(flagged)}",
         "",

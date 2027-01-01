@@ -53,8 +53,8 @@ NOISY_DOMAINS = {
 FREE_SIGNALS = [
     "free tier", "free plan", "no credit card", "no card required",
     "free credits", "free forever", "open source", "open-source",
-    "$0", "₹100", "apache 2.0", "mit license", "free to start",
-    "free api", "without a key", "no sign-up", "offline",
+    "$0/month", "$0/mo", "₹100", "apache 2.0", "mit license", "free to start",
+    "free api", "without a key", "no sign-up", "runs offline", "100% offline",
 ]
 PAID_SIGNALS = [
     "no longer free", "paid only", "enterprise only", "contact sales only",

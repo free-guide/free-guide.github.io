@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - "index.html"
+      - "sitemap.xml"
+      - "robots.txt"
       - "data/**"
       - ".github/workflows/free-ai-guide.yml"
   workflow_dispatch:
@@ -181,7 +183,7 @@ jobs:
       - name: Prepare static site bundle
         run: |
           mkdir -p _site/data
-          cp index.html _site/
+          cp index.html sitemap.xml robots.txt _site/
           cp data/*.json _site/data/
 
       - name: Setup Pages
