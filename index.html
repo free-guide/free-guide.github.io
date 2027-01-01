@@ -270,7 +270,7 @@
     .spaces-grid {
       margin-top: 22px;
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 10px;
     }
     .space-card {
@@ -1183,6 +1183,13 @@
           </div>
           <span class="space-sub">Coding agents, shell CLIs &amp; offline local AI</span>
         </button>
+        <button type="button" class="space-card" data-space="mcp" role="tab" aria-selected="false">
+          <div class="space-card-top">
+            <span class="space-title">MCP Tools</span>
+            <span class="space-count" id="cnt-space-mcp">0</span>
+          </div>
+          <span class="space-sub">Servers, web tools &amp; agent SDKs</span>
+        </button>
         <button type="button" class="space-card" data-space="retired" role="tab" aria-selected="false">
           <div class="space-card-top">
             <span class="space-title">Changed &amp; Retired</span>
@@ -1198,6 +1205,53 @@
 
     <!-- PANEL 0: Home Marketing Landing Page (Default) -->
     <section id="panel-home" class="panel" role="tabpanel" aria-labelledby="tab-home">
+      <div class="home-section" id="home-global-search" style="padding-top:22px;">
+        <div class="controls">
+          <div class="search-wrap">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="global-search" class="search-input" type="search" placeholder="Search all tabs — Gemini, Supabase, Globalping, Playwright MCP, FFmpeg..." aria-label="Search across all categories" />
+            <button id="global-search-clear" class="search-clear" type="button" aria-label="Clear global search">✕</button>
+          </div>
+          <div class="filter-row">
+            <select id="global-cat" class="select-sort" aria-label="Filter by category">
+              <option value="all">All Categories</option>
+              <option value="ai">AI</option>
+              <option value="hosting">Hosting</option>
+              <option value="database">Database</option>
+              <option value="api">API</option>
+              <option value="alerting">Alerting</option>
+              <option value="converters">Converters</option>
+              <option value="design">Design</option>
+              <option value="network">Network</option>
+              <option value="mcp">MCP</option>
+            </select>
+            <button class="chip-toggle g-flag" type="button" data-g-flag="noCard" aria-pressed="false">No Card</button>
+            <button class="chip-toggle g-flag" type="button" data-g-flag="cardRequired" aria-pressed="false">Card Required</button>
+            <button class="chip-toggle g-flag" type="button" data-g-flag="openSource" aria-pressed="false">Open Source</button>
+            <button class="chip-toggle g-flag" type="button" data-g-flag="selfHost" aria-pressed="false">Self-Host</button>
+            <select id="global-sort" class="select-sort" aria-label="Sort all results">
+              <option value="recommended">Recommended</option>
+              <option value="name">Name (A–Z)</option>
+              <option value="name-desc">Name (Z–A)</option>
+              <option value="category">Category</option>
+              <option value="nocard">No Card First</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="global-results-wrap" hidden>
+          <div class="results-meta" style="margin-top:8px;">
+            <span id="global-count">Showing 0 results</span>
+            <button class="reset-link" id="global-reset" type="button">Clear search &amp; filters</button>
+          </div>
+          <div class="res-grid" id="global-grid"></div>
+          <div id="global-empty" class="empty-state" hidden>
+            <h3>No matching tools across any tab</h3>
+            <p>Try a broader keyword or clear your filters above.</p>
+          </div>
+        </div>
+      </div>
+
       <div class="home-section" id="home-categories">
         <div class="home-section-head">
           <h2>Browse by Category</h2>
@@ -1369,6 +1423,7 @@
           <select id="sort-select" class="select-sort" aria-label="Sort results">
             <option value="recommended">Recommended</option>
             <option value="name">Name (A–Z)</option>
+            <option value="name-desc">Name (Z–A)</option>
             <option value="status">Status</option>
           </select>
 
@@ -1429,6 +1484,12 @@
           <button class="chip-toggle res-flag" type="button" data-res-flag="cardRequired" aria-pressed="false">Card Required</button>
           <button class="chip-toggle res-flag" type="button" data-res-flag="openSource" aria-pressed="false">Open Source</button>
           <button class="chip-toggle res-flag" type="button" data-res-flag="selfHost" aria-pressed="false">Self-Host</button>
+          <select id="res-sort" class="select-sort" aria-label="Sort resources">
+            <option value="recommended">Recommended</option>
+            <option value="name">Name (A–Z)</option>
+            <option value="name-desc">Name (Z–A)</option>
+            <option value="nocard">No Card First</option>
+          </select>
         </div>
       </div>
 
@@ -1753,6 +1814,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
       $('cnt-space-all').textContent = ITEMS.filter(x => x.status !== 'off').length;
       $('cnt-space-api').textContent = ITEMS.filter(x => x.kind === 'api' && x.status !== 'off').length;
       $('cnt-space-terminal').textContent = ITEMS.filter(x => x.kind === 'terminal' && x.status !== 'off').length;
+      if ($('cnt-space-mcp')) $('cnt-space-mcp').textContent = (typeof RESOURCES !== 'undefined' ? RESOURCES : []).filter(x => x.category === 'mcp').length;
       $('cnt-space-retired').textContent = ITEMS.filter(x => x.status === 'off').length;
     }
 
@@ -1803,6 +1865,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
     }
 
     function getFiltered() {
+      if (state.space === 'mcp') return [];
       const q = state.search.trim().toLowerCase();
       let list = ITEMS.filter(x => {
         if (state.space === 'retired') {
@@ -1827,6 +1890,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
       });
 
       if (state.sort === 'name') list = [...list].sort((a, b) => a.name.localeCompare(b.name));
+      else if (state.sort === 'name-desc') list = [...list].sort((a, b) => b.name.localeCompare(a.name));
       else if (state.sort === 'status') list = [...list].sort((a, b) => STATUS_META[a.status].rank - STATUS_META[b.status].rank);
       return list;
     }
@@ -1892,16 +1956,90 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
 
     const escapeText = s => esc(s || '—');
 
+    function getFilteredMcpForAi() {
+      const q = state.search.trim().toLowerCase();
+      let list = (typeof RESOURCES !== 'undefined' ? RESOURCES : []).filter(x => x.category === 'mcp');
+      if (state.flags.noCard) list = list.filter(x => x.noCard);
+      if (state.flags.recurring) list = list.filter(x => x.recurring);
+      if (state.flags.openSource) list = list.filter(x => x.openSource);
+      if (q) {
+        list = list.filter(x => `${x.name} ${x.desc} ${x.freeLimit} ${x.catch} ${(x.badges || []).join(' ')}`.toLowerCase().includes(q));
+      }
+      if (state.sort === 'name') list = [...list].sort((a, b) => a.name.localeCompare(b.name));
+      else if (state.sort === 'name-desc') list = [...list].sort((a, b) => b.name.localeCompare(a.name));
+      return list;
+    }
+
+    function renderResourceCardHtml(x, extraLabel) {
+      const cardPill = x.noCard
+        ? '<span class="res-pill ok">No Card</span>'
+        : '<span class="res-pill warn">Card Required</span>';
+      const catBadge = extraLabel
+        ? `<span class="res-pill" style="color:var(--accent);border-color:var(--accent-border);background:var(--accent-soft);">${esc(extraLabel)}</span>`
+        : '';
+      const extraBadges = (x.badges || []).slice(0, 2).map(b => `<span class="res-pill">${esc(b)}</span>`).join('');
+      const ossPill = x.openSource ? '<span class="res-pill">Open Source</span>' : '';
+      const snippetHtml = x.snippet
+        ? `<div class="res-snippet-wrap"><pre class="code-box">${esc(x.snippet)}</pre><button type="button" class="btn-ghost res-copy-btn" data-copy-snippet="${esc(x.snippet)}">Copy</button></div>`
+        : '';
+      return `<article class="res-card">
+        <div class="res-card-head">
+          <h3 class="res-card-title">${esc(x.name)}</h3>
+          ${cardPill}
+        </div>
+        <div class="res-badges">${catBadge}${extraBadges}${ossPill}</div>
+        <p class="res-card-desc">${esc(x.desc)}</p>
+        <div class="res-limit"><strong>Free tier:</strong> ${esc(x.freeLimit)}</div>
+        <p class="res-catch"><strong>Catch:</strong> ${esc(x.catch)}</p>
+        ${snippetHtml}
+        <div class="res-actions">
+          <a class="btn-primary" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">Open Official Site ↗</a>
+          <a class="btn-ghost" href="${esc(x.docsUrl)}" target="_blank" rel="noopener noreferrer">Docs ↗</a>
+        </div>
+      </article>`;
+    }
+
+    function bindSnippetCopy(container) {
+      container.querySelectorAll('.res-copy-btn').forEach(btn => {
+        btn.onclick = async () => {
+          try { await navigator.clipboard.writeText(btn.dataset.copySnippet); btn.textContent = 'Copied!'; }
+          catch { btn.textContent = 'Select'; }
+          setTimeout(() => btn.textContent = 'Copy', 1400);
+        };
+      });
+    }
+
     function renderResults() {
-      const list = getFiltered();
+      const modSection = $('modality-section');
+      if (modSection) modSection.hidden = state.space === 'mcp' || state.space === 'retired';
+
       const anyFlag = Object.values(state.flags).some(Boolean);
       const filtered = state.modality !== 'all' || state.search || anyFlag;
       $('reset-filters').hidden = !filtered;
-      $('results-count').textContent = `Showing ${list.length} ${list.length === 1 ? 'entry' : 'entries'}`;
 
       const root = $('results-root');
       const tableWrap = $('table-wrap');
       const empty = $('empty-state');
+
+      // Dedicated MCP space inside AI tab
+      if (state.space === 'mcp') {
+        const mcpList = getFilteredMcpForAi();
+        $('results-count').textContent = `Showing ${mcpList.length} MCP ${mcpList.length === 1 ? 'tool' : 'tools'}`;
+        tableWrap.hidden = true;
+        if (!mcpList.length) {
+          root.hidden = true;
+          empty.hidden = false;
+          return;
+        }
+        empty.hidden = true;
+        root.hidden = false;
+        root.innerHTML = `<div class="group-heading"><h2>MCP Servers &amp; Tools</h2><span>${mcpList.length} shown</span></div><div class="res-grid">${mcpList.map(x => renderResourceCardHtml(x)).join('')}</div>`;
+        bindSnippetCopy(root);
+        return;
+      }
+
+      const list = getFiltered();
+      $('results-count').textContent = `Showing ${list.length} ${list.length === 1 ? 'entry' : 'entries'}`;
 
       if (list.length === 0) {
         root.hidden = true;
@@ -1919,6 +2057,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
           const apis = list.filter(x => x.kind === 'api' && x.status !== 'off');
           const clis = list.filter(x => x.kind === 'terminal' && x.status !== 'off');
           const offs = list.filter(x => x.status === 'off');
+          const mcpMatches = state.search ? getFilteredMcpForAi() : [];
           let html = '';
           if (apis.length) {
             html += `<div class="group-heading"><h2>Free APIs (Hosted REST / SDK)</h2><span>${apis.length} shown</span></div>`;
@@ -1928,11 +2067,16 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
             html += `<div class="group-heading"><h2>Terminal &amp; CLI Tools</h2><span>${clis.length} shown</span></div>`;
             html += `<div class="cards-grid">${clis.map(renderCardHtml).join('')}</div>`;
           }
+          if (mcpMatches.length) {
+            html += `<div class="group-heading"><h2>MCP Tools</h2><span>${mcpMatches.length} shown</span></div>`;
+            html += `<div class="res-grid">${mcpMatches.map(x => renderResourceCardHtml(x, 'MCP')).join('')}</div>`;
+          }
           if (offs.length) {
             html += `<div class="group-heading"><h2>Changed &amp; Retired Matches</h2><span>${offs.length} shown</span></div>`;
             html += `<div class="cards-grid">${offs.map(renderCardHtml).join('')}</div>`;
           }
           root.innerHTML = html;
+          bindSnippetCopy(root);
         } else {
           root.innerHTML = `<div class="cards-grid">${list.map(renderCardHtml).join('')}</div>`;
         }
@@ -2200,7 +2344,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
       });
 
       const q = resState.search.trim().toLowerCase();
-      const filtered = catItems.filter(x => {
+      let filtered = catItems.filter(x => {
         if (resState.subspace !== 'all' && x.subspace !== resState.subspace) return false;
         if (resState.flags.noCard && !x.noCard) return false;
         if (resState.flags.cardRequired && x.noCard) return false;
@@ -2213,47 +2357,21 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
         return true;
       });
 
-      const hasFilter = resState.subspace !== 'all' || Boolean(q) || Object.values(resState.flags).some(Boolean);
+      const rSort = resState.sort || 'recommended';
+      if (rSort === 'name') filtered = [...filtered].sort((a, b) => a.name.localeCompare(b.name));
+      else if (rSort === 'name-desc') filtered = [...filtered].sort((a, b) => b.name.localeCompare(a.name));
+      else if (rSort === 'nocard') filtered = [...filtered].sort((a, b) => (b.noCard ? 1 : 0) - (a.noCard ? 1 : 0) || a.name.localeCompare(b.name));
+
+      const hasFilter = resState.subspace !== 'all' || Boolean(q) || Object.values(resState.flags).some(Boolean) || rSort !== 'recommended';
       $('res-reset').hidden = !hasFilter;
       $('res-count').textContent = `Showing ${filtered.length} of ${catItems.length} resources`;
       $('res-empty').hidden = filtered.length > 0;
 
-      $('res-grid').innerHTML = filtered.map(x => {
-        const cardPill = x.noCard
-          ? '<span class="res-pill ok">No Card</span>'
-          : '<span class="res-pill warn">Card Required</span>';
-        const extraBadges = (x.badges || []).slice(0, 2).map(b => `<span class="res-pill">${escapeHtml(b)}</span>`).join('');
-        const ossPill = x.openSource ? '<span class="res-pill">Open Source</span>' : '';
-        const snippetHtml = x.snippet
-          ? `<div class="res-snippet-wrap"><pre class="code-box">${escapeHtml(x.snippet)}</pre><button type="button" class="btn-ghost res-copy-btn" data-copy-snippet="${escapeHtml(x.snippet)}">Copy</button></div>`
-          : '';
-        return `<article class="res-card">
-          <div class="res-card-head">
-            <h3 class="res-card-title">${escapeHtml(x.name)}</h3>
-            ${cardPill}
-          </div>
-          <div class="res-badges">${extraBadges}${ossPill}</div>
-          <p class="res-card-desc">${escapeHtml(x.desc)}</p>
-          <div class="res-limit"><strong>Free tier:</strong> ${escapeHtml(x.freeLimit)}</div>
-          <p class="res-catch"><strong>Catch:</strong> ${escapeHtml(x.catch)}</p>
-          ${snippetHtml}
-          <div class="res-actions">
-            <a class="btn-primary" href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">Open Official Site ↗</a>
-            <a class="btn-ghost" href="${escapeHtml(x.docsUrl)}" target="_blank" rel="noopener noreferrer">Docs ↗</a>
-          </div>
-        </article>`;
-      }).join('');
-
-      document.querySelectorAll('.res-copy-btn').forEach(btn => {
-        btn.onclick = async () => {
-          try { await navigator.clipboard.writeText(btn.dataset.copySnippet); btn.textContent = 'Copied!'; }
-          catch { btn.textContent = 'Select'; }
-          setTimeout(() => btn.textContent = 'Copy', 1400);
-        };
-      });
+      $('res-grid').innerHTML = filtered.map(x => renderResourceCardHtml(x)).join('');
+      bindSnippetCopy($('res-grid'));
     }
 
-    /* Wire resource filters */
+    /* Wire resource filters & sort */
     const resSearch = $('res-search');
     const resSearchClear = $('res-search-clear');
     resSearch.addEventListener('input', () => {
@@ -2276,14 +2394,124 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
         renderResources();
       };
     });
+    $('res-sort').onchange = e => {
+      resState.sort = e.target.value;
+      renderResources();
+    };
     $('res-reset').onclick = () => {
       resState.subspace = 'all';
       resState.search = '';
+      resState.sort = 'recommended';
+      $('res-sort').value = 'recommended';
       Object.keys(resState.flags).forEach(k => resState.flags[k] = false);
       resSearch.value = '';
       resSearchClear.classList.remove('visible');
       document.querySelectorAll('.res-flag').forEach(b => b.setAttribute('aria-pressed', 'false'));
       renderResources();
+    };
+
+    /* Global Search, Filter & Sort across ALL tabs on Home */
+    const CAT_LABELS = {
+      ai: 'AI', hosting: 'Hosting', database: 'Database', api: 'API',
+      alerting: 'Alerting', converters: 'Converters', design: 'Design',
+      network: 'Network', mcp: 'MCP',
+    };
+    const CAT_TAB_IDS = {
+      ai: 'tab-directory', hosting: 'tab-hosting', database: 'tab-database',
+      api: 'tab-api', alerting: 'tab-alerting', converters: 'tab-converters',
+      design: 'tab-design', network: 'tab-network', mcp: 'tab-mcp',
+    };
+    const gState = {
+      search: '', category: 'all', sort: 'recommended',
+      flags: { noCard: false, cardRequired: false, openSource: false, selfHost: false },
+    };
+
+    function getAllUnifiedTools() {
+      const aiNorm = ITEMS.filter(x => x.status !== 'off').map(x => ({
+        name: x.name,
+        category: 'ai',
+        desc: x.desc || '',
+        freeLimit: x.kind === 'terminal' ? (x.freeMode || 'Free local/CLI') : (x.quota || 'Free tier'),
+        catch: x.gotcha || '',
+        noCard: Boolean(x.flags && x.flags.noCard),
+        openSource: Boolean(x.flags && x.flags.openSource),
+        selfHost: Boolean(x.modalities && x.modalities.includes('local')),
+        badges: x.badges || [],
+        url: x.primaryUrl,
+        docsUrl: x.docsUrl || x.primaryUrl,
+        snippet: x.installCmd || '',
+      }));
+      return [...aiNorm, ...RESOURCES];
+    }
+
+    function renderGlobalSearch() {
+      const q = gState.search.trim().toLowerCase();
+      const anyFlag = Object.values(gState.flags).some(Boolean);
+      const active = Boolean(q) || gState.category !== 'all' || anyFlag || gState.sort !== 'recommended';
+      const wrap = $('global-results-wrap');
+      wrap.hidden = !active;
+      if (!active) return;
+
+      const all = getAllUnifiedTools();
+      let list = all.filter(x => {
+        if (gState.category !== 'all' && x.category !== gState.category) return false;
+        if (gState.flags.noCard && !x.noCard) return false;
+        if (gState.flags.cardRequired && x.noCard) return false;
+        if (gState.flags.openSource && !x.openSource) return false;
+        if (gState.flags.selfHost && !x.selfHost) return false;
+        if (q) {
+          const hay = `${x.name} ${x.category} ${x.desc} ${x.freeLimit} ${x.catch} ${(x.badges || []).join(' ')}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (gState.sort === 'name') list = [...list].sort((a, b) => a.name.localeCompare(b.name));
+      else if (gState.sort === 'name-desc') list = [...list].sort((a, b) => b.name.localeCompare(a.name));
+      else if (gState.sort === 'category') list = [...list].sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
+      else if (gState.sort === 'nocard') list = [...list].sort((a, b) => (b.noCard ? 1 : 0) - (a.noCard ? 1 : 0) || a.name.localeCompare(b.name));
+
+      $('global-count').textContent = `Showing ${list.length} of ${all.length} tools across all tabs`;
+      $('global-empty').hidden = list.length > 0;
+      $('global-grid').innerHTML = list.map(x => renderResourceCardHtml(x, CAT_LABELS[x.category] || x.category)).join('');
+      bindSnippetCopy($('global-grid'));
+    }
+
+    const gSearch = $('global-search');
+    const gSearchClear = $('global-search-clear');
+    gSearch.addEventListener('input', () => {
+      gState.search = gSearch.value;
+      gSearchClear.classList.toggle('visible', Boolean(gState.search));
+      renderGlobalSearch();
+    });
+    gSearchClear.onclick = () => {
+      gSearch.value = '';
+      gState.search = '';
+      gSearchClear.classList.remove('visible');
+      renderGlobalSearch();
+      gSearch.focus();
+    };
+    $('global-cat').onchange = e => { gState.category = e.target.value; renderGlobalSearch(); };
+    $('global-sort').onchange = e => { gState.sort = e.target.value; renderGlobalSearch(); };
+    document.querySelectorAll('.g-flag').forEach(btn => {
+      btn.onclick = () => {
+        const f = btn.dataset.gFlag;
+        gState.flags[f] = !gState.flags[f];
+        btn.setAttribute('aria-pressed', String(gState.flags[f]));
+        renderGlobalSearch();
+      };
+    });
+    $('global-reset').onclick = () => {
+      gState.search = '';
+      gState.category = 'all';
+      gState.sort = 'recommended';
+      Object.keys(gState.flags).forEach(k => gState.flags[k] = false);
+      gSearch.value = '';
+      gSearchClear.classList.remove('visible');
+      $('global-cat').value = 'all';
+      $('global-sort').value = 'recommended';
+      document.querySelectorAll('.g-flag').forEach(b => b.setAttribute('aria-pressed', 'false'));
+      renderGlobalSearch();
     };
 
     /* Wire events */
@@ -2296,6 +2524,8 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
           resState.category = tab.dataset.category;
           resState.subspace = 'all';
           resState.search = '';
+          resState.sort = 'recommended';
+          $('res-sort').value = 'recommended';
           resSearch.value = '';
           resSearchClear.classList.remove('visible');
           Object.keys(resState.flags).forEach(k => resState.flags[k] = false);
@@ -2536,7 +2766,10 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
         RESOURCES = resJson;
         safeWriteCache('fg-resources-v1', resJson);
         updateHomeCounts();
+        updateSpaceCounts();
         if (!$('panel-resources').hidden) renderResources();
+        if (state.space === 'mcp' && !$('panel-directory').hidden) renderResults();
+        renderGlobalSearch();
       }
       if (logJson) {
         CHANGELOG = logJson;
