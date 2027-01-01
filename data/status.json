@@ -1,10 +1,12 @@
 {
-  "lastRunUtc": "2026-12-31T18:52:22Z",
-  "lastRunIst": "Jan 01, 2027 · 12:22 AM IST",
-  "totalEntries": 57,
+  "lastRunUtc": "2027-01-01T08:48:38Z",
+  "lastRunIst": "Jan 01, 2027 · 02:18 PM IST",
+  "totalEntries": 59,
   "activeApis": 37,
-  "activeCli": 14,
+  "activeCli": 16,
   "retiredCount": 6,
+  "resourcesTotal": 92,
+  "resourcesOk": 90,
   "openrouterFreeCount": 18,
   "openrouterSampleFree": [
     "openrouter/free",
@@ -20,12 +22,78 @@
       "name": "NVIDIA NIM (Build)",
       "reason": "Official docs/pricing page text changed (needs quick review)",
       "url": "https://build.nvidia.com/"
+    },
+    {
+      "id": "sambanova",
+      "name": "SambaNova Cloud",
+      "reason": "Official docs/pricing page text changed (needs quick review)",
+      "url": "https://docs.sambanova.ai/docs/en/models/rate-limits"
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode CLI",
+      "reason": "Official docs/pricing page text changed (needs quick review)",
+      "url": "https://opencode.ai/docs/cli/"
+    },
+    {
+      "id": "kilo-cli",
+      "name": "Kilo Code CLI",
+      "reason": "Official docs/pricing page text changed (needs quick review)",
+      "url": "https://kilo.ai/landing/free-models"
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama (Local AI CLI + API)",
+      "reason": "Official docs/pricing page text changed (needs quick review)",
+      "url": "https://ollama.com/"
+    },
+    {
+      "id": "exa",
+      "name": "Exa",
+      "reason": "Official docs/pricing page text changed (needs quick review)",
+      "url": "https://exa.ai/blog/best-free-web-search-apis"
+    },
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "reason": "Official docs/pricing page text changed (needs quick review)",
+      "url": "https://docs.firecrawl.dev"
+    },
+    {
+      "id": "pinecone",
+      "name": "Pinecone (Starter)",
+      "reason": "Official docs/pricing page text changed (needs quick review)",
+      "url": "https://docs.pinecone.io/"
+    },
+    {
+      "id": "gladia",
+      "name": "Gladia",
+      "reason": "Official docs/pricing page text changed (needs quick review)",
+      "url": "https://docs.gladia.io"
+    },
+    {
+      "id": "stability-ai",
+      "name": "Stability AI API",
+      "reason": "Official docs/pricing page text changed (needs quick review)",
+      "url": "https://docs.stability.ai"
+    },
+    {
+      "id": "deepl",
+      "name": "DeepL API (Developer)",
+      "reason": "Official docs/pricing page text changed (needs quick review)",
+      "url": "https://developers.deepl.com/docs"
+    },
+    {
+      "id": "cline-cli",
+      "name": "Cline CLI",
+      "reason": "Official docs/pricing page text changed (needs quick review)",
+      "url": "https://docs.cline.bot/getting-started/installing-cline"
     }
   ],
   "checks": {
     "gemini": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "b9508130380bb1cd",
       "version": null,
@@ -34,7 +102,7 @@
     },
     "sarvam-ai": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "96a00e37256dd6ce",
       "version": null,
@@ -43,7 +111,7 @@
     },
     "openrouter": {
       "type": "openrouter_api",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": null,
       "version": null,
@@ -52,7 +120,7 @@
     },
     "groq": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "8b8cb9de0f67de47",
       "version": null,
@@ -61,7 +129,7 @@
     },
     "cloudflare": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "0fb708a65b61dc40",
       "version": null,
@@ -70,7 +138,7 @@
     },
     "z-ai": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "3b7727ac83e8ce84",
       "version": null,
@@ -79,16 +147,16 @@
     },
     "nvidia-nim": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "50bb494aa4debf36",
+      "docsHash": "75435e9e454c93b0",
       "version": null,
       "ok": true,
       "note": "Docs text changed"
     },
     "cohere": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "cdb4aa7c166946cf",
       "version": null,
@@ -97,7 +165,7 @@
     },
     "assemblyai": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "994ebf0f26b1e477",
       "version": null,
@@ -106,7 +174,7 @@
     },
     "elevenlabs": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "7b7179284470a421",
       "version": null,
@@ -115,7 +183,7 @@
     },
     "deepgram": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 429,
       "docsHash": null,
       "version": null,
@@ -124,7 +192,7 @@
     },
     "pollinations": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "1f486a4dea8b5ccc",
       "version": null,
@@ -133,25 +201,25 @@
     },
     "sambanova": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "f82933c57b44f534",
+      "docsHash": "757baf2e7b46815e",
       "version": null,
       "ok": true,
-      "note": "Docs unchanged"
+      "note": "Docs text changed"
     },
     "opencode": {
       "type": "npm_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "58895d9b3aff8d5e",
+      "docsHash": "c20648307deb2ce1",
       "version": "2.7.0",
       "ok": true,
-      "note": "Latest version 2.7.0"
+      "note": "Latest version 2.7.0 | Docs text changed"
     },
     "gemini-cli": {
       "type": "npm_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "191dd0b8290bab52",
       "version": "0.74.1",
@@ -160,43 +228,43 @@
     },
     "kilo-cli": {
       "type": "npm_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "d278e422add14533",
+      "docsHash": "8f0b82f596209658",
       "version": "7.11.3",
       "ok": true,
-      "note": "Latest version 7.11.3"
+      "note": "Latest version 7.11.3 | Docs text changed"
     },
     "aider": {
       "type": "github_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "e2afacf258dbb642",
+      "docsHash": "3ebd2390390118a5",
       "version": "v0.86.0",
       "ok": true,
-      "note": "Latest version v0.86.0"
+      "note": "Latest version v0.86.0 | Docs text changed"
     },
     "goose": {
       "type": "github_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "cac891c37500675a",
+      "docsHash": "659f8e983fd88a75",
       "version": "v1.64.0",
       "ok": true,
-      "note": "Latest version v1.64.0"
+      "note": "Latest version v1.64.0 | Docs text changed"
     },
     "ollama": {
       "type": "github_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "3348cacdba0fce43",
+      "docsHash": "9551424fe322c692",
       "version": "v0.40.26",
       "ok": true,
-      "note": "Latest version v0.40.26"
+      "note": "Latest version v0.40.26 | Docs text changed"
     },
     "mistral": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "1346b76efdeee029",
       "version": null,
@@ -205,7 +273,7 @@
     },
     "huggingface": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "e9bf9f3f837aa69b",
       "version": null,
@@ -214,7 +282,7 @@
     },
     "cerebras": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "32931218130ad3b0",
       "version": null,
@@ -223,16 +291,16 @@
     },
     "qwen-code-oauth": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "1a13767733b30149",
+      "docsHash": "8e1f59119ef4554f",
       "version": null,
       "ok": true,
       "note": "Docs text changed"
     },
     "bhashini": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "fad0a679ceb66dc9",
       "version": null,
@@ -241,7 +309,7 @@
     },
     "ovhcloud-ai": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "d31a7f4e4cd74e64",
       "version": null,
@@ -250,7 +318,7 @@
     },
     "openai-moderation": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "53a43cf972623529",
       "version": null,
@@ -259,7 +327,7 @@
     },
     "tavily": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "f6cf357dcda91d02",
       "version": null,
@@ -268,25 +336,25 @@
     },
     "exa": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "223ddc3bf0afbbd8",
+      "docsHash": "20e7485c21dc030a",
       "version": null,
       "ok": true,
-      "note": "Docs unchanged"
+      "note": "Docs text changed"
     },
     "firecrawl": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "55cbb7f7704bbd2f",
+      "docsHash": "b07676f89ec96409",
       "version": null,
       "ok": true,
-      "note": "Docs unchanged"
+      "note": "Docs text changed"
     },
     "jina-ai": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "cfc9c6d27b1f3140",
       "version": null,
@@ -295,7 +363,7 @@
     },
     "serper": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "8a547e94d40518e1",
       "version": null,
@@ -304,7 +372,7 @@
     },
     "voyage-ai": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "e6c7eb5c2edcd8b8",
       "version": null,
@@ -313,7 +381,7 @@
     },
     "mixedbread": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "5ad700e990dbc2bb",
       "version": null,
@@ -322,16 +390,16 @@
     },
     "pinecone": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "c9b27a2d77afda54",
+      "docsHash": "74924a7e82bf51ca",
       "version": null,
       "ok": true,
-      "note": "Docs unchanged"
+      "note": "Docs text changed"
     },
     "qdrant": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "ed360b4002f3a9f0",
       "version": null,
@@ -340,7 +408,7 @@
     },
     "cartesia": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "52cc88da3c737084",
       "version": null,
@@ -349,7 +417,7 @@
     },
     "speechmatics": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "31bc09c91d52b140",
       "version": null,
@@ -358,16 +426,16 @@
     },
     "gladia": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "ff51a82e9d7151e3",
+      "docsHash": "2a6ef3d6b24d798f",
       "version": null,
       "ok": true,
-      "note": "Docs unchanged"
+      "note": "Docs text changed"
     },
     "unreal-speech": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "45b33374fcb26440",
       "version": null,
@@ -376,7 +444,7 @@
     },
     "clipdrop": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "bf3777ad50f70dfa",
       "version": null,
@@ -385,7 +453,7 @@
     },
     "leonardo-ai": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "d51cd43ded2ca1f7",
       "version": null,
@@ -394,16 +462,16 @@
     },
     "stability-ai": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "11bb501397f05b30",
+      "docsHash": "213a42316e379421",
       "version": null,
       "ok": true,
-      "note": "Docs unchanged"
+      "note": "Docs text changed"
     },
     "kling-ai": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "daaabd1e81ecef06",
       "version": null,
@@ -412,7 +480,7 @@
     },
     "llamaparse": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "2614551d38a160c2",
       "version": null,
@@ -421,7 +489,7 @@
     },
     "ocr-space": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "25672640d37b50e3",
       "version": null,
@@ -430,34 +498,34 @@
     },
     "deepl": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "877a692baa74156f",
+      "docsHash": "d8f2845292b828a0",
       "version": null,
       "ok": true,
-      "note": "Docs unchanged"
+      "note": "Docs text changed"
     },
     "libretranslate": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "197a430fb81a3ff8",
+      "docsHash": "cb347f592a23b73c",
       "version": null,
       "ok": true,
-      "note": "Docs unchanged"
+      "note": "Docs text changed"
     },
     "cline-cli": {
       "type": "npm_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "f4cdb47604d928c0",
+      "docsHash": "0dea07111afbad3e",
       "version": "3.0.77",
       "ok": true,
-      "note": "Latest version 3.0.77"
+      "note": "Latest version 3.0.77 | Docs text changed"
     },
     "crush": {
       "type": "github_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "08dc1678285aa7a5",
       "version": "v1.2.1",
@@ -466,75 +534,739 @@
     },
     "simonw-llm": {
       "type": "github_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "e66bfabcbf50c437",
+      "docsHash": "ed28a6c3a8c2b79b",
       "version": "0.38",
       "ok": true,
-      "note": "Latest version 0.38"
+      "note": "Latest version 0.38 | Docs text changed"
     },
     "llama-cpp": {
       "type": "github_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "b2d74f6f5c604b99",
+      "docsHash": "9454cf44777fdf2d",
       "version": "v1.3.0",
       "ok": true,
-      "note": "Latest version v1.3.0"
+      "note": "Latest version v1.3.0 | Docs text changed"
     },
     "whisper-cpp": {
       "type": "github_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "b2d97fed05fbf4dd",
+      "docsHash": "f8a897816dc26515",
       "version": "v1.9.6",
       "ok": true,
-      "note": "Latest version v1.9.6"
+      "note": "Latest version v1.9.6 | Docs text changed"
     },
     "piper-tts": {
       "type": "github_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "b82e07fe4770e98a",
+      "docsHash": "5a99afcf3be22893",
       "version": "v1.9.3",
       "ok": true,
-      "note": "Latest version v1.9.3"
+      "note": "Latest version v1.9.3 | Docs text changed"
     },
     "openai-whisper-local": {
       "type": "github_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "b677f853f5409b0d",
+      "docsHash": "d8f56d96bac518c5",
       "version": "v20250625",
       "ok": true,
-      "note": "Latest version v20250625"
+      "note": "Latest version v20250625 | Docs text changed"
     },
     "surya-ocr": {
       "type": "github_and_docs",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "70513b06b53b2293",
+      "docsHash": "8b17bb2568359cf0",
       "version": "v0.24.1",
       "ok": true,
-      "note": "Latest version v0.24.1"
+      "note": "Latest version v0.24.1 | Docs text changed"
     },
     "charm-mods": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
-      "docsHash": "2b00991f63bc2f3d",
+      "docsHash": "5b4f609f34101335",
       "version": null,
       "ok": true,
-      "note": "Docs unchanged"
+      "note": "Docs text changed"
     },
     "brave-search": {
       "type": "docs_watch",
-      "checkedAt": "2026-12-31T18:52:22Z",
+      "checkedAt": "2027-01-01T08:48:38Z",
       "httpStatus": 200,
       "docsHash": "30386f1a509752fb",
       "version": null,
       "ok": true,
       "note": "Docs unchanged"
+    },
+    "vosk": {
+      "type": "docs_watch",
+      "checkedAt": "2027-01-01T08:48:38Z",
+      "httpStatus": 200,
+      "docsHash": "46d3b4213f6a62ca",
+      "version": null,
+      "ok": true,
+      "note": "Docs unchanged"
+    },
+    "speechbrain": {
+      "type": "docs_watch",
+      "checkedAt": "2027-01-01T08:48:38Z",
+      "httpStatus": 200,
+      "docsHash": "7b189ebd88115672",
+      "version": null,
+      "ok": true,
+      "note": "Docs unchanged"
+    }
+  },
+  "resourceChecks": {
+    "cloudflare-pages": {
+      "category": "hosting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "github-pages": {
+      "category": "hosting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "vercel-hobby": {
+      "category": "hosting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "netlify-free": {
+      "category": "hosting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "surge-sh": {
+      "category": "hosting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "render-free": {
+      "category": "hosting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "koyeb-free": {
+      "category": "hosting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "back4app": {
+      "category": "hosting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "oracle-cloud-always-free": {
+      "category": "hosting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "google-cloud-always-free": {
+      "category": "hosting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "aws-free-tier": {
+      "category": "hosting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "azure-free": {
+      "category": "hosting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "supabase": {
+      "category": "database",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "neon": {
+      "category": "database",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "turso": {
+      "category": "database",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "cloudflare-d1": {
+      "category": "database",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "mongodb-atlas": {
+      "category": "database",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "upstash-redis": {
+      "category": "database",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "cloudflare-kv": {
+      "category": "database",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "firebase-spark": {
+      "category": "database",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "cloudflare-r2": {
+      "category": "database",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "appwrite": {
+      "category": "database",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "pocketbase": {
+      "category": "database",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "hoppscotch": {
+      "category": "api",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "bruno": {
+      "category": "api",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "cloudflare-tunnel": {
+      "category": "api",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "ngrok-free": {
+      "category": "api",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "webhook-site": {
+      "category": "api",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "beeceptor": {
+      "category": "api",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "clerk-free": {
+      "category": "api",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "regex101": {
+      "category": "api",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "jwt-io": {
+      "category": "api",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "crontab-guru": {
+      "category": "api",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "resend": {
+      "category": "alerting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "brevo": {
+      "category": "alerting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "mailtrap-sandbox": {
+      "category": "alerting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "telegram-bot-api": {
+      "category": "alerting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "ntfy-sh": {
+      "category": "alerting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "discord-webhooks": {
+      "category": "alerting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "gotify": {
+      "category": "alerting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "uptimerobot": {
+      "category": "alerting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "better-stack": {
+      "category": "alerting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "sentry-dev": {
+      "category": "alerting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "healthchecks-io": {
+      "category": "alerting",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "stirling-pdf": {
+      "category": "converters",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "pdf24-tools": {
+      "category": "converters",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "pandoc": {
+      "category": "converters",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "libreoffice-cli": {
+      "category": "converters",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "squoosh": {
+      "category": "converters",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "svgomg": {
+      "category": "converters",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "imagemagick": {
+      "category": "converters",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "ffmpeg": {
+      "category": "converters",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "handbrake": {
+      "category": "converters",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "cyberchef": {
+      "category": "converters",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "it-tools": {
+      "category": "converters",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "transform-tools": {
+      "category": "converters",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "lucide-icons": {
+      "category": "design",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "tabler-icons": {
+      "category": "design",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "heroicons": {
+      "category": "design",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "undraw": {
+      "category": "design",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "google-fonts": {
+      "category": "design",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "fontshare": {
+      "category": "design",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "coolors": {
+      "category": "design",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "realtime-colors": {
+      "category": "design",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "excalidraw": {
+      "category": "design",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "mermaid-live": {
+      "category": "design",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "unsplash": {
+      "category": "design",
+      "httpStatus": 401,
+      "ok": false,
+      "consecutiveFailures": 1,
+      "note": "HTTP 401"
+    },
+    "pexels": {
+      "category": "design",
+      "httpStatus": 403,
+      "ok": false,
+      "consecutiveFailures": 0,
+      "note": "Bot-limited (HTTP 403)"
+    },
+    "globalping": {
+      "category": "network",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "ping-pe": {
+      "category": "network",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "test-ipv6": {
+      "category": "network",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "fast-com": {
+      "category": "network",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "dnschecker": {
+      "category": "network",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "mxtoolbox": {
+      "category": "network",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "whatsmydns": {
+      "category": "network",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "bgp-he-net": {
+      "category": "network",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "ssl-labs": {
+      "category": "network",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "security-headers": {
+      "category": "network",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "httpbin": {
+      "category": "network",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "crt-sh": {
+      "category": "network",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "mcp-servers": {
+      "category": "mcp",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "github-mcp-server": {
+      "category": "mcp",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "context7-mcp": {
+      "category": "mcp",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "mcp-inspector": {
+      "category": "mcp",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "playwright-mcp": {
+      "category": "mcp",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "chrome-devtools-mcp": {
+      "category": "mcp",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "fetch-mcp": {
+      "category": "mcp",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "exa-mcp-server": {
+      "category": "mcp",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "filesystem-mcp": {
+      "category": "mcp",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "dbhub-mcp": {
+      "category": "mcp",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "supabase-mcp": {
+      "category": "mcp",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
+    },
+    "fastmcp": {
+      "category": "mcp",
+      "httpStatus": 200,
+      "ok": true,
+      "consecutiveFailures": 0,
+      "note": "OK"
     }
   }
 }
