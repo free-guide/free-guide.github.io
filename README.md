@@ -3,7 +3,7 @@
 A daily-verified directory of free developer resources organized into tabs: **AI**, **Hosting**, **Database**, **API**, **Alerting**, and **Converters**.
 
 - **Live Site:** https://free-guide.github.io/
-- **Daily Check:** **7:00 AM IST (`01:30 UTC`)** via GitHub Actions
+- **Daily Check:** Automatically checked every morning at **7:00 AM IST (`01:30 UTC`)**
 - **Policy:** Official signup links, docs, and install commands only — no leaked or shared keys.
 
 ## What's Inside
