@@ -1126,6 +1126,7 @@
         <button class="nav-tab" role="tab" id="tab-design" aria-selected="false" data-panel="panel-resources" data-category="design">Design</button>
         <button class="nav-tab" role="tab" id="tab-network" aria-selected="false" data-panel="panel-resources" data-category="network">Network</button>
         <button class="nav-tab" role="tab" id="tab-mcp" aria-selected="false" data-panel="panel-resources" data-category="mcp">MCP</button>
+        <button class="nav-tab" role="tab" id="tab-skills" aria-selected="false" data-panel="panel-resources" data-category="skills">Skills</button>
       </nav>
 
       <div class="topbar-actions">
@@ -1224,6 +1225,7 @@
               <option value="design">Design</option>
               <option value="network">Network</option>
               <option value="mcp">MCP</option>
+              <option value="skills">Skills</option>
             </select>
             <button class="chip-toggle g-flag" type="button" data-g-flag="noCard" aria-pressed="false">No Card</button>
             <button class="chip-toggle g-flag" type="button" data-g-flag="cardRequired" aria-pressed="false">Card Required</button>
@@ -1327,8 +1329,16 @@
               <span class="cat-card-title">MCP Tools</span>
               <span class="cat-count" id="home-cnt-mcp">Active</span>
             </div>
-            <p>Free Model Context Protocol servers: GitHub, Playwright, Chrome DevTools, Context7, Filesystem, DBHub, and FastMCP.</p>
+            <p>Free Model Context Protocol servers: GitHub, Playwright, Chrome DevTools, Context7, Video/FFmpeg MCPs, DBs &amp; SDKs.</p>
             <span class="cat-cta">Explore MCP →</span>
+          </button>
+          <button type="button" class="cat-card" data-jump-tab="tab-skills">
+            <div class="cat-card-top">
+              <span class="cat-card-title">AI Skills</span>
+              <span class="cat-count" id="home-cnt-skills">Active</span>
+            </div>
+            <p>Top reusable agent skills &amp; rule repos: obra/superpowers, Anthropic, Vercel, Google Stitch, cursorrules &amp; video skills.</p>
+            <span class="cat-cta">Explore Skills →</span>
           </button>
         </div>
       </div>
@@ -1705,6 +1715,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
             <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-design">Design &amp; Assets</button></li>
             <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-network">Network &amp; Diagnostics</button></li>
             <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-mcp">MCP Servers &amp; Tools</button></li>
+            <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-skills">AI Skills &amp; Rules</button></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -2249,12 +2260,22 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
       },
       mcp: {
         title: 'MCP Servers & Tools',
-        desc: 'Free, open-source <strong>Model Context Protocol (MCP)</strong> servers, debuggers, and frameworks — plug directly into Claude, Cursor, OpenCode, and other AI coding agents.',
+        desc: 'Free, open-source <strong>Model Context Protocol (MCP)</strong> servers, video editors, debuggers, and official SDKs for coding agents.',
         subspaces: [
-          { id: 'all', label: 'All MCP', sub: 'Servers, web tools & SDKs' },
-          { id: 'dev', label: 'Official & Dev', sub: 'Reference, GitHub, Context7, Inspector' },
-          { id: 'web', label: 'Browser & Web', sub: 'Playwright, Chrome DevTools, Fetch' },
-          { id: 'local', label: 'Local & Data', sub: 'Filesystem, DBHub, Supabase, FastMCP' },
+          { id: 'all', label: 'All MCP', sub: 'Servers, video, web & SDKs' },
+          { id: 'dev', label: 'Official & Dev', sub: 'Reference, GitHub, Cloud, IaC' },
+          { id: 'web', label: 'Browser & Web', sub: 'Playwright, DevTools, Search' },
+          { id: 'local', label: 'Local, Video & DB', sub: 'Video/FFmpeg, DBs & SDKs' },
+        ],
+      },
+      skills: {
+        title: 'Top AI Skills & Agent Rules',
+        desc: 'High-starred reusable <strong>SKILL.md</strong> workflows, official agent skill packs, and coding rules for Claude Code, Codex, Cursor, and Gemini CLI.',
+        subspaces: [
+          { id: 'all', label: 'All Skills', sub: 'Frameworks, catalogs & media' },
+          { id: 'frameworks', label: 'Official & Frameworks', sub: 'Superpowers, Anthropic, Vercel' },
+          { id: 'libraries', label: 'Skill Libraries', sub: 'Catalogs, cursorrules & FFmpeg' },
+          { id: 'specialized', label: 'Video & Specialized', sub: 'HyperFrames, OpenMotion, ComfyUI' },
         ],
       },
     };
@@ -2274,7 +2295,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
     function updateHomeCounts() {
       const aiActive = ITEMS.filter(x => x.status !== 'off').length;
       if ($('home-cnt-ai') && aiActive) $('home-cnt-ai').textContent = `${aiActive} tools`;
-      ['hosting', 'database', 'api', 'alerting', 'converters', 'design', 'network', 'mcp'].forEach(cat => {
+      ['hosting', 'database', 'api', 'alerting', 'converters', 'design', 'network', 'mcp', 'skills'].forEach(cat => {
         const el = $(`home-cnt-${cat}`);
         if (!el) return;
         const cnt = RESOURCES.filter(x => x.category === cat).length;
@@ -2414,12 +2435,12 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
     const CAT_LABELS = {
       ai: 'AI', hosting: 'Hosting', database: 'Database', api: 'API',
       alerting: 'Alerting', converters: 'Converters', design: 'Design',
-      network: 'Network', mcp: 'MCP',
+      network: 'Network', mcp: 'MCP', skills: 'Skills',
     };
     const CAT_TAB_IDS = {
       ai: 'tab-directory', hosting: 'tab-hosting', database: 'tab-database',
       api: 'tab-api', alerting: 'tab-alerting', converters: 'tab-converters',
-      design: 'tab-design', network: 'tab-network', mcp: 'tab-mcp',
+      design: 'tab-design', network: 'tab-network', mcp: 'tab-mcp', skills: 'tab-skills',
     };
     const gState = {
       search: '', category: 'all', sort: 'recommended',

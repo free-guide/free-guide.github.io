@@ -2789,5 +2789,423 @@
     "catch": "Great alternative to paid monitoring stacks.",
     "url": "https://github.com/ccfos/nightingale",
     "docsUrl": "https://github.com/ccfos/nightingale"
+  },
+  {
+    "id": "hyperframes-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "HyperFrames (HeyGen)",
+    "badges": [
+      "Apache-2.0",
+      "Video Editor"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source AI video editor by HeyGen — edit footage and render MP4s from HTML with Claude Code, Codex, or HyperFrames Studio.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Runs locally; 118k+ GitHub stars.",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "docsUrl": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "id": "concat-video-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "Concat (CapCut Alternative)",
+    "badges": [
+      "AGPL-3.0",
+      "Video + MCP"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source CapCut-style desktop video editor with built-in MCP server support for AI-assisted editing.",
+    "freeLimit": "100% free & AGPL-3.0 open source",
+    "catch": "Check AGPL-3.0 obligations if redistributing modified builds.",
+    "url": "https://github.com/jub0t/Concat",
+    "docsUrl": "https://github.com/jub0t/Concat"
+  },
+  {
+    "id": "openmotion-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "OpenMotion (Motion Graphics)",
+    "badges": [
+      "Apache-2.0",
+      "Reels / Shorts"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source motion-graphics & short-video studio turning reference videos into editable MP4s with 300+ Motion.md guides.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Supports 22 coding agents (Claude Code, Codex, etc.).",
+    "url": "https://github.com/nexu-io/openmotion",
+    "docsUrl": "https://github.com/nexu-io/openmotion"
+  },
+  {
+    "id": "ffmpeg-skill-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "ffmpeg-skill (Local Video)",
+    "badges": [
+      "No Cloud",
+      "FFmpeg"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Local FFmpeg video editing for AI agents: captions, vertical crop, pause removal, and loudness normalization with zero cloud APIs.",
+    "freeLimit": "100% free & runs offline (no API keys)",
+    "catch": "Check repository LICENSE file; requires local FFmpeg.",
+    "url": "https://github.com/kajisho5/ffmpeg-skill",
+    "docsUrl": "https://github.com/kajisho5/ffmpeg-skill"
+  },
+  {
+    "id": "firered-openstoryline",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "FireRed-OpenStoryline",
+    "badges": [
+      "Apache-2.0",
+      "Video Agent"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "AI video editing agent using LLM planning, human-in-the-loop review, and reusable Style Skills for storytelling edits.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Pair with your preferred LLM backend or free API key.",
+    "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline",
+    "docsUrl": "https://github.com/FireRedTeam/FireRed-OpenStoryline"
+  },
+  {
+    "id": "openchatcut-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "OpenChatCut (Timeline + MCP)",
+    "badges": [
+      "AGPL-3.0",
+      "Remotion"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Local-first conversational AI video editor with a multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
+    "freeLimit": "100% free & AGPL-3.0 open source",
+    "catch": "Check AGPL-3.0 license before redistributing.",
+    "url": "https://github.com/0xsline/OpenChatCut",
+    "docsUrl": "https://github.com/0xsline/OpenChatCut"
+  },
+  {
+    "id": "chatcut-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "ChatCut Agent Plugin & MCP",
+    "badges": [
+      "Apache-2.0",
+      "Captions / Cuts"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "AI video editor plugin and MCP server for removing silences/filler words, adding subtitles, motion graphics, and exporting timelines.",
+    "freeLimit": "100% free & Apache-2.0 plugin/MCP",
+    "catch": "Works with Claude Code, Codex, Cursor, and Gemini CLI.",
+    "url": "https://github.com/ChatCut-Inc/agent-plugin",
+    "docsUrl": "https://github.com/ChatCut-Inc/agent-plugin"
+  },
+  {
+    "id": "premiere-pro-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "Adobe Premiere Pro MCP",
+    "badges": [
+      "MIT License",
+      "Premiere"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Open-source MCP server exposing AI-driven video editing tools for Adobe Premiere Pro timelines and sequences.",
+    "freeLimit": "100% free & MIT open-source MCP",
+    "catch": "Requires a licensed local Adobe Premiere Pro installation.",
+    "url": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP",
+    "docsUrl": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP"
+  },
+  {
+    "id": "comfyui-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "ComfyUI MCP Server",
+    "badges": [
+      "MIT License",
+      "Image/Video/Audio"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Local-first MCP control plane for ComfyUI with 38 MCP tools and 42 AI skills for image, video, and audio generation workflows.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Requires local ComfyUI + GPU (or optional cloud Comfy).",
+    "url": "https://github.com/artokun/comfyui-mcp",
+    "docsUrl": "https://github.com/artokun/comfyui-mcp"
+  },
+  {
+    "id": "kinocut-mcp",
+    "category": "mcp",
+    "subspace": "local",
+    "name": "KinoCut Video Editing MCP",
+    "badges": [
+      "Apache-2.0",
+      "FFmpeg"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Guardrailed local video editing MCP server combining FFmpeg, HyperFrames, Python client, and CLI repurposing tools.",
+    "freeLimit": "100% free & Apache-2.0 open source (local)",
+    "catch": "Fast, free, no cloud uploads required.",
+    "url": "https://github.com/KyaniteLabs/kinocut",
+    "docsUrl": "https://github.com/KyaniteLabs/kinocut"
+  },
+  {
+    "id": "obra-superpowers",
+    "category": "skills",
+    "subspace": "frameworks",
+    "name": "obra/superpowers",
+    "badges": [
+      "MIT License",
+      "346k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "The most-starred agentic skills framework and disciplined software development methodology for AI coding agents.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Works across modern coding agents supporting SKILL.md workflows.",
+    "url": "https://github.com/obra/superpowers",
+    "docsUrl": "https://github.com/obra/superpowers"
+  },
+  {
+    "id": "anthropics-skills",
+    "category": "skills",
+    "subspace": "frameworks",
+    "name": "Anthropic Official Skills",
+    "badges": [
+      "Official",
+      "214k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": false,
+    "selfHost": false,
+    "desc": "Anthropic's official public repository of Agent Skills demonstrating best-practice skill structure and reusable workflows.",
+    "freeLimit": "Free public reference repository",
+    "catch": "No standard license file — reference directly rather than copying verbatim.",
+    "url": "https://github.com/anthropics/skills",
+    "docsUrl": "https://github.com/anthropics/skills"
+  },
+  {
+    "id": "vercel-agent-skills",
+    "category": "skills",
+    "subspace": "frameworks",
+    "name": "Vercel Agent Skills",
+    "badges": [
+      "Official",
+      "36k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": false,
+    "selfHost": false,
+    "desc": "Vercel's official collection of Agent Skills covering React, Next.js, web performance, and deployment best practices.",
+    "freeLimit": "Free public reference repository",
+    "catch": "No standard license file — verify terms before redistributing.",
+    "url": "https://github.com/vercel-labs/agent-skills",
+    "docsUrl": "https://github.com/vercel-labs/agent-skills"
+  },
+  {
+    "id": "google-stitch-skills",
+    "category": "skills",
+    "subspace": "frameworks",
+    "name": "Google Stitch Skills",
+    "badges": [
+      "Apache-2.0",
+      "19k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Google Labs Agent Skills library following the open Agent Skills standard for Antigravity, Gemini CLI, Claude Code, and Cursor.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Designed to pair cleanly with the Stitch MCP server.",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "docsUrl": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+    "id": "agentic-awesome-skills",
+    "category": "skills",
+    "subspace": "libraries",
+    "name": "Agentic Awesome Skills",
+    "badges": [
+      "MIT License",
+      "4,000+ Skills"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Massive catalog of 4,000+ reusable AI agent skills for Claude Code, Codex, Cursor, and Gemini CLI with local catalog discovery.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Review individual skill instructions before enabling in trusted projects.",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "docsUrl": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+    "id": "awesome-cursorrules",
+    "category": "skills",
+    "subspace": "libraries",
+    "name": "awesome-cursorrules",
+    "badges": [
+      "CC0-1.0",
+      "Public Domain"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Public-domain collection of custom rules and configuration files tailored for Cursor and other rule-aware AI coding editors.",
+    "freeLimit": "100% free & CC0-1.0 public domain",
+    "catch": "Pick only rules matching your framework version to avoid stale advice.",
+    "url": "https://github.com/PatrickJS/awesome-cursorrules",
+    "docsUrl": "https://github.com/PatrickJS/awesome-cursorrules"
+  },
+  {
+    "id": "voltagent-claude-skills",
+    "category": "skills",
+    "subspace": "libraries",
+    "name": "VoltAgent Agent Skills",
+    "badges": [
+      "MIT License",
+      "1,000+ Skills"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Curated MIT collection of 1,000+ agent skills from dev teams and the community compatible with Claude Code, Codex, Gemini CLI & Cursor.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Check last updated date on niche framework skills.",
+    "url": "https://github.com/VoltAgent/claude-code-skills",
+    "docsUrl": "https://github.com/VoltAgent/claude-code-skills"
+  },
+  {
+    "id": "ffmpeg-skill-card",
+    "category": "skills",
+    "subspace": "libraries",
+    "name": "ffmpeg-skill (Video Skill)",
+    "badges": [
+      "Offline CLI",
+      "20k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Plug-and-play video editing skill for Claude Code, Cursor, and Codex powered by local FFmpeg — captions, cuts, and vertical framing.",
+    "freeLimit": "100% free & zero cloud API keys",
+    "catch": "Requires local FFmpeg installed; check repo LICENSE.",
+    "url": "https://github.com/kajisho5/ffmpeg-skill",
+    "docsUrl": "https://github.com/kajisho5/ffmpeg-skill"
+  },
+  {
+    "id": "hyperframes-skill",
+    "category": "skills",
+    "subspace": "specialized",
+    "name": "HyperFrames Video Studio",
+    "badges": [
+      "Apache-2.0",
+      "Video Skills"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Write HTML, render MP4 — agent-first video editing workflows and templates built for Claude Code, Codex, and HyperFrames Studio.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Great for programmatic promos, explainers, and automated cuts.",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "docsUrl": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "id": "openmotion-skill",
+    "category": "skills",
+    "subspace": "specialized",
+    "name": "OpenMotion (300+ Motion.md)",
+    "badges": [
+      "Apache-2.0",
+      "Motion Guides"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Agentic motion-graphics studio shipping 300+ Motion.md guides compatible with 22 coding agents for YouTube, Shorts, and Reels.",
+    "freeLimit": "100% free & Apache-2.0 open source",
+    "catch": "Supports custom brand kits and MP4 export.",
+    "url": "https://github.com/nexu-io/openmotion",
+    "docsUrl": "https://github.com/nexu-io/openmotion"
+  },
+  {
+    "id": "comfyui-mcp-skills",
+    "category": "skills",
+    "subspace": "specialized",
+    "name": "ComfyUI MCP (42 AI Skills)",
+    "badges": [
+      "MIT License",
+      "Media Workflows"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Bundled 42 AI skills and 38 MCP tools for authoring and running local ComfyUI image, video, and audio pipelines via natural language.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Works with Claude, Gemini, ChatGPT, or offline Ollama.",
+    "url": "https://github.com/artokun/comfyui-mcp",
+    "docsUrl": "https://github.com/artokun/comfyui-mcp"
+  },
+  {
+    "id": "claude-video-vision",
+    "category": "skills",
+    "subspace": "specialized",
+    "name": "claude-video-vision",
+    "badges": [
+      "MIT License",
+      "Video Analysis"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Claude Code plugin/skill adding video understanding with local frame extraction and multimodal audio analysis.",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Runs frame extraction locally on your machine.",
+    "url": "https://github.com/jordanrendric/claude-video-vision",
+    "docsUrl": "https://github.com/jordanrendric/claude-video-vision"
   }
 ]

@@ -1,6 +1,6 @@
 # Free Guide
 
-A daily-verified directory of free developer resources organized into tabs: **AI**, **Hosting**, **Database**, **API**, **Alerting**, **Converters**, **Design & Assets**, **Network**, and **MCP**.
+A daily-verified directory of free developer resources organized into tabs: **AI**, **Hosting**, **Database**, **API**, **Alerting**, **Converters**, **Design & Assets**, **Network**, **MCP**, and **Skills**.
 
 - **Live Site:** https://free-guide.github.io/
 - **Daily Check:** Automatically checked every morning at **7:00 AM IST (`01:30 UTC`)**
@@ -12,7 +12,7 @@ If it saved you time, **star the repo**!
 
 Live counts are displayed dynamically on https://free-guide.github.io/ from `data/items.json` and `data/resources.json`.
 
-- **AI** — **Free APIs**, **Terminal & CLI Tools**, and **Changed & Retired** warnings
+- **AI** — **Free APIs**, **Terminal & CLI Tools**, **MCP Tools**, and **Changed & Retired** warnings
 - **Hosting** — Static & Frontend, Backend / PaaS, and Cloud Always Free VMs (card-required tiers clearly flagged)
 - **Database** — SQL / Postgres, NoSQL & Redis caches, and Object Storage / BaaS
 - **API** — API clients, localhost tunnels & webhooks, and quick dev utilities
@@ -20,7 +20,8 @@ Live counts are displayed dynamically on https://free-guide.github.io/ from `dat
 - **Converters** — PDF & docs, image/audio/video tools, and Base64 / JSON / YAML / code encoders
 - **Design & Assets** — Open-source icons, free fonts, color palettes, diagrams, and stock media
 - **Network** — Globalping, multi-region ping/MTR, DNS propagation, MX/SPF/DMARC, SSL Labs, and HTTP echo tools
-- **MCP** — Official reference servers, GitHub/Playwright/Chrome DevTools MCP, Context7, DBHub, Supabase, and FastMCP
+- **MCP** — Official reference servers, video-editing/FFmpeg MCPs, browser/web tools, databases, and official SDKs
+- **Skills** — Top AI agent skills & rules (`obra/superpowers`, Anthropic, Vercel, Google Stitch, `awesome-cursorrules`, video skills)
 
 ## How Automation Works
 
