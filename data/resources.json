@@ -3207,5 +3207,24 @@
     "catch": "Runs frame extraction locally on your machine.",
     "url": "https://github.com/jordanrendric/claude-video-vision",
     "docsUrl": "https://github.com/jordanrendric/claude-video-vision"
+  },
+  {
+    "id": "ponytail-skill",
+    "category": "skills",
+    "subspace": "frameworks",
+    "name": "Ponytail (DietrichGebert/ponytail)",
+    "badges": [
+      "MIT License",
+      "223k+ Stars"
+    ],
+    "noCard": true,
+    "recurring": true,
+    "openSource": true,
+    "selfHost": true,
+    "desc": "Popular AI coding agent skill encouraging minimal, YAGNI-first solutions — 'makes your AI agent think like the laziest senior dev in the room.'",
+    "freeLimit": "100% free & MIT open source",
+    "catch": "Works best alongside your own tests so minimalism never skips edge cases.",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "docsUrl": "https://github.com/DietrichGebert/ponytail"
   }
 ]
