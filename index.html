@@ -6,9 +6,11 @@
   <title>Free Guide — Daily-Verified Free Developer &amp; AI Resources</title>
   <meta name="description" content="Daily-verified directory of free developer resources — starting with free AI API keys and terminal CLI tools, with more categories coming soon." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111827'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23ffffff'%3E%7B%7D%3C/text%3E%3C/svg%3E" />
+  <link rel="preload" href="./data/items.json" as="fetch" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" /></noscript>
   <style>
     :root {
       --bg: #f7f8fa;
@@ -2059,44 +2061,89 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
       syncThemeIcon();
     };
 
-    async function boot() {
+    function applyStatusData(data) {
+      if (!data) return;
+      STATUS_DATA = data;
+      if (data.lastRunIst) $('meta-last-run').textContent = data.lastRunIst;
+      if (typeof data.openrouterFreeCount === 'number') {
+        const orPill = $('meta-openrouter-free');
+        orPill.textContent = `OpenRouter :free live: ${data.openrouterFreeCount} models`;
+        orPill.hidden = false;
+      }
+    }
+
+    function safeReadCache(key) {
       try {
-        const [itemsRes, logRes, statusRes, resListRes] = await Promise.all([
-          fetch('./data/items.json', { cache: 'no-store' }),
-          fetch('./data/changelog.json', { cache: 'no-store' }),
-          fetch('./data/status.json', { cache: 'no-store' }).catch(() => null),
-          fetch('./data/resources.json', { cache: 'no-store' }).catch(() => null)
-        ]);
-        if (!itemsRes.ok || !logRes.ok) throw new Error('Failed to load directory data');
-        ITEMS = await itemsRes.json();
-        CHANGELOG = await logRes.json();
-        if (resListRes && resListRes.ok) {
-          RESOURCES = await resListRes.json();
-        }
-        if (statusRes && statusRes.ok) {
-          STATUS_DATA = await statusRes.json();
-          if (STATUS_DATA.lastRunIst) {
-            $('meta-last-run').textContent = STATUS_DATA.lastRunIst;
-          }
-          if (typeof STATUS_DATA.openrouterFreeCount === 'number') {
-            const orPill = $('meta-openrouter-free');
-            orPill.textContent = `OpenRouter :free live: ${STATUS_DATA.openrouterFreeCount} models`;
-            orPill.hidden = false;
-          }
-        } else {
-          $('meta-last-run').textContent = 'Unavailable';
-        }
-        updateSpaceCounts();
-        renderModalityBar();
-        renderResults();
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : null;
+      } catch { return null; }
+    }
+
+    function safeWriteCache(key, val) {
+      try { localStorage.setItem(key, JSON.stringify(val)); } catch {}
+    }
+
+    function renderAiDirectory() {
+      updateSpaceCounts();
+      renderModalityBar();
+      renderResults();
+    }
+
+    async function loadSecondaryData() {
+      const fetchJson = url => fetch(url).then(r => (r.ok ? r.json() : null)).catch(() => null);
+      const [statusJson, resJson, logJson] = await Promise.all([
+        fetchJson('./data/status.json'),
+        fetchJson('./data/resources.json'),
+        fetchJson('./data/changelog.json'),
+      ]);
+      if (statusJson) {
+        safeWriteCache('fg-status-v1', statusJson);
+        applyStatusData(statusJson);
+      } else if (!STATUS_DATA) {
+        $('meta-last-run').textContent = 'Unavailable';
+      }
+      if (resJson) {
+        RESOURCES = resJson;
+        safeWriteCache('fg-resources-v1', resJson);
+        if (!$('panel-resources').hidden) renderResources();
+      }
+      if (logJson) {
+        CHANGELOG = logJson;
         renderChangelog();
+      }
+    }
+
+    async function boot() {
+      // Paint immediately from cache on repeat visits (stale-while-revalidate)
+      const cachedItems = safeReadCache('fg-items-v1');
+      const cachedStatus = safeReadCache('fg-status-v1');
+      const cachedResources = safeReadCache('fg-resources-v1');
+      if (Array.isArray(cachedItems) && cachedItems.length) {
+        ITEMS = cachedItems;
+        renderAiDirectory();
+      }
+      if (cachedStatus) applyStatusData(cachedStatus);
+      if (Array.isArray(cachedResources) && cachedResources.length) RESOURCES = cachedResources;
+
+      try {
+        const itemsRes = await fetch('./data/items.json');
+        if (!itemsRes.ok) throw new Error('Failed to load items.json');
+        const freshItems = await itemsRes.json();
+        ITEMS = freshItems;
+        safeWriteCache('fg-items-v1', freshItems);
+        renderAiDirectory();
+        // Load non-critical tab/meta data after initial AI directory paints
+        if ('requestIdleCallback' in window) requestIdleCallback(() => loadSecondaryData(), { timeout: 600 });
+        else setTimeout(() => loadSecondaryData(), 0);
       } catch (err) {
-        $('meta-last-run').textContent = 'Offline / file://';
-        $('results-count').textContent = 'Unable to load data/*.json';
-        $('results-root').innerHTML = `<div class="empty-state">
-          <h3>Could not load directory JSON files</h3>
-          <p>When opening locally, serve this folder over HTTP (for example <code>python3 -m http.server</code>) or visit the live GitHub Pages site.</p>
-        </div>`;
+        if (!ITEMS.length) {
+          $('meta-last-run').textContent = 'Offline / file://';
+          $('results-count').textContent = 'Unable to load data/*.json';
+          $('results-root').innerHTML = `<div class="empty-state">
+            <h3>Could not load directory JSON files</h3>
+            <p>When opening locally, serve this folder over HTTP (for example <code>python3 -m http.server</code>) or visit the live GitHub Pages site.</p>
+          </div>`;
+        }
       }
     }
 
