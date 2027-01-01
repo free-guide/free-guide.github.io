@@ -10,6 +10,8 @@ Free AI Guide is licensed under the [MIT License](LICENSE). That license covers 
 |---|---|---|---|
 | [`mnfst/awesome-free-llm-apis`](https://github.com/mnfst/awesome-free-llm-apis) | `CC0-1.0` (Public Domain Dedication) | Active watchlist | Public domain dedication; attribution still provided out of courtesy. |
 | [`OuterSpacee/free-ai-apis`](https://github.com/OuterSpacee/free-ai-apis) | `CC0-1.0` (Public Domain Dedication — GitHub detects `NOASSERTION` due to concise `LICENSE` file text) | Active watchlist | Public domain dedication; we only extract public URLs. |
+| [`punkpeye/awesome-mcp-servers`](https://github.com/punkpeye/awesome-mcp-servers) | `MIT` | Listed MCP reference | Referenced directly as a linked directory; no README prose copied. |
+| [`wong2/awesome-mcp-servers`](https://github.com/wong2/awesome-mcp-servers) | `MIT` | Listed MCP reference | Referenced directly as a linked directory; no README prose copied. |
 
 ## Provider APIs, Tools & Trademarks
 
