@@ -911,6 +911,69 @@
     @media (max-width: 640px) {
       .guide-grid, .builder-form { grid-template-columns: minmax(0, 1fr); }
     }
+    .res-subspaces { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+    .res-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .res-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .res-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+    .res-card-title { margin: 0; font-size: 15.5px; letter-spacing: -0.01em; }
+    .res-card-desc { margin: 0; font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+    .res-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+    .res-pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .res-pill.ok { color: #0f766e; background: var(--accent-soft); border-color: var(--accent-border); }
+    .res-pill.warn { color: #b45309; background: #fef3c7; border-color: #fcd34d; }
+    [data-theme="dark"] .res-pill.warn { color: #fcd34d; background: rgba(217, 119, 6, 0.16); border-color: rgba(217, 119, 6, 0.4); }
+    .res-limit {
+      font-size: 12.5px;
+      color: var(--text);
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+    }
+    .res-catch { font-size: 12px; color: var(--text-subtle); line-height: 1.45; margin: 0; }
+    .res-snippet-wrap { position: relative; min-width: 0; }
+    .res-snippet-wrap pre {
+      margin: 0;
+      padding: 10px 56px 10px 10px;
+      font-size: 11.5px;
+      overflow-x: auto;
+      max-width: 100%;
+    }
+    .res-copy-btn {
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      height: 24px;
+      padding: 0 8px;
+      font-size: 11px;
+    }
+    .res-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px; }
+    .res-actions a { text-decoration: none; }
+    @media (max-width: 960px) {
+      .res-subspaces { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .res-grid { grid-template-columns: minmax(0, 1fr); }
+    }
   </style>
 </head>
 <body>
@@ -925,6 +988,10 @@
 
       <nav class="nav-tabs" role="tablist" aria-label="Main sections">
         <button class="nav-tab" role="tab" id="tab-directory" aria-selected="true" data-panel="panel-directory">AI</button>
+        <button class="nav-tab" role="tab" id="tab-hosting" aria-selected="false" data-panel="panel-resources" data-category="hosting">Hosting</button>
+        <button class="nav-tab" role="tab" id="tab-database" aria-selected="false" data-panel="panel-resources" data-category="database">Database</button>
+        <button class="nav-tab" role="tab" id="tab-api" aria-selected="false" data-panel="panel-resources" data-category="api">API</button>
+        <button class="nav-tab" role="tab" id="tab-alerting" aria-selected="false" data-panel="panel-resources" data-category="alerting">Alerting</button>
         <button class="nav-tab" role="tab" id="tab-changelog" aria-selected="false" data-panel="panel-changelog">Changelog</button>
         <button class="nav-tab" role="tab" id="tab-submit" aria-selected="false" data-panel="panel-submit">Submit Guide</button>
       </nav>
@@ -1620,11 +1687,207 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
       `).join('');
     }
 
+    /* Multi-category resources (Hosting, Database, API, Alerting) */
+    let RESOURCES = [];
+    const CATEGORY_META = {
+      hosting: {
+        title: 'Hosting & Cloud',
+        desc: 'Clearly separated into <strong>Static &amp; Frontend</strong>, <strong>Backend / PaaS</strong>, and <strong>Cloud Always Free VMs</strong> (card-verified cloud tiers flagged clearly).',
+        subspaces: [
+          { id: 'all', label: 'All Hosting', sub: 'Static, PaaS & Cloud VMs' },
+          { id: 'static', label: 'Static & Frontend', sub: 'Git deploys, CDN & SSL' },
+          { id: 'paas', label: 'Backend / PaaS', sub: 'Containers, Node, Python, Go' },
+          { id: 'cloud', label: 'Cloud Always Free', sub: 'VMs & serverless (check card)' },
+        ],
+      },
+      database: {
+        title: 'Databases & Storage',
+        desc: 'Free-tier <strong>SQL / Postgres</strong>, <strong>NoSQL &amp; Redis caches</strong>, and <strong>Object Storage / BaaS</strong> platforms for side projects and production apps.',
+        subspaces: [
+          { id: 'all', label: 'All Database', sub: 'SQL, NoSQL, Cache & Storage' },
+          { id: 'sql', label: 'SQL & Postgres', sub: 'Supabase, Neon, Turso, D1' },
+          { id: 'nosql', label: 'NoSQL & Cache', sub: 'MongoDB, Redis, KV, Firestore' },
+          { id: 'storage', label: 'Storage & BaaS', sub: 'S3-compat R2 & self-host BaaS' },
+        ],
+      },
+      api: {
+        title: 'API & Dev Utilities',
+        desc: 'Day-to-day free developer utilities: <strong>API clients</strong>, <strong>localhost tunnels &amp; webhooks</strong>, drop-in auth, regex, JWT, and cron helpers.',
+        subspaces: [
+          { id: 'all', label: 'All API Tools', sub: 'Clients, tunnels & utilities' },
+          { id: 'clients', label: 'API Clients', sub: 'REST, GraphQL, WebSocket' },
+          { id: 'tunnels', label: 'Tunnels & Webhooks', sub: 'Expose localhost & inspect' },
+          { id: 'utilities', label: 'Auth & Utilities', sub: 'Auth, Regex, JWT & Cron' },
+        ],
+      },
+      alerting: {
+        title: 'Alerting & Bot Utilities',
+        desc: 'Free transactional <strong>Email APIs</strong>, <strong>Telegram / Discord / ntfy bots</strong>, and <strong>uptime &amp; error monitoring</strong> — with copy-ready cURL examples.',
+        subspaces: [
+          { id: 'all', label: 'All Alerting', sub: 'Email, bots & monitoring' },
+          { id: 'email', label: 'Email APIs', sub: 'SMTP & REST transactional mail' },
+          { id: 'bots', label: 'Telegram & Chat Bots', sub: 'Instant push & webhooks' },
+          { id: 'monitoring', label: 'Uptime & Errors', sub: 'Monitors, cron & stack traces' },
+        ],
+      },
+    };
+    const resState = {
+      category: 'hosting',
+      subspace: 'all',
+      search: '',
+      flags: { noCard: false, cardRequired: false, openSource: false, selfHost: false },
+    };
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, ch => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[ch]));
+    }
+
+    function setHeroForTab(tab) {
+      const h1 = document.querySelector('.hero h1');
+      const hp = document.querySelector('.hero-copy p');
+      const spacesGrid = $('spaces-grid');
+      if (tab.dataset.category && CATEGORY_META[tab.dataset.category]) {
+        const meta = CATEGORY_META[tab.dataset.category];
+        h1.textContent = meta.title;
+        hp.innerHTML = meta.desc;
+        spacesGrid.hidden = true;
+      } else {
+        h1.textContent = 'Free Guide';
+        hp.innerHTML = 'Daily-verified directory of free developer resources. Currently featuring <strong>AI</strong> — <strong>Free APIs</strong> you call from code and <strong>Terminal &amp; CLI Tools</strong> you run locally — with <strong>Hosting</strong>, <strong>Database</strong>, <strong>API</strong>, and <strong>Alerting</strong> tabs live above.';
+        spacesGrid.hidden = tab.id !== 'tab-directory';
+      }
+    }
+
+    function renderResources() {
+      const meta = CATEGORY_META[resState.category];
+      if (!meta) return;
+      const catItems = RESOURCES.filter(x => x.category === resState.category);
+
+      // Dynamic sub-space cards
+      $('res-subspaces').innerHTML = meta.subspaces.map(sp => {
+        const cnt = sp.id === 'all' ? catItems.length : catItems.filter(x => x.subspace === sp.id).length;
+        const active = resState.subspace === sp.id;
+        return `<button type="button" class="space-card${active ? ' active' : ''}" data-res-sub="${sp.id}" role="tab" aria-selected="${active}">
+          <div class="space-card-top">
+            <span class="space-title">${escapeHtml(sp.label)}</span>
+            <span class="space-count">${cnt}</span>
+          </div>
+          <span class="space-sub">${escapeHtml(sp.sub)}</span>
+        </button>`;
+      }).join('');
+
+      document.querySelectorAll('[data-res-sub]').forEach(btn => {
+        btn.onclick = () => {
+          resState.subspace = btn.dataset.resSub;
+          renderResources();
+        };
+      });
+
+      const q = resState.search.trim().toLowerCase();
+      const filtered = catItems.filter(x => {
+        if (resState.subspace !== 'all' && x.subspace !== resState.subspace) return false;
+        if (resState.flags.noCard && !x.noCard) return false;
+        if (resState.flags.cardRequired && x.noCard) return false;
+        if (resState.flags.openSource && !x.openSource) return false;
+        if (resState.flags.selfHost && !x.selfHost) return false;
+        if (q) {
+          const hay = `${x.name} ${x.desc} ${x.freeLimit} ${x.catch} ${(x.badges || []).join(' ')}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const hasFilter = resState.subspace !== 'all' || Boolean(q) || Object.values(resState.flags).some(Boolean);
+      $('res-reset').hidden = !hasFilter;
+      $('res-count').textContent = `Showing ${filtered.length} of ${catItems.length} resources`;
+      $('res-empty').hidden = filtered.length > 0;
+
+      $('res-grid').innerHTML = filtered.map(x => {
+        const cardPill = x.noCard
+          ? '<span class="res-pill ok">No Card</span>'
+          : '<span class="res-pill warn">Card Required</span>';
+        const extraBadges = (x.badges || []).slice(0, 2).map(b => `<span class="res-pill">${escapeHtml(b)}</span>`).join('');
+        const ossPill = x.openSource ? '<span class="res-pill">Open Source</span>' : '';
+        const snippetHtml = x.snippet
+          ? `<div class="res-snippet-wrap"><pre class="code-box">${escapeHtml(x.snippet)}</pre><button type="button" class="btn-ghost res-copy-btn" data-copy-snippet="${escapeHtml(x.snippet)}">Copy</button></div>`
+          : '';
+        return `<article class="res-card">
+          <div class="res-card-head">
+            <h3 class="res-card-title">${escapeHtml(x.name)}</h3>
+            ${cardPill}
+          </div>
+          <div class="res-badges">${extraBadges}${ossPill}</div>
+          <p class="res-card-desc">${escapeHtml(x.desc)}</p>
+          <div class="res-limit"><strong>Free tier:</strong> ${escapeHtml(x.freeLimit)}</div>
+          <p class="res-catch"><strong>Catch:</strong> ${escapeHtml(x.catch)}</p>
+          ${snippetHtml}
+          <div class="res-actions">
+            <a class="btn-primary" href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">Open Official Site ↗</a>
+            <a class="btn-ghost" href="${escapeHtml(x.docsUrl)}" target="_blank" rel="noopener noreferrer">Docs ↗</a>
+          </div>
+        </article>`;
+      }).join('');
+
+      document.querySelectorAll('.res-copy-btn').forEach(btn => {
+        btn.onclick = async () => {
+          try { await navigator.clipboard.writeText(btn.dataset.copySnippet); btn.textContent = 'Copied!'; }
+          catch { btn.textContent = 'Select'; }
+          setTimeout(() => btn.textContent = 'Copy', 1400);
+        };
+      });
+    }
+
+    /* Wire resource filters */
+    const resSearch = $('res-search');
+    const resSearchClear = $('res-search-clear');
+    resSearch.addEventListener('input', () => {
+      resState.search = resSearch.value;
+      resSearchClear.classList.toggle('visible', Boolean(resState.search));
+      renderResources();
+    });
+    resSearchClear.onclick = () => {
+      resSearch.value = '';
+      resState.search = '';
+      resSearchClear.classList.remove('visible');
+      renderResources();
+      resSearch.focus();
+    };
+    document.querySelectorAll('.res-flag').forEach(btn => {
+      btn.onclick = () => {
+        const f = btn.dataset.resFlag;
+        resState.flags[f] = !resState.flags[f];
+        btn.setAttribute('aria-pressed', String(resState.flags[f]));
+        renderResources();
+      };
+    });
+    $('res-reset').onclick = () => {
+      resState.subspace = 'all';
+      resState.search = '';
+      Object.keys(resState.flags).forEach(k => resState.flags[k] = false);
+      resSearch.value = '';
+      resSearchClear.classList.remove('visible');
+      document.querySelectorAll('.res-flag').forEach(b => b.setAttribute('aria-pressed', 'false'));
+      renderResources();
+    };
+
     /* Wire events */
     document.querySelectorAll('.nav-tab').forEach(tab => {
       tab.onclick = () => {
         document.querySelectorAll('.nav-tab').forEach(t => t.setAttribute('aria-selected', String(t === tab)));
         document.querySelectorAll('.panel').forEach(p => p.hidden = p.id !== tab.dataset.panel);
+        setHeroForTab(tab);
+        if (tab.dataset.category) {
+          resState.category = tab.dataset.category;
+          resState.subspace = 'all';
+          resState.search = '';
+          resSearch.value = '';
+          resSearchClear.classList.remove('visible');
+          Object.keys(resState.flags).forEach(k => resState.flags[k] = false);
+          document.querySelectorAll('.res-flag').forEach(b => b.setAttribute('aria-pressed', 'false'));
+          renderResources();
+        }
       };
     });
 
@@ -1787,14 +2050,18 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
 
     async function boot() {
       try {
-        const [itemsRes, logRes, statusRes] = await Promise.all([
+        const [itemsRes, logRes, statusRes, resListRes] = await Promise.all([
           fetch('./data/items.json', { cache: 'no-store' }),
           fetch('./data/changelog.json', { cache: 'no-store' }),
-          fetch('./data/status.json', { cache: 'no-store' }).catch(() => null)
+          fetch('./data/status.json', { cache: 'no-store' }).catch(() => null),
+          fetch('./data/resources.json', { cache: 'no-store' }).catch(() => null)
         ]);
         if (!itemsRes.ok || !logRes.ok) throw new Error('Failed to load directory data');
         ITEMS = await itemsRes.json();
         CHANGELOG = await logRes.json();
+        if (resListRes && resListRes.ok) {
+          RESOURCES = await resListRes.json();
+        }
         if (statusRes && statusRes.ok) {
           STATUS_DATA = await statusRes.json();
           if (STATUS_DATA.lastRunIst) {

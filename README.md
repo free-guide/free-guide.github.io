@@ -1,6 +1,6 @@
 # Free Guide
 
-A daily-verified directory of free developer resources — currently featuring **AI** (**Free APIs** and **Terminal & CLI Tools**), with more categories planned.
+A daily-verified directory of free developer resources organized into tabs: **AI**, **Hosting**, **Database**, **API**, and **Alerting**.
 
 - **Live Site:** https://free-guide.github.io/
 - **Daily Check:** **7:00 AM IST (`01:30 UTC`)** via GitHub Actions
@@ -8,11 +8,13 @@ A daily-verified directory of free developer resources — currently featuring *
 
 ## What's Inside
 
-Live counts are displayed dynamically on https://free-guide.github.io/ directly from `data/items.json`.
+Live counts are displayed dynamically on https://free-guide.github.io/ from `data/items.json` and `data/resources.json`.
 
-- **Free APIs** — Hosted REST/SDK endpoints & free tiers across Text, Coding, Image, Audio (STT/TTS), Indic & Translation, Search & Web, OCR & Docs, Embeddings/RAG, and Video/Multimodal
-- **Terminal & CLI Tools** — Coding agents, shell CLIs, and offline/local AI tools (incl. Vosk & SpeechBrain)
-- **Changed & Retired** — Former free tiers flagged to save time
+- **AI** — **Free APIs**, **Terminal & CLI Tools**, and **Changed & Retired** warnings
+- **Hosting** — Static & Frontend, Backend / PaaS, and Cloud Always Free VMs (card-required tiers clearly flagged)
+- **Database** — SQL / Postgres, NoSQL & Redis caches, and Object Storage / BaaS
+- **API** — API clients, localhost tunnels & webhooks, and quick dev utilities
+- **Alerting** — Transactional Email APIs, Telegram / Discord / ntfy bots, and uptime / error monitoring
 
 ## How Automation Works
 
