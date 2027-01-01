@@ -1,10 +1,12 @@
 # Free Guide
 
-A daily-verified directory of free developer resources organized into tabs: **AI**, **Hosting**, **Database**, **API**, **Alerting**, and **Converters**.
+A daily-verified directory of free developer resources organized into tabs: **AI**, **Hosting**, **Database**, **API**, **Alerting**, **Converters**, **Design & Assets**, and **Network**.
 
 - **Live Site:** https://free-guide.github.io/
 - **Daily Check:** Automatically checked every morning at **7:00 AM IST (`01:30 UTC`)**
 - **Policy:** Official signup links, docs, and install commands only — no leaked or shared keys.
+
+If it saved you time, **star the repo**!
 
 ## What's Inside
 
@@ -16,6 +18,8 @@ Live counts are displayed dynamically on https://free-guide.github.io/ from `dat
 - **API** — API clients, localhost tunnels & webhooks, and quick dev utilities
 - **Alerting** — Transactional Email APIs, Telegram / Discord / ntfy bots, and uptime / error monitoring
 - **Converters** — PDF & docs, image/audio/video tools, and Base64 / JSON / YAML / code encoders
+- **Design & Assets** — Open-source icons, free fonts, color palettes, diagrams, and stock media
+- **Network** — Globalping, multi-region ping/MTR, DNS propagation, MX/SPF/DMARC, SSL Labs, and HTTP echo tools
 
 ## How Automation Works
 

@@ -990,7 +990,7 @@
     .home-section-head { margin-bottom: 14px; }
     .home-section-head h2 { margin: 0 0 4px; font-size: 20px; letter-spacing: -0.02em; }
     .home-section-head p { margin: 0; font-size: 13.5px; color: var(--text-muted); }
-    .cat-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .cat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
     .cat-card {
       border: 1px solid var(--border);
       border-radius: var(--radius);
@@ -1123,6 +1123,8 @@
         <button class="nav-tab" role="tab" id="tab-api" aria-selected="false" data-panel="panel-resources" data-category="api">API</button>
         <button class="nav-tab" role="tab" id="tab-alerting" aria-selected="false" data-panel="panel-resources" data-category="alerting">Alerting</button>
         <button class="nav-tab" role="tab" id="tab-converters" aria-selected="false" data-panel="panel-resources" data-category="converters">Converters</button>
+        <button class="nav-tab" role="tab" id="tab-design" aria-selected="false" data-panel="panel-resources" data-category="design">Design</button>
+        <button class="nav-tab" role="tab" id="tab-network" aria-selected="false" data-panel="panel-resources" data-category="network">Network</button>
       </nav>
 
       <div class="topbar-actions">
@@ -1152,6 +1154,7 @@
             <span class="meta-pill">Daily check: <code>01:30 UTC</code> (7:00 AM IST)</span>
             <span class="meta-pill" id="meta-openrouter-free" hidden></span>
             <span class="meta-pill">Official links only · MIT Open Source</span>
+            <a class="meta-pill" href="https://github.com/free-guide/free-guide.github.io" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:var(--accent);border-color:var(--accent-border);background:var(--accent-soft);font-weight:500;">Saved you time? ★ Star the repo</a>
           </div>
         </div>
       </div>
@@ -1247,6 +1250,22 @@
             </div>
             <p>Free PDF, image, audio/video, Base64, JSON/YAML, and code converters — mostly client-side or offline CLI.</p>
             <span class="cat-cta">Explore Converters →</span>
+          </button>
+          <button type="button" class="cat-card" data-jump-tab="tab-design">
+            <div class="cat-card-top">
+              <span class="cat-card-title">Design &amp; Assets</span>
+              <span class="cat-count" id="home-cnt-design">Active</span>
+            </div>
+            <p>Open-source icons, free fonts, color palettes, Excalidraw/Mermaid diagrams, and free stock photos &amp; videos.</p>
+            <span class="cat-cta">Explore Design →</span>
+          </button>
+          <button type="button" class="cat-card" data-jump-tab="tab-network">
+            <div class="cat-card-top">
+              <span class="cat-card-title">Network</span>
+              <span class="cat-count" id="home-cnt-network">Active</span>
+            </div>
+            <p>Globalping, multi-region ping/MTR, DNS propagation, MX/SPF/DMARC checks, SSL Labs, and HTTP echo tools.</p>
+            <span class="cat-cta">Explore Network →</span>
           </button>
         </div>
       </div>
@@ -1613,6 +1632,8 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
             <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-api">API &amp; Dev Utilities</button></li>
             <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-alerting">Alerting &amp; Bots</button></li>
             <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-converters">Converters</button></li>
+            <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-design">Design &amp; Assets</button></li>
+            <li><button type="button" class="footer-nav-btn" data-jump-tab="tab-network">Network &amp; Diagnostics</button></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -1637,7 +1658,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© Free Guide · Licensed under MIT</span>
+        <span>© Free Guide · MIT · If it saved you time, <a href="https://github.com/free-guide/free-guide.github.io" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:600;text-decoration:none;">★ star the repo</a>.</span>
         <span>Always verify current limits &amp; Terms of Service directly in each provider's console.</span>
       </div>
     </div>
@@ -2052,6 +2073,26 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
           { id: 'data', label: 'Base64 & Data', sub: 'Base64, JSON, YAML, types' },
         ],
       },
+      design: {
+        title: 'Design & Assets',
+        desc: 'Free open-source <strong>icons &amp; illustrations</strong>, <strong>fonts &amp; color palettes</strong>, and <strong>diagrams &amp; stock media</strong> for websites and apps.',
+        subspaces: [
+          { id: 'all', label: 'All Design', sub: 'Icons, fonts, palettes & media' },
+          { id: 'icons', label: 'Icons & SVG', sub: 'Lucide, Tabler, Heroicons, unDraw' },
+          { id: 'fonts', label: 'Fonts & Color', sub: 'Google Fonts, Fontshare, Coolors' },
+          { id: 'stock', label: 'Diagrams & Stock', sub: 'Excalidraw, Mermaid, Unsplash' },
+        ],
+      },
+      network: {
+        title: 'Network & Diagnostics',
+        desc: 'Free global network tools: <strong>Globalping &amp; multi-region ping/MTR</strong>, <strong>DNS propagation &amp; MX/DMARC</strong>, and <strong>SSL/TLS &amp; HTTP testers</strong>.',
+        subspaces: [
+          { id: 'all', label: 'All Network', sub: 'Ping, DNS, SSL & HTTP tools' },
+          { id: 'ping', label: 'Ping & Trace', sub: 'Globalping, Ping.pe, IPv6, speed' },
+          { id: 'dns', label: 'DNS & Lookup', sub: 'Propagation, MX/SPF, BGP/ASN' },
+          { id: 'ssl', label: 'SSL & HTTP', sub: 'SSL Labs, headers, httpbin' },
+        ],
+      },
     };
     const resState = {
       category: 'hosting',
@@ -2069,7 +2110,7 @@ Free tier now requires a credit card / quota reduced / retired on YYYY-MM-DD.</p
     function updateHomeCounts() {
       const aiActive = ITEMS.filter(x => x.status !== 'off').length;
       if ($('home-cnt-ai') && aiActive) $('home-cnt-ai').textContent = `${aiActive} tools`;
-      ['hosting', 'database', 'api', 'alerting', 'converters'].forEach(cat => {
+      ['hosting', 'database', 'api', 'alerting', 'converters', 'design', 'network'].forEach(cat => {
         const el = $(`home-cnt-${cat}`);
         if (!el) return;
         const cnt = RESOURCES.filter(x => x.category === cat).length;
